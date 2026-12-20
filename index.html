@@ -278,20 +278,6 @@
   }
   .status-badge .dot{width:8px; height:8px; border-radius:50%; background:var(--disco-gold); flex:none}
   .proof-list{margin-top:52px}
-  .proof-list h3{font-family:"Newsreader", Georgia, serif; font-size:28px; font-weight:600; margin:0 0 6px; color:var(--disco-ink)}
-  .proof-list .sub{color:var(--disco-ink-2); margin:0 0 20px; font-size:15.5px}
-  .proof-step{
-    display:grid; grid-template-columns:64px 1fr auto; gap:16px; align-items:baseline;
-    padding:16px 4px; border-top:1px solid var(--disco-line);
-  }
-  .proof-step:last-of-type{border-bottom:1px solid var(--disco-line)}
-  @media (max-width:640px){ .proof-step{grid-template-columns:1fr} .proof-step .ps-status{justify-self:start} }
-  .proof-step .ps-n{font-family:"IBM Plex Mono", monospace; font-size:13px; color:var(--disco-gold)}
-  .proof-step .ps-t{font-family:"Newsreader", Georgia, serif; font-size:20px; font-weight:600; color:var(--disco-ink)}
-  .proof-step .ps-x{color:var(--disco-ink-2); font-size:15.5px; margin-top:4px; max-width:48em}
-  .proof-step .ps-status{font-family:"IBM Plex Mono", monospace; font-size:12px; letter-spacing:.05em; text-transform:uppercase; white-space:nowrap; border:1px solid var(--disco-line); border-radius:999px; padding:5px 10px; color:var(--disco-ink-2)}
-  .proof-step .ps-status.done{color:#0F2A1E; background:#9ADBB8; border-color:#9ADBB8; font-weight:700}
-  .proof-step .ps-status.now{color:#24102F; background:var(--disco-gold); border-color:var(--disco-gold); font-weight:700}
 
   /* ---------- #03 feature (baroque section) ---------- */
   .feature-baroque{background:var(--baroque); color:var(--baroque-ink)}
@@ -445,7 +431,7 @@
       <a href="#submit">Submit</a>
       <a href="#method">Method</a>
     </nav>
-    <span class="counter-pill"><span class="dot" aria-hidden="true"></span><span id="pillCount">Open archive · 3 entries</span></span>
+    <span class="counter-pill"><span class="dot" aria-hidden="true"></span><span id="pillCount">Open archive</span></span>
   </div>
 </header>
 
@@ -462,10 +448,10 @@
           <a class="btn btn-ghost" href="#index">Browse the Archive</a>
           <a class="btn btn-ghost" href="#submit">Submit a subgenre</a>
         </div>
-        <div class="archive-stats" aria-label="Archive at a glance: 3 entries archived, 1 established, 2 in development, open to submissions">
-          <div class="archive-stat"><div class="v">3</div><div class="k">entries in the archive</div></div>
-          <div class="archive-stat"><div class="v">1</div><div class="k">established — Progressive Spa</div></div>
-          <div class="archive-stat"><div class="v">2</div><div class="k">in development, proving themselves</div></div>
+        <div class="archive-stats" aria-label="Archive at a glance: an open-ended archive, Progressive Spa established as the first entry, new subgenres in development, open to submissions">
+          <div class="archive-stat"><div class="v">The Archive</div><div class="k">open-ended and growing</div></div>
+          <div class="archive-stat"><div class="v">Established</div><div class="k">Progressive Spa, the first entry</div></div>
+          <div class="archive-stat"><div class="v">In development</div><div class="k">new subgenres proving themselves</div></div>
           <div class="archive-stat"><div class="v">Open</div><div class="k">to submissions — same bar for everyone</div></div>
         </div>
       </div>
@@ -505,7 +491,7 @@
         </div>
       </div>
       <div class="manifesto-note">
-        <strong>Why AI?</strong> Because invention is a search problem. A human composer explores one path at a time; AI lets us audition hundreds of rule-sets, hear which contradictions sing, and keep only the ones a human ear would defend. The machine proposes. The laws — and the listening — are human.
+        <strong>Why AI?</strong> Because invention is a search problem. A human composer explores one path at a time; AI lets us audition rule-set after rule-set, hear which contradictions sing, and keep only the ones a human ear would defend. The machine proposes. The laws — and the listening — are human.
       </div>
       <div class="manifesto-note">
         <strong>The same bar for everyone.</strong> The archive is open: anyone can submit a subgenre idea or a finished creation of their own. Submissions are held to exactly the standard above — the same foundational material required of the project’s own creations. A name, sonic laws, and a body of work, or it isn’t archived yet. Every entry is also labelled for where it came from: an <strong>original creation</strong>, a <strong>collaboration</strong>, a <strong>submission</strong> credited to its creator, or a work <strong>created by AI itself</strong>.
@@ -523,12 +509,12 @@
           <h2>Progressive <em>Spa</em></h2>
           <p class="feat-def">Spa music — forest, streams, cedar flutes, singing bowls, hand drums, wordless vocals — <strong>with the complexity cranked to 11.</strong> Every trope of the relaxation aisle, executed with progressive-rock architecture underneath: odd meters, polyrhythms, canons and interlocking cycles, all moving so slowly and gently that the surface never stops being calm.</p>
           <p class="feat-quote">“The joke that is also a real brief: total serenity on the surface, total intricacy underneath.”</p>
-          <p class="feat-def">It began as a side project on December 16, 2026. Two days and ten batches later it had a 45-composition catalogue — and became the reason this project exists.</p>
+          <p class="feat-def">It began as a side project in December 2026 — and became the reason this project exists.</p>
           <div class="feat-stats">
-            <div class="feat-stat"><div class="v">45</div><div class="k">compositions in the catalogue</div></div>
-            <div class="feat-stat"><div class="v">90</div><div class="k">takes recorded &amp; reviewed</div></div>
-            <div class="feat-stat"><div class="v">21</div><div class="k">album selections locked</div></div>
             <div class="feat-stat"><div class="v">≤50</div><div class="k">BPM — spa first, always</div></div>
+            <div class="feat-stat"><div class="v">Full ensemble</div><div class="k">every song, interlocking</div></div>
+            <div class="feat-stat"><div class="v">One biome</div><div class="k">forest, water, sunbeams</div></div>
+            <div class="feat-stat"><div class="v">Complexity</div><div class="k">in the structure, never the surface</div></div>
           </div>
         </div>
         <figure class="feat-fig">
@@ -568,7 +554,7 @@
         <div id="trackList"></div>
         <div class="listen-note" id="listenNote">
           <span class="pulse" aria-hidden="true"></span>
-          <span><strong style="color:var(--forest-ink)">Listening opens soon.</strong> The catalogue is currently private in the studio while final selections are made — Progressive Spa is slated to reach Spotify within days of this page going live. When it does, this is where you’ll hear it first.</span>
+          <span><strong style="color:var(--forest-ink)">Listening opens soon</strong> — when it does, this is where you’ll hear it first.</span>
         </div>
       </div>
     </div>
@@ -584,13 +570,13 @@
           <h2>Deathmetal <em>Disco</em></h2>
           <p class="feat-def">Genuinely cheery disco — four-on-the-floor, string stabs, funk bass, handclaps, mirror ball spinning — <strong>and then the floor drops out:</strong> a half-time breakdown, chugging guitars, and brutal, guttural vocals over all of it. Especially over the happiest parts.</p>
           <p class="feat-quote">“A glitter ball with a breakdown in the middle of it. The joke is the hook — and the hook has to hold for a whole album.”</p>
-          <p class="feat-def">If No. 01 is sincere, No. 02 is its opposite energy: maximum joy, maximum brutality, same dance floor. It was named on December 18, 2026, its laws are written below, and <strong>Batch 1 is now in production</strong> in its own studio workspace — private and no-remix, same as everything here, until it earns its place in the archive.</p>
+          <p class="feat-def">If No. 01 is sincere, No. 02 is its opposite energy: maximum joy, maximum brutality, same dance floor. It was named on December 18, 2026, and its laws are written below. It is in development — being composed and judged against its laws until it earns its place in the archive.</p>
           <p><span class="status-badge"><span class="dot" aria-hidden="true"></span>In development — not yet established</span></p>
           <div class="feat-stats">
-            <div class="feat-stat"><div class="v">Batch 1</div><div class="k">first compositions now in production</div></div>
-            <div class="feat-stat"><div class="v">5</div><div class="k">laws written — below</div></div>
-            <div class="feat-stat"><div class="v">0</div><div class="k">catalogue entries — proof still pending</div></div>
-            <div class="feat-stat"><div class="v">02</div><div class="k">archive entry held while it proves itself</div></div>
+            <div class="feat-stat"><div class="v">In development</div><div class="k">not yet established</div></div>
+            <div class="feat-stat"><div class="v">Five laws</div><div class="k">written before any music</div></div>
+            <div class="feat-stat"><div class="v">Two halves</div><div class="k">disco and metal, both at full strength</div></div>
+            <div class="feat-stat"><div class="v">One rule</div><div class="k">you never stop being able to dance</div></div>
           </div>
         </div>
         <figure class="feat-fig">
@@ -601,7 +587,7 @@
 
       <div class="laws">
         <h3>The Laws of Deathmetal Disco</h3>
-        <p class="sub">Five laws, written before any music — same rule as No. 01. Batch 1 is being judged against all five. Tap a law to read it.</p>
+        <p class="sub">Five laws, written before any music — same rule as No. 01. New work is judged against all five. Tap a law to read it.</p>
         <div class="law open">
           <button type="button" aria-expanded="true"><span class="ln">LAW 1</span><span class="lt">The disco stays genuinely cheery</span><span class="chev" aria-hidden="true">+</span></button>
           <div class="lb">Four-on-the-floor kick, string stabs, funk bass, handclaps, Nile Rodgers-style guitar chops — played straight and played joyful. No winking, no irony in the groove itself. If the disco parts wouldn’t work on their own as disco, the track fails before the breakdown even arrives.</div>
@@ -625,31 +611,10 @@
       </div>
 
       <div class="proof-list">
-        <h3>The proof, in progress</h3>
-        <p class="sub">No. 02 doesn’t get the “Established” label by announcement. Here’s where it actually stands:</p>
-        <div class="proof-step">
-          <span class="ps-n">STEP 01</span>
-          <div><div class="ps-t">Name &amp; laws</div><div class="ps-x">Deathmetal Disco, named December 18, 2026. Five laws written and locked before a single note was generated.</div></div>
-          <span class="ps-status done">Done</span>
-        </div>
-        <div class="proof-step">
-          <span class="ps-n">STEP 02</span>
-          <div><div class="ps-t">Batch 1 — compose the proof</div><div class="ps-x">The first batch is now being composed against the laws in a dedicated studio workspace. Every take is private and no-remix while it’s being judged.</div></div>
-          <span class="ps-status now">Now</span>
-        </div>
-        <div class="proof-step">
-          <span class="ps-n">STEP 03</span>
-          <div><div class="ps-t">Human verdicts</div><div class="ps-x">Each take gets checked against all five laws by ear. Anything that dilutes the disco, softens the brutality, or kills the dance pulse gets cut — however funny it is once.</div></div>
-          <span class="ps-status">Next</span>
-        </div>
-        <div class="proof-step">
-          <span class="ps-n">STEP 04</span>
-          <div><div class="ps-t">Lock it — or kill it</div><div class="ps-x">If Batch 1 and its successors sustain an album’s worth of distinct compositions, No. 02 flips to Established in the archive. If not, the entry is withdrawn. Same rule as everything in the archive.</div></div>
-          <span class="ps-status">Pending</span>
-        </div>
+        <p class="feat-def" style="max-width:48em">No. 02 doesn’t get the “Established” label by announcement. It earns it the way everything here does — a body of work that holds up under its own laws, judged by ear.</p>
         <div class="listen-note">
           <span class="pulse" aria-hidden="true"></span>
-          <span><strong style="color:var(--disco-ink)">Nothing to hear yet — on purpose.</strong> Deathmetal Disco is private in the studio while Batch 1 is judged. When a first public track exists, this is where you’ll hear it first.</span>
+          <span><strong style="color:var(--disco-ink)">Listening opens soon.</strong> When a first public track exists, this is where you’ll hear it first.</span>
         </div>
       </div>
     </div>
@@ -668,10 +633,10 @@
           <p class="feat-def">It was named on December 19, 2026 — and then it did something no subgenre here had done before: <strong>it split in two while it was still being developed.</strong> Both branches are below.</p>
           <p><span class="status-badge"><span class="dot" aria-hidden="true"></span>In development — not yet established</span></p>
           <div class="feat-stats">
-            <div class="feat-stat"><div class="v">2</div><div class="k">branches — Court and Gangster, below</div></div>
-            <div class="feat-stat"><div class="v">1st</div><div class="k">sub-sub-genres in the project’s history</div></div>
-            <div class="feat-stat"><div class="v">0</div><div class="k">catalogue entries — proof still pending</div></div>
-            <div class="feat-stat"><div class="v">03</div><div class="k">archive entry held while it proves itself</div></div>
+            <div class="feat-stat"><div class="v">In development</div><div class="k">not yet established</div></div>
+            <div class="feat-stat"><div class="v">Two branches</div><div class="k">Court and Gangster</div></div>
+            <div class="feat-stat"><div class="v">First sub-sub-genres</div><div class="k">speciated mid-development</div></div>
+            <div class="feat-stat"><div class="v">One palette</div><div class="k">harpsichord, strings, oboes, trumpets, timpani</div></div>
           </div>
         </div>
         <figure class="feat-fig">
@@ -711,12 +676,11 @@
         <p>The archive is open-ended: it grows whenever a subgenre — created here, made in collaboration, submitted by someone else, or created by AI itself — meets the bar of a name, sonic laws, and a body of work. Every entry is labelled with its origin, so credit stays attached to the music.</p>
       </div>
       <div class="index-tools">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All entries · 3</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All entries</button>
         <button class="chip" type="button" data-filter="original" aria-pressed="false">Original creations</button>
         <button class="chip" type="button" data-filter="collaboration" aria-pressed="false">Collaborations</button>
         <button class="chip" type="button" data-filter="submission" aria-pressed="false">Submissions</button>
         <button class="chip" type="button" data-filter="ai" aria-pressed="false">Created by AI</button>
-        <span class="index-count" id="indexCount">Showing 3 of 3 entries</span>
       </div>
       <div class="archive-grid" id="archiveGrid">
         <button class="archive-card" type="button" data-kind="original" data-target="no01" aria-label="No. 01, Progressive Spa, established, original creation. View its feature section.">
@@ -792,7 +756,7 @@
           <label for="subLaws">Its sonic laws</label>
           <textarea id="subLaws" name="laws" placeholder="Tempo, instrumentation, structure — what’s allowed, what’s banned…" required></textarea>
           <label for="subWork">The body of work</label>
-          <textarea id="subWork" name="work" placeholder="Tell us about the catalogue — track count, and links where it can be heard…" required></textarea>
+          <textarea id="subWork" name="work" placeholder="Tell us about the catalogue, and links where it can be heard…" required></textarea>
           <button class="btn btn-primary" type="submit">Send the submission</button>
           <p class="submit-msg" id="submitMsg" role="status" aria-live="polite"></p>
           <p class="fine">Sending opens your mail app with the submission pre-written to the project — this page itself stores nothing.</p>
@@ -822,12 +786,12 @@
         <div class="step">
           <span class="sn">STEP 03</span>
           <h3>Compose the proof</h3>
-          <p>Compositions are made against the laws — dozens of them, hundreds of takes where AI is involved. Human ears do the verdicts. Anything that breaks a law, bores, or cheats gets cut, however pretty it is.</p>
+          <p>Compositions are made against the laws, and human ears do the verdicts. Anything that breaks a law, bores, or cheats doesn’t make the archive, however pretty it is.</p>
         </div>
         <div class="step">
           <span class="sn">STEP 04</span>
           <h3>Archive it — with its origin</h3>
-          <p>Survivors enter the archive with an album’s worth of locked selections and a label for where they came from: original creation, collaboration, submission under its creator’s name, or created by AI itself. The rest are kept as research; a killed idea is progress, not a failure.</p>
+          <p>Survivors enter the archive with a body of work that proves the laws hold and a label for where they came from: original creation, collaboration, submission under its creator’s name, or created by AI itself. An idea that doesn’t survive is progress, not failure.</p>
         </div>
       </div>
     </div>
@@ -838,8 +802,8 @@
     <div class="wrap">
       <div class="follow">
         <div>
-          <h2>Hear the verdict on No. 02.</h2>
-          <p>Deathmetal Disco is in the lab now — Batch 1 is being judged against its five laws. Leave an email and you’ll get one message when it locks (or gets killed) and one each time a new subgenre enters the archive after that: the name, the laws, who made it, and where to listen. Nothing else, ever.</p>
+          <h2>Hear about new entries.</h2>
+          <p>Leave an email and you’ll get one message each time a new subgenre enters the archive: the name, the laws, who made it, and where to listen. Nothing else, ever.</p>
         </div>
         <form id="followForm" novalidate>
           <label for="followEmail">Email address</label>
@@ -865,7 +829,7 @@
       <a href="#submit">Submit</a>
       <a href="#method">Method</a>
     </nav>
-    <p>subgenreproject.com · Started December 2026 · An open archive of new subgenres · 3 entries · No. 02 &amp; No. 03 in development</p>
+    <p>subgenreproject.com · Started December 2026 · An open archive of new subgenres</p>
   </div>
 </footer>
 
@@ -874,7 +838,7 @@
   "use strict";
 
   /* --- ticker --- */
-  var terms = ['Create · Aggregate · Archive','Progressive Spa','7/8 singing bowls','3-over-7 polyrhythm','Canon at the fifth','≤ 50 BPM','Full ensemble, every song','One biome only','Palindrome Arch','Three Clocks','Breathing Form','Spa first','Complexity in the structure','Deathmetal Disco — No. 02 in development','Four-on-the-floor','String stabs','Then the floor drops out','Brutal vocals over the happiest parts','Batch 1 in production','Baroque Rap — No. 03 in development','Court Baroque Rap','Gangster Baroque Rap','First sub-sub-genres','Open to submissions','Original creations · Collaborations · Submissions · Created by AI'];
+  var terms = ['Create · Aggregate · Archive','Progressive Spa','7/8 singing bowls','3-over-7 polyrhythm','Canon at the fifth','≤ 50 BPM','Full ensemble, every song','One biome only','Palindrome Arch','Three Clocks','Breathing Form','Spa first','Complexity in the structure','Deathmetal Disco — No. 02 in development','Four-on-the-floor','String stabs','Then the floor drops out','Brutal vocals over the happiest parts','You never stop dancing','Baroque Rap — No. 03 in development','Court Baroque Rap','Gangster Baroque Rap','First sub-sub-genres','Open to submissions','Original creations · Collaborations · Submissions · Created by AI'];
   var seq = terms.map(function(t){ return t + '&nbsp;&nbsp;·&nbsp;&nbsp;'; }).join('');
   document.getElementById('ticker').innerHTML = seq + seq;
 
@@ -883,7 +847,7 @@
     { t:'Seven Petals', d:'7/8 · 3-over-7', x:'Singing bowls and koto in 7/8, with a 3-over-7 polyrhythm running underneath — the track that proved the concept could hold.' },
     { t:'Thermal Drift', d:'5/4 ↔ 6/8 · Lydian', x:'Piano and fretless bass drifting between 5/4 and 6/8 in Lydian mode. The meter changes; the temperature never does.' },
     { t:'Monsoon Garden', d:'Hocket · Gamelan', x:'Gamelan-style hocketing marimbas and gongs under rain — a melody no single instrument ever plays alone.' },
-    { t:'Where the River Bends', d:'5/4 over 4/4', x:'Cedar flute in 5/4 floating over a 4/4 hand-drum heartbeat, with a throaty wordless drone. The batch that forced Law 2 into existence.' },
+    { t:'Where the River Bends', d:'5/4 over 4/4', x:'Cedar flute in 5/4 floating over a 4/4 hand-drum heartbeat, with a throaty wordless drone. The composition that forced Law 2 into existence.' },
     { t:'Rain on Cedar', d:'9/8 · Handpan', x:'Handpan in 9/8, soft throat-sung drone, distant thunder. Nine beats to a bar, zero urgency in any of them.' },
     { t:'Seven Against Five', d:'Long-form · 17:15', x:'The long-form experiment: an extension chain that runs 17 minutes 15 seconds as one continuous piece — Progressive Spa at album-side length.' },
     { t:'Palindrome Arch', d:'Form · Mirror', x:'A composition built as a palindrome — every structural event returns in reverse order, mirrored around a central still point.' },
@@ -921,7 +885,6 @@
       if (target) target.scrollIntoView({ behavior:'smooth', block:'start' });
     });
   });
-  var countEl = document.getElementById('indexCount');
   var emptyEl = document.getElementById('archiveEmpty');
   var emptyCopy = {
     collaboration: '<strong>No collaborations archived yet.</strong> The first one will appear here — collaborations are held to the same bar as everything else: a name, sonic laws, and a body of work.',
@@ -938,7 +901,6 @@
         card.style.display = show ? '' : 'none';
         if (show && card.dataset.kind !== 'invite') shown++;
       });
-      countEl.textContent = (f === 'all') ? 'Showing 3 of 3 entries' : ('Showing ' + shown + ' of 3 entries');
       if (f !== 'all' && shown === 0 && emptyCopy[f]) {
         emptyEl.innerHTML = emptyCopy[f];
         emptyEl.classList.add('show');
