@@ -879,4 +879,4 @@ Submit
 Method
 
 === footer.closing ===
-subgenreproject.com · Started December 2026 · An open archive of new subgenres · EDITTEST
+subgenreproject.com · Started December 2026 · An open archive of new subgenres
