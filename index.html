@@ -1360,37 +1360,42 @@
     var FEATURE_TARGETS = { 'progressive-spa': 'no01', 'deathmetal-disco': 'no02', 'baroque-rap': 'no03' };
 
     resolveRegistry().then(function(registry){
-      var rootsById = {}, entriesById = {}, childrenById = {};
+      var rootsById = Object.create(null), entriesById = Object.create(null), childrenById = Object.create(null);
       registry.roots.forEach(function(r){ rootsById[r.id] = r; });
       registry.entries.forEach(function(e){ entriesById[e.id] = e; childrenById[e.id] = []; });
       registry.entries.forEach(function(e){
         if (childrenById[e.parent]) childrenById[e.parent].push(e);
       });
 
-      var orderMemo = {}, lineageMemo = {};
-      function computeOrder(id, seen){
-        if (rootsById[id]) return 0;
-        if (orderMemo[id] !== undefined) return orderMemo[id];
-        var e = entriesById[id];
-        if (!e || seen[id]) return 1;
-        seen[id] = true;
-        var o = computeOrder(e.parent, seen) + 1;
-        orderMemo[id] = o;
-        return o;
-      }
-      function computeLineage(id, seen){
-        if (rootsById[id]) return [{ id: id, name: rootsById[id].name }];
-        if (lineageMemo[id]) return lineageMemo[id];
-        var e = entriesById[id];
-        if (!e || seen[id]) return [];
-        seen[id] = true;
-        var chain = computeLineage(e.parent, seen).concat([{ id: id, name: e.name }]);
+      /* Lineage is resolved strictly by id, never by name. Roots and
+         entries share one id-keyed map, and each step follows the
+         parent id only. An entry whose name contains (or equals) an
+         ancestor's name, like Deathmetal Disco under Disco, still
+         keeps every ancestor, because distinct ids are distinct
+         nodes even when their names overlap. Order is derived from
+         the lineage itself, so the two can never disagree: a root
+         genre is order 0, and each entry is one order deeper than
+         its parent. */
+      var nodesById = Object.create(null);
+      registry.roots.forEach(function(r){ nodesById[r.id] = { id: r.id, name: r.name, parent: null }; });
+      registry.entries.forEach(function(e){ nodesById[e.id] = { id: e.id, name: e.name, parent: e.parent || null }; });
+      var lineageMemo = Object.create(null);
+      function computeLineage(id){
+        if (Object.prototype.hasOwnProperty.call(lineageMemo, id)) return lineageMemo[id];
+        var chain = [];
+        var visited = Object.create(null);
+        var cur = nodesById[id] || null;
+        while (cur && !visited[cur.id]) {
+          visited[cur.id] = true;
+          chain.unshift({ id: cur.id, name: cur.name });
+          cur = cur.parent ? (nodesById[cur.parent] || null) : null;
+        }
         lineageMemo[id] = chain;
         return chain;
       }
       var enriched = registry.entries.map(function(e){
-        var lineage = computeLineage(e.id, {});
-        var order = computeOrder(e.id, {});
+        var lineage = computeLineage(e.id);
+        var order = lineage.length ? lineage.length - 1 : 0;
         var hay = [e.name, e.concept].concat(e.laws || []).concat(e.keywords || [])
           .concat(lineage.map(function(n){ return n.name; })).join(" ").toLowerCase();
         return { entry: e, order: order, lineage: lineage, rootId: lineage.length ? lineage[0].id : "", hay: hay, children: childrenById[e.id] || [] };
