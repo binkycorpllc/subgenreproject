@@ -247,6 +247,448 @@
                 "cheesy-cheese"
             ],
             "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Drone recorded alone, and about being alone.",
+            "featured": false,
+            "id": "isolationist-drone",
+            "keywords": [
+                "isolation",
+                "solo recording",
+                "loneliness"
+            ],
+            "laws": [
+                "Inherits the laws of Dark Ambient: if a work breaks a law of its parent, it is not Isolationist Drone.",
+                "Recorded alone, and about being alone: one practitioner, no collaboration, no audience present at the recording."
+            ],
+            "name": "Isolationist Drone",
+            "parents": [
+                "dark-ambient"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Isolationist drone made in and from winter.",
+            "featured": false,
+            "id": "winter-drone",
+            "keywords": [
+                "winter",
+                "seasonal",
+                "cold"
+            ],
+            "laws": [
+                "Inherits the laws of Isolationist Drone: if a work breaks a law of its parent, it is not Winter Drone.",
+                "Winter only: made in winter, from winter, and released while winter lasts where it was made."
+            ],
+            "name": "Winter Drone",
+            "parents": [
+                "isolationist-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Winter drone recorded in the Arctic, in real cold.",
+            "featured": false,
+            "id": "arctic-drone",
+            "keywords": [
+                "arctic",
+                "field recordings",
+                "cold"
+            ],
+            "laws": [
+                "Inherits the laws of Winter Drone: if a work breaks a law of its parent, it is not Arctic Drone.",
+                "Real cold, recorded in place: field recordings of the Arctic environment are structural, not decoration."
+            ],
+            "name": "Arctic Drone",
+            "parents": [
+                "winter-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Arctic drone heard through hydrophones under the ice.",
+            "featured": false,
+            "id": "hydrophonic-drone",
+            "keywords": [
+                "hydrophone",
+                "underwater",
+                "ice"
+            ],
+            "laws": [
+                "Inherits the laws of Arctic Drone: if a work breaks a law of its parent, it is not Hydrophonic Drone.",
+                "The microphones go under the ice: hydrophones are the primary instrument and surface sound is accompaniment."
+            ],
+            "name": "Hydrophonic Drone",
+            "parents": [
+                "arctic-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "The ice itself becomes the instrument.",
+            "featured": false,
+            "id": "ice-drone",
+            "keywords": [
+                "ice",
+                "calving",
+                "cracking"
+            ],
+            "laws": [
+                "Inherits the laws of Hydrophonic Drone: if a work breaks a law of its parent, it is not Ice Drone.",
+                "The ice itself is the instrument: cracking, groaning, calving and freezing are the performed material."
+            ],
+            "name": "Ice Drone",
+            "parents": [
+                "hydrophonic-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Drone built only from phase changes of ice and water.",
+            "featured": false,
+            "id": "sublimation-drone",
+            "keywords": [
+                "phase change",
+                "melting",
+                "vapor",
+                "frost"
+            ],
+            "laws": [
+                "Inherits the laws of Ice Drone: if a work breaks a law of its parent, it is not Sublimation Drone.",
+                "Only phase changes: ice to water, water to vapor, vapor to frost. Steady states are silence."
+            ],
+            "name": "Sublimation Drone",
+            "parents": [
+                "ice-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "One glacier's melt season, followed whole.",
+            "featured": false,
+            "id": "meltwater-drone",
+            "keywords": [
+                "meltwater",
+                "melt season",
+                "runoff"
+            ],
+            "laws": [
+                "Inherits the laws of Sublimation Drone: if a work breaks a law of its parent, it is not Meltwater Drone.",
+                "One melt season, whole: a work spans a single melt season from first runoff to freeze-up."
+            ],
+            "name": "Meltwater Drone",
+            "parents": [
+                "sublimation-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Meltwater drone devoted to one named glacier.",
+            "featured": false,
+            "id": "single-glacier-drone",
+            "keywords": [
+                "glacier",
+                "named glacier",
+                "site-specific"
+            ],
+            "laws": [
+                "Inherits the laws of Meltwater Drone: if a work breaks a law of its parent, it is not Single-Glacier Drone.",
+                "One named glacier: each work belongs to a single glacier, named in the work, with no substitutes."
+            ],
+            "name": "Single-Glacier Drone",
+            "parents": [
+                "meltwater-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "A memorial for a glacier that no longer exists.",
+            "featured": false,
+            "id": "elegiac-drone",
+            "keywords": [
+                "memorial",
+                "dead glacier",
+                "elegy"
+            ],
+            "laws": [
+                "Inherits the laws of Single-Glacier Drone: if a work breaks a law of its parent, it is not Elegiac Drone.",
+                "The glacier is gone: the subject glacier no longer exists, and the work is a memorial, not a document."
+            ],
+            "name": "Elegiac Drone",
+            "parents": [
+                "single-glacier-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Elegiac drone built only from recordings made while the glacier lived.",
+            "featured": false,
+            "id": "archival-drone",
+            "keywords": [
+                "archive",
+                "recordings",
+                "memorial"
+            ],
+            "laws": [
+                "Inherits the laws of Elegiac Drone: if a work breaks a law of its parent, it is not Archival Drone.",
+                "Archival sources only: built exclusively from recordings made while the glacier lived."
+            ],
+            "name": "Archival Drone",
+            "parents": [
+                "elegiac-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "The glacier's deep past, sonified from ice-core data.",
+            "featured": false,
+            "id": "ice-core-drone",
+            "keywords": [
+                "ice core",
+                "sonification",
+                "data"
+            ],
+            "laws": [
+                "Inherits the laws of Archival Drone: if a work breaks a law of its parent, it is not Ice-Core Drone.",
+                "The glacier's own past, sonified: ice-core layer data drives the sound; the deeper the layer, the older the ice."
+            ],
+            "name": "Ice-Core Drone",
+            "parents": [
+                "archival-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Ice-core drone rendered one track per year of ice.",
+            "featured": false,
+            "id": "layer-drone",
+            "keywords": [
+                "layers",
+                "annual",
+                "sequence"
+            ],
+            "laws": [
+                "Inherits the laws of Ice-Core Drone: if a work breaks a law of its parent, it is not Layer Drone.",
+                "One track per year of ice: layers are rendered in sequence, a track for each year the core contains."
+            ],
+            "name": "Layer Drone",
+            "parents": [
+                "ice-core-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Layer drone that leaves the record's gaps as silence.",
+            "featured": false,
+            "id": "missing-data-drone",
+            "keywords": [
+                "silence",
+                "missing data",
+                "gaps"
+            ],
+            "laws": [
+                "Inherits the laws of Layer Drone: if a work breaks a law of its parent, it is not Missing-Data Drone.",
+                "The gaps are in the music: where the record is missing or unreadable, the work leaves silence of equal length."
+            ],
+            "name": "Missing-Data Drone",
+            "parents": [
+                "layer-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "The laboratory's calibration tones join the composition.",
+            "featured": false,
+            "id": "calibration-drone",
+            "keywords": [
+                "calibration",
+                "laboratory",
+                "test tones"
+            ],
+            "laws": [
+                "Inherits the laws of Missing-Data Drone: if a work breaks a law of its parent, it is not Calibration Drone.",
+                "The laboratory is audible: calibration tones and test signals of the instruments are part of the composition."
+            ],
+            "name": "Calibration Drone",
+            "parents": [
+                "missing-data-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Calibration drone recorded on the station's night shift.",
+            "featured": false,
+            "id": "night-shift-drone",
+            "keywords": [
+                "night shift",
+                "midnight",
+                "research station"
+            ],
+            "laws": [
+                "Inherits the laws of Calibration Drone: if a work breaks a law of its parent, it is not Night-Shift Drone.",
+                "Night shift hours: recorded between midnight and dawn at the research station, while the day staff sleep."
+            ],
+            "name": "Night-Shift Drone",
+            "parents": [
+                "calibration-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Night-shift drone made by two composers who meet only at handover.",
+            "featured": false,
+            "id": "handover-drone",
+            "keywords": [
+                "handover",
+                "two composers",
+                "shift change"
+            ],
+            "laws": [
+                "Inherits the laws of Night-Shift Drone: if a work breaks a law of its parent, it is not Handover Drone.",
+                "Two composers, one meeting: each work is made by two practitioners who interact only at the shift handover."
+            ],
+            "name": "Handover Drone",
+            "parents": [
+                "night-shift-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Handover drone made in the station's last operating season.",
+            "featured": false,
+            "id": "final-season-drone",
+            "keywords": [
+                "final season",
+                "closure",
+                "last winter"
+            ],
+            "laws": [
+                "Inherits the laws of Handover Drone: if a work breaks a law of its parent, it is not Final-Season Drone.",
+                "The final season: made during the last operating season of the station it belongs to."
+            ],
+            "name": "Final-Season Drone",
+            "parents": [
+                "handover-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "The station's dismantling becomes the material.",
+            "featured": false,
+            "id": "decommissioning-drone",
+            "keywords": [
+                "decommissioning",
+                "dismantling",
+                "demolition"
+            ],
+            "laws": [
+                "Inherits the laws of Final-Season Drone: if a work breaks a law of its parent, it is not Decommissioning Drone.",
+                "The dismantling is sampled: the sounds of the station being taken apart are the work's material."
+            ],
+            "name": "Decommissioning Drone",
+            "parents": [
+                "final-season-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Room tone of the stripped station, before it is gone.",
+            "featured": false,
+            "id": "empty-room-drone",
+            "keywords": [
+                "room tone",
+                "empty room",
+                "abandonment"
+            ],
+            "laws": [
+                "Inherits the laws of Decommissioning Drone: if a work breaks a law of its parent, it is not Empty-Room Drone.",
+                "Room tone only: the stripped, empty room of the station, recorded before demolition or abandonment."
+            ],
+            "name": "Empty-Room Drone",
+            "parents": [
+                "decommissioning-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Drone recorded on the bare pad where the station stood.",
+            "featured": false,
+            "id": "bare-pad-drone",
+            "keywords": [
+                "concrete pad",
+                "ruin",
+                "weather"
+            ],
+            "laws": [
+                "Inherits the laws of Empty-Room Drone: if a work breaks a law of its parent, it is not Bare-Pad Drone.",
+                "The pad remains: recorded on the bare concrete pad after the building is gone, open to the weather."
+            ],
+            "name": "Bare-Pad Drone",
+            "parents": [
+                "empty-room-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "Bare-pad drone built from the first snowfall's arrival.",
+            "featured": false,
+            "id": "first-snow-drone",
+            "keywords": [
+                "first snow",
+                "snowfall",
+                "waiting"
+            ],
+            "laws": [
+                "Inherits the laws of Bare-Pad Drone: if a work breaks a law of its parent, it is not First-Snow Drone.",
+                "The first snow, awaited: the work waits for the first snowfall on the bare pad and is built from its arrival."
+            ],
+            "name": "First-Snow Drone",
+            "parents": [
+                "bare-pad-drone"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "ai",
+            "concept": "The first snowfall on the bare pad, set down once: a 25th-order subgenre.",
+            "featured": false,
+            "id": "padfall",
+            "keywords": [
+                "padfall",
+                "first snow",
+                "25th order",
+                "one work"
+            ],
+            "laws": [
+                "Inherits the laws of First-Snow Drone: if a work breaks a law of its parent, it is not Padfall.",
+                "One work per pad, released on the anniversary of the first snow, and never performed again: the genre is complete when the recording ends."
+            ],
+            "name": "Padfall",
+            "parents": [
+                "first-snow-drone"
+            ],
+            "status": "in-development"
         }
     ],
     "roots": [
@@ -273,6 +715,25 @@
         {
             "id": "novelty",
             "name": "Novelty"
+        },
+        {
+            "id": "electronic",
+            "name": "Electronic"
+        },
+        {
+            "id": "ambient",
+            "name": "Ambient",
+            "parent": "electronic"
+        },
+        {
+            "id": "drone",
+            "name": "Drone",
+            "parent": "ambient"
+        },
+        {
+            "id": "dark-ambient",
+            "name": "Dark Ambient",
+            "parent": "drone"
         }
     ]
 }
