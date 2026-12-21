@@ -195,6 +195,46 @@
   {
    "id": "georgian-chant",
    "name": "Georgian Chant"
+  },
+  {
+   "id": "odissi-music",
+   "name": "Odissi Music"
+  },
+  {
+   "id": "sikh-kirtan",
+   "name": "Sikh Kirtan"
+  },
+  {
+   "id": "borgeet",
+   "name": "Borgeet"
+  },
+  {
+   "id": "boduberu",
+   "name": "Boduberu"
+  },
+  {
+   "id": "sundanese-gamelan",
+   "name": "Sundanese Gamelan"
+  },
+  {
+   "id": "pinpeat",
+   "name": "Pinpeat"
+  },
+  {
+   "id": "georgian-polyphony",
+   "name": "Georgian Polyphony"
+  },
+  {
+   "id": "uyghur-muqam",
+   "name": "Uyghur Muqam"
+  },
+  {
+   "id": "ryukyuan-classical-music",
+   "name": "Ryukyuan Classical Music"
+  },
+  {
+   "id": "sanaani-song",
+   "name": "Song of Sana'a"
   }
  ],
  "entries": [
@@ -28465,6 +28505,3893 @@
     "bamberg codex",
     "polytextual"
    ]
+  },
+  {
+   "id": "sean-nos-singing",
+   "name": "Sean-nós Singing",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Traditional Irish-language solo singing, unaccompanied and in free rhythm, documented for at least seven centuries. Its long narrative songs are a core repertoire of Irish traditional music.",
+   "laws": [
+    "Solo unaccompanied singing in Irish, in free rhythm without a fixed beat",
+    "Melismatic ornamentation that varies from verse to verse",
+    "Long narrative and lyric songs performed complete, without chorus or accompaniment"
+   ],
+   "keywords": [
+    "sean-nos",
+    "Irish traditional singing",
+    "unaccompanied",
+    "ornamentation",
+    "Irish language"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "rimur",
+   "name": "Rímur",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Icelandic epic poetry cycles chanted to standard melodies, preserved in over a thousand cycles from the 14th century onward. The earliest dated cycle is from the late 1300s.",
+   "laws": [
+    "Epic poems composed in the strict rimnahattir metres, combining rhyme and alliteration",
+    "Chanted performance (ad kveda) to a stock of standard stemmur melodies",
+    "Cycles of many cantos narrating sagas, romances and heroic legend"
+   ],
+   "keywords": [
+    "rimur",
+    "Iceland",
+    "epic chant",
+    "stemmur",
+    "rimnahattir"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "frottola",
+   "name": "Frottola",
+   "parents": [
+    "classical"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Italian court song of the decades around 1500, printed in Petrucci's eleven books of frottole between 1504 and 1514. It is the documented predecessor of the madrigal.",
+   "laws": [
+    "Three or four voices with the melody in the top voice",
+    "Homophonic, syllabic setting in ripresa and stanza form",
+    "Deliberate simplicity against Franco-Flemish counterpoint"
+   ],
+   "keywords": [
+    "frottola",
+    "Petrucci",
+    "Italian court song",
+    "Tromboncino",
+    "Cara"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "villanella",
+   "name": "Villanella",
+   "parents": [
+    "classical"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Neapolitan rustic part-song that appeared in print from 1537 as the canzone villanesca. Its dialect comedy and deliberate rule-breaking parody the madrigal of the same decades.",
+   "laws": [
+    "Three unaccompanied voices in chordal style",
+    "Rustic and comic texts in Neapolitan dialect",
+    "Refrain form, with parallel fifths and other deliberate breaches of counterpoint rules"
+   ],
+   "keywords": [
+    "villanella",
+    "canzone villanesca",
+    "Naples",
+    "Nola",
+    "madrigal parody"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "villancico",
+   "name": "Villancico",
+   "parents": [
+    "cantigas-de-santa-maria",
+    "classical"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The principal Iberian vernacular song form from the late 15th century into the 18th, filling the Cancionero Musical de Palacio and later the cathedrals of Spain and Latin America.",
+   "laws": [
+    "An estribillo refrain alternates with coplas",
+    "The vuelta of each copla returns to the refrain's music and rhyme",
+    "Often in triple metre, for voices with or without instruments"
+   ],
+   "keywords": [
+    "villancico",
+    "estribillo",
+    "coplas",
+    "Cancionero Musical de Palacio",
+    "Spanish song"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "cantigas-de-santa-maria": "fused",
+    "classical": "fused"
+   }
+  },
+  {
+   "id": "cerdd-dant",
+   "name": "Cerdd Dant",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Welsh art of singing strict-metre verse over a harp air, flourishing from the 14th to the 16th century and still adjudicated at the eisteddfod. Its counterpoint discipline is codified by the Welsh Cerdd Dant society.",
+   "laws": [
+    "The singer improvises an independent countermelody over a set harp cainc",
+    "The voice enters displaced against the harp and must cadence exactly with its final chord",
+    "Verses obey cynghanedd strict-metre rules"
+   ],
+   "keywords": [
+    "cerdd dant",
+    "penillion",
+    "Welsh harp",
+    "cynghanedd",
+    "eisteddfod"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "meistersang",
+   "name": "Meistersang",
+   "parents": [
+    "minnesang"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Civic song of the German Meistersinger guilds, codified in written Tabulatur rulebooks from the 15th century. It is the documented heir of Minnesang, carried by artisan guilds in Nuremberg and other cities.",
+   "laws": [
+    "Bar form of two Stollen and an Abgesang, in licensed named Tone",
+    "The Tabulatur lists permissible rhymes and 32 named faults",
+    "Singers graded from Schuler to Meister and judged by Merker in competition"
+   ],
+   "keywords": [
+    "Meistersinger",
+    "Meistersang",
+    "Tabulatur",
+    "Hans Sachs",
+    "guild song"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "english-lute-song",
+   "name": "English Lute Song",
+   "parents": [
+    "classical"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Solo song with lute accompaniment published in table-book format from John Dowland's First Booke of Songes or Ayres of 1597 to about 1622. Some twenty composers published books in the form.",
+   "laws": [
+    "Strophic solo voice with lute tablature accompaniment",
+    "Table-book layout allows solo performance or performance in parts",
+    "Melodies often derived from dances"
+   ],
+   "keywords": [
+    "lute song",
+    "ayre",
+    "Dowland",
+    "Campion",
+    "table book"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tonadilla",
+   "name": "Tonadilla",
+   "parents": [
+    "zarzuela"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Spanish satirical sung miniature of ten to twenty minutes, first written by Luis Mison in 1757 and preserved in some two thousand manuscripts in Madrid. It fed directly into the zarzuela tradition.",
+   "laws": [
+    "Three-part structure of introduccion, coplas and seguidillas",
+    "Stock majo and maja characters in contemporary Madrid dress",
+    "Satire of current manners, fashions and foreign affectation"
+   ],
+   "keywords": [
+    "tonadilla",
+    "tonadilla escenica",
+    "Mison",
+    "seguidillas",
+    "majo"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sardana",
+   "name": "Sardana",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Catalan circle-dance music modernised by Josep Maria Ventura in the late 19th century, with a surviving repertoire of over thirty thousand scores. Britannica and Wikipedia both treat it as a Catalan musical genre.",
+   "laws": [
+    "Fixed cobla of eleven musicians: flabiol and tambori, tibles, tenores, fiscorns and brass",
+    "Alternation of counted curts and llargs tirades",
+    "Open circle of dancers holding raised hands"
+   ],
+   "keywords": [
+    "sardana",
+    "cobla",
+    "Catalan",
+    "Ventura",
+    "flabiol"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "canto-a-tenore",
+   "name": "Canto a Tenore",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Four-man polyphonic singing of Sardinia's Barbagia region, inscribed by UNESCO in 2008. Its guttural timbres are traditionally said to imitate wind, sheep and cattle.",
+   "laws": [
+    "Four fixed vocal roles: boche soloist, mesu boche, contra and bassu",
+    "Guttural overtone-rich timbres in the contra and bassu parts",
+    "Village-specific repertoires of serenades, mutos, gosos and ballos"
+   ],
+   "keywords": [
+    "cantu a tenore",
+    "Sardinia",
+    "UNESCO",
+    "Barbagia",
+    "boche"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "paghjella",
+   "name": "Paghjella",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Corsican three-voice a cappella polyphony, placed on UNESCO's Urgent Safeguarding List in 2009. It carries both secular song and village liturgical repertoire.",
+   "laws": [
+    "Three male voices enter in fixed order: segonda carries the melody, bassu supports, terza ornaments",
+    "Six-line octosyllabic verses in Corsican, Sardinian, Latin or Greek",
+    "Echo technique and melismatic ornament in the terza part"
+   ],
+   "keywords": [
+    "paghjella",
+    "Corsica",
+    "UNESCO",
+    "a cappella polyphony",
+    "terza"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "chanson-realiste",
+   "name": "Chanson Réaliste",
+   "parents": [
+    "chanson"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cafe-concert song of working-class Paris from the 1880s to the Second World War, sung by Bruant's successors Damia, Frehel and the early Piaf. Its subjects are the Parisian poor, sung without sentimentality's varnish.",
+   "laws": [
+    "Working-class Parisian subjects: pimps, prostitutes, orphans, the condemned",
+    "Chanteuse performance convention of black dress, stark light and facial focus",
+    "Bal-musette accompaniment from the cafe-concert and cabaret stage"
+   ],
+   "keywords": [
+    "chanson realiste",
+    "Bruant",
+    "Damia",
+    "Frehel",
+    "cafe-concert"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "wienerlied",
+   "name": "Wienerlied",
+   "parents": [
+    "lied",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Viennese dialect city song with an estimated repertoire of sixty to seventy thousand songs, at its height in the 19th century. It is maintained as a traditional song genre of Vienna.",
+   "laws": [
+    "Sung only in Viennese dialect",
+    "Rubato two-four and three-four with tempo shifts and a theatrical pause before the refrain",
+    "Chromatic harmony beyond folk simplicity, with Dudler vocal ornament and Schrammel quartet accompaniment"
+   ],
+   "keywords": [
+    "Wienerlied",
+    "Vienna",
+    "Schrammel",
+    "Dudler",
+    "dialect song"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "lied": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "neapolitan-song",
+   "name": "Neapolitan Song",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Composed solo song in the Neapolitan language, institutionalised by the Piedigrotta competition from the 1830s. Its canon includes O sole mio, Torna a Surriento and Funiculi Funicula.",
+   "laws": [
+    "Composed songs for solo voice in the Neapolitan language",
+    "Love songs and serenades at the centre of the repertoire",
+    "Mandolin and guitar accompaniment, with new songs premiered at the Piedigrotta festival"
+   ],
+   "keywords": [
+    "canzone napoletana",
+    "Neapolitan song",
+    "Piedigrotta",
+    "O sole mio",
+    "serenade"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "copla",
+   "name": "Copla",
+   "parents": [
+    "flamenco",
+    "zarzuela"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Spanish orchestral narrative song that flourished in the 1930s and 1940s in the work of Quintero, Leon and Quiroga. Concha Piquer, Raquel Meller and Lola Flores are its defining voices.",
+   "laws": [
+    "Orchestral song built on the copla verse form",
+    "A powerful solo voice acts out melodramatic stories of love, honour and ruin",
+    "Bata de cola performance convention drawn from Andalusian dress"
+   ],
+   "keywords": [
+    "copla",
+    "copla andaluza",
+    "cancion espanola",
+    "Quiroga",
+    "Concha Piquer"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "flamenco": "fused",
+    "zarzuela": "fused"
+   }
+  },
+  {
+   "id": "verbunkos",
+   "name": "Verbunkos",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Hungarian recruiting music documented from the early 18th century, played by Romani bands at army recruitment. Its rhythms already appear in the registry's csardas entry; this is its documented parent.",
+   "laws": [
+    "Paired lassu slow section and friss fast virtuoso section",
+    "Short-long dotted rhythm in the lassu, with bokazo heel-click cadences",
+    "Augmented-second colour, performed by Romani string bands"
+   ],
+   "keywords": [
+    "verbunkos",
+    "Hungarian",
+    "lassu",
+    "friss",
+    "Bihari"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "hungarian-nota",
+   "name": "Hungarian Nóta",
+   "parents": [
+    "verbunkos"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Composed Hungarian popular art song of the 19th century, the bulk of the Romani band repertoire of its era. Named composers such as Pista Danko, with some four hundred songs, anchor its repertoire.",
+   "laws": [
+    "Composed songs in folk style by named urban composers",
+    "Slow rubato hallgato sections paired with csardas-tempo sections",
+    "Primás-led string band with cimbalom"
+   ],
+   "keywords": [
+    "magyar nota",
+    "nota",
+    "Danko",
+    "hallgato",
+    "cimbalom"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "russian-romance",
+   "name": "Russian Romance",
+   "parents": [
+    "lied"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Russian sentimental art song for voice and piano or guitar, from Titov and Alyabyev to Vertinsky. The registry's russian-chanson entry already names it as an ancestor; this is that missing parent.",
+   "laws": [
+    "Sentimental solo song for voice with piano or guitar",
+    "Four-line rhymed couplets in the city branch, over Am to Dm to E harmony and march or waltz strumming",
+    "A salon branch and a harsher cruel or city romance branch"
+   ],
+   "keywords": [
+    "Russian romance",
+    "romans",
+    "Vertinsky",
+    "salon song",
+    "city romance"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "starogradska-muzika",
+   "name": "Starogradska Muzika",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Old-town bourgeois song of Serbia, Croatia, Bosnia and Macedonia, centred on Belgrade's Skadarlija quarter. Wikipedia names calgija as its subgenre, so the child could not stand without it.",
+   "laws": [
+    "Urban song of romances, serenades and drinking songs, against rural narodna practice",
+    "Waltz and salon rhythms in tamburica, violin and accordion kafana ensembles",
+    "European dress and diction conventions of the town bourgeoisie"
+   ],
+   "keywords": [
+    "starogradska muzika",
+    "old town music",
+    "Skadarlija",
+    "tamburica",
+    "kafana"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "calgija",
+   "name": "Čalgija",
+   "parents": [
+    "starogradska-muzika",
+    "ottoman-classical-music"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Macedonian and Bulgarian urban ensemble music, named by Wikipedia as a subgenre of starogradska muzika. It is not chalga, the pop-folk genre; the references keep the two apart.",
+   "laws": [
+    "Ottoman makam modal system with aksak additive rhythms",
+    "Heterophonic ensemble of ut, kanun, violin and clarinet with dajre and tarabuka",
+    "Melismatic singing with taksim preludes"
+   ],
+   "keywords": [
+    "calgija",
+    "Macedonian",
+    "aksak",
+    "taksim",
+    "Radio Skopje"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "starogradska-muzika": "fused",
+    "ottoman-classical-music": "fused"
+   }
+  },
+  {
+   "id": "klapa",
+   "name": "Klapa",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Dalmatian a cappella multipart singing, inscribed by UNESCO in 2012 and canonised by the Omis festival since 1967. The word appears in Croatian sources from the mid 19th century.",
+   "laws": [
+    "A cappella homophonic singing in a fixed voice stack led by a first tenor",
+    "Tight semicircle formation, high tessitura",
+    "Rhythm subordinated to harmony and melody"
+   ],
+   "keywords": [
+    "klapa",
+    "Dalmatia",
+    "UNESCO",
+    "Omis festival",
+    "a cappella"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "ojkanje",
+   "name": "Ojkanje",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Polyphonic singing of the Dinaric hinterland, described in the 18th century and placed on UNESCO's Urgent Safeguarding List in 2010.",
+   "laws": [
+    "Throat-produced voice-shaking melisma on the vocables oj and hoj",
+    "Narrow non-tempered intervals, including simultaneous seconds",
+    "Narrow ambitus, sung across Dalmatian hinterland, Lika, Kordun and Karlovac"
+   ],
+   "keywords": [
+    "ojkanje",
+    "Dinaric singing",
+    "UNESCO",
+    "voice shaking",
+    "Lika"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "istrian-two-part-singing",
+   "name": "Istrian Two-Part Singing",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Two-part singing and playing in the Istrian scale, inscribed by UNESCO in 2009 across Croatian, Istro-Romanian and Italian communities of the peninsula.",
+   "laws": [
+    "A non-equal-tempered six-tone scale, the Istrian scale",
+    "Two voices in narrow thirds and sixths, with variation and improvisation",
+    "Mandatory resolution to unison or octave, with paired sopele shawms in the instrumental form"
+   ],
+   "keywords": [
+    "Istrian scale",
+    "two-part singing",
+    "UNESCO",
+    "sopele",
+    "kanat"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "ganga",
+   "name": "Ganga",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Rural Dinaric polyphony that emerged around 1900, protected by the Croatian ministry since 2009 and listed by the Bosnian federal ministry. Its repertoire is localised by village and valley across Herzegovina and the Dalmatian hinterland.",
+   "laws": [
+    "A lead singer delivers a decasyllabic line",
+    "Accompanying voices answer in a dissonant narrow-interval wail, the ganganje, on vocables",
+    "Unaccompanied, in free metre and a pentatonic system"
+   ],
+   "keywords": [
+    "ganga",
+    "Herzegovina",
+    "ganganje",
+    "decasyllabic",
+    "Dinaric"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "oberkrainer",
+   "name": "Oberkrainer",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Slovenian folk-pop created by Slavko Avsenik's band from 1952, with some thousand Avsenik compositions and hundreds of successor Alpine orchestras.",
+   "laws": [
+    "Fixed quintet of accordion, clarinet, trumpet, guitar and bass or baritone",
+    "Polka in two-four and waltz repertoire",
+    "Wind parts harmonised in thirds over the accordion lead"
+   ],
+   "keywords": [
+    "Oberkrainer",
+    "Avsenik",
+    "Slovenian polka",
+    "Alpine folk pop",
+    "quintet"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "bulgarian-wedding-music",
+   "name": "Bulgarian Wedding Music",
+   "parents": [
+    "folk",
+    "jazz"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Amplified Bulgarian wedding band music that emerged in the 1970s around Ivan Paparov's Stara Zagora bands and Ivo Papazov's Trakiya. Papazov calls the idiom Balkan jazz.",
+   "laws": [
+    "Clarinet or saxophone lead over accordion, electric bass and synthesiser",
+    "Additive folk metres favouring pravo horo, rachenitsa in 7/16 and lesno",
+    "Jazz-style improvisation inside the dance metres"
+   ],
+   "keywords": [
+    "svatbarska muzika",
+    "Bulgarian wedding music",
+    "Papazov",
+    "rachenitsa",
+    "Balkan jazz"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "jazz": "fused"
+   }
+  },
+  {
+   "id": "novokomponovana-narodna-muzika",
+   "name": "Novokomponovana Narodna Muzika",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Newly Composed Folk Music of Yugoslavia, the professional folk-song industry documented in Ljerka Rasmussen's Routledge monograph. It is turbo-folk's documented parent, where the registry's turbo-folk entry currently records only production parents.",
+   "laws": [
+    "Newly composed songs in folk spirit, institutionally distinguished by Radio Belgrade from izvorna source music",
+    "Professional accordion-led orchestras",
+    "Kafana repertoire written for rural-to-urban migrants"
+   ],
+   "keywords": [
+    "novokomponovana narodna muzika",
+    "newly composed folk music",
+    "Yugoslavia",
+    "Rasmussen",
+    "Saban Saulic"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "odissi-music",
+   "name": "Odissi Music",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Classical music of Odisha, crystallised around the Jagannath temple tradition with its own treatise line from the Sangita Sara of the 14th century onward. Wikipedia treats it as a genre of classical music distinguished by its own system of ragas and talas.",
+   "laws": [
+    "Its own sangita-shastra treatises, including Sangita Sara and Gita Prakasa",
+    "Compositional forms of prabandha, chaupadi, chhanda and champu distinct from Hindustani and Carnatic practice",
+    "The Gitagovinda repertoire of the Jagannath temple as its continuous core"
+   ],
+   "keywords": [
+    "Odissi music",
+    "Odisha",
+    "Jagannath",
+    "Gitagovinda",
+    "sangita shastra"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sikh-kirtan",
+   "name": "Sikh Kirtan",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Devotional singing of the Guru Granth Sahib, whose hymns are organised by prescribed raga. Its ragi ensemble conventions are documented in Sikh musicology as a system of its own, partly predating mature Hindustani practice.",
+   "laws": [
+    "Hymns sung strictly in the raga prescribed for them in the scripture",
+    "Ragi jatha ensemble of harmonium and tabla, within the chauki performance system",
+    "A fixed canon: the scripture's hymns arranged across 31 ragas"
+   ],
+   "keywords": [
+    "shabad kirtan",
+    "Sikh kirtan",
+    "ragi",
+    "Guru Granth Sahib",
+    "chauki"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "borgeet",
+   "name": "Borgeet",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Devotional song system created by Srimanta Sankardev (1449 to 1568) for Ekasarana worship in Assam's sattras. Some 240 songs survive in a fixed, raga-bound repertoire.",
+   "laws": [
+    "Raga-bound devotional songs composed by Sankardev and Madhavdev",
+    "Performance inside the sattra monastery institution of Ekasarana dharma",
+    "A closed canon of about 240 songs"
+   ],
+   "keywords": [
+    "borgeet",
+    "Sankardev",
+    "Ekasarana",
+    "sattra",
+    "Assam"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "baul",
+   "name": "Baul",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Mystic minstrel system of Bengal, inscribed on UNESCO's Representative List in 2008. Its songs carry the Moner Manush doctrine in coded metaphor, from Lalon Shah onward.",
+   "laws": [
+    "Song as spiritual practice: the divine sought within the body, the Moner Manush doctrine",
+    "Ektara, dotara and dubki accompaniment",
+    "Coded metaphor as the genre's lyrical law, in an independent repertoire from Lalon Shah onward"
+   ],
+   "keywords": [
+    "baul",
+    "Lalon",
+    "UNESCO",
+    "ektara",
+    "Moner Manush"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "rabindra-sangeet",
+   "name": "Rabindra Sangeet",
+   "parents": [
+    "hindustani-classical",
+    "baul"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The song canon of Rabindranath Tagore: over two thousand songs in his own swaralipi notation, taught and examined through dedicated institutions. A single-author corpus that functions as a maintained genre system.",
+   "laws": [
+    "A closed corpus of over 2,000 songs in Tagore's own notation",
+    "Melodic grammar fusing Hindustani raga, kirtan and baul materials",
+    "Formal teaching and examination institutions maintain the canon"
+   ],
+   "keywords": [
+    "Rabindra Sangeet",
+    "Tagore",
+    "swaralipi",
+    "Bengali song",
+    "Gitabitan"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "hindustani-classical": "fused",
+    "baul": "fused"
+   }
+  },
+  {
+   "id": "nazrul-geeti",
+   "name": "Nazrul Geeti",
+   "parents": [
+    "hindustani-classical",
+    "ghazal"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The song canon of Kazi Nazrul Islam, some three thousand songs maintained by academies and national repertoire institutions in Bangladesh, with the same institutional profile as Rabindra Sangeet and a different ruleset.",
+   "laws": [
+    "A codified corpus of about 3,000 songs by one composer-poet",
+    "Bengali ghazal, Islamic and Shyama devotional song, raga pieces and marches under one canon",
+    "Notation and academy transmission on the Rabindra Sangeet model"
+   ],
+   "keywords": [
+    "Nazrul Geeti",
+    "Kazi Nazrul Islam",
+    "Bengali ghazal",
+    "Shyama sangeet",
+    "Bangladesh"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "hindustani-classical": "fused",
+    "ghazal": "fused"
+   }
+  },
+  {
+   "id": "lavani",
+   "name": "Lavani",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Maharashtrian song-dance carried by tamasha troupes since the Peshwa era, with a continuing recorded repertoire. It is inseparable from tamasha theatre but musically distinct within it.",
+   "laws": [
+    "Dholki-driven performance, characteristically in a driving 9-beat cycle",
+    "Erotic and romantic address as the repertoire's centre",
+    "Female dancer-singers fronting tamasha troupes"
+   ],
+   "keywords": [
+    "lavani",
+    "Maharashtra",
+    "tamasha",
+    "dholki",
+    "Peshwa"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "boduberu",
+   "name": "Boduberu",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "The Maldives' documented national form, attested from about the 11th century. Its lava song repertoire is classed as Baburu, Javee and Arabi lava.",
+   "laws": [
+    "Fifteen to twenty performers around a bodu beru drum trio, onugandu scraper and bell",
+    "The performance must accelerate from a slow beat to a frenetic crescendo",
+    "A classified lava song repertoire sung in Dhivehi"
+   ],
+   "keywords": [
+    "boduberu",
+    "Maldives",
+    "lava",
+    "big drum",
+    "Dhivehi"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sundanese-gamelan",
+   "name": "Sundanese Gamelan",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "West Java's gamelan canon, one of the three major gamelan traditions alongside the Javanese and Balinese. UNESCO's 2021 gamelan inscription lists degung separately; this adjudicates the open question the canons pass left: it is a sibling root, not a child of javanese-gamelan.",
+   "laws": [
+    "The exclusive degung tuning and mode, used by no other gamelan tradition",
+    "Its own salendro and degung ensemble types",
+    "A softer, smaller-scale repertoire distinct from the Central Javanese court canon"
+   ],
+   "keywords": [
+    "gamelan degung",
+    "Sundanese gamelan",
+    "West Java",
+    "degung",
+    "salendro"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "pinpeat",
+   "name": "Pinpeat",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Cambodia's ceremonial court and temple orchestra, documented from the Angkor era. It serves the Royal Ballet, Lakhon Khol masked play and Sbek Thom shadow theatre, as a national canon separate from the Thai tradition it resembles.",
+   "laws": [
+    "Fixed orchestra of nine to ten instruments: roneat xylophones, kong vong gong circles, sralai oboe and skor thom drums",
+    "Repertoire bound to royal ballet, masked play and temple ritual",
+    "Transmission through court and temple institutions"
+   ],
+   "keywords": [
+    "pinpeat",
+    "Cambodia",
+    "Khmer",
+    "roneat",
+    "Angkor"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "ca-tru",
+   "name": "Ca Tru",
+   "parents": [
+    "vietnamese-nha-nhac"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Northern Vietnamese sung-poetry chamber art of the Le dynasty era, placed on UNESCO's Urgent Safeguarding List in 2009. It is a chamber system distinct from nha nhac court music.",
+   "laws": [
+    "Fifty-six codified melodic forms, the the cach",
+    "A fixed trio: female singer beating phach clappers, dan day lute, and a praise drum played by an audience member",
+    "Classical poetry as the sung text"
+   ],
+   "keywords": [
+    "ca tru",
+    "UNESCO",
+    "dan day",
+    "phach",
+    "Vietnamese chamber music"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "quan-ho",
+   "name": "Quan Ho",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Antiphonal courting song of Bac Ninh, documented from the 13th century and inscribed by UNESCO in 2009. Village guilds of men and women exchange songs under strict rules of partnership and reply.",
+   "laws": [
+    "Antiphonal exchange between male and female village guilds",
+    "Some two hundred inherited melody patterns",
+    "Strict rules of pairing, reply and lifelong song-friendship between partner villages"
+   ],
+   "keywords": [
+    "quan ho",
+    "Bac Ninh",
+    "UNESCO",
+    "antiphonal",
+    "Vietnam"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "cheo",
+   "name": "Cheo",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Village musical theatre of Vietnam's Red River Delta, documented since the Ly and Tran dynasties. Its clown figure, the he cheo, holds a licensed place inside the form.",
+   "laws": [
+    "A song system of its own, built on delta folk melody",
+    "The he cheo clown's satirical licence as a structural convention",
+    "Village festival performance of historical and everyday stories"
+   ],
+   "keywords": [
+    "cheo",
+    "Red River Delta",
+    "he cheo",
+    "Vietnamese theatre",
+    "musical theatre"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "don-ca-tai-tu",
+   "name": "Don Ca Tai Tu",
+   "parents": [
+    "vietnamese-nha-nhac"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Southern Vietnamese amateur chamber music, inscribed by UNESCO in 2013. It emerged in the 19th century from Hue court and ritual music carried south, and is a system, not a scene.",
+   "laws": [
+    "Improvised ornament over twenty principal and seventy-two classical skeletal songs",
+    "Skeletal-melody improvisation law: the written line is a frame, not a score",
+    "A fixed chamber instrumentarium of lute, fiddle, zither and guitar in its adapted form"
+   ],
+   "keywords": [
+    "don ca tai tu",
+    "UNESCO",
+    "southern Vietnam",
+    "chamber music",
+    "vong co source"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "cai-luong",
+   "name": "Cai Luong",
+   "parents": [
+    "don-ca-tai-tu"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Reformed theatre of southern Vietnam, emerging in the 1910s and 1920s directly out of don ca tai tu. It became the dominant southern stage form, with its own companies and repertoire.",
+   "laws": [
+    "Drama sung through the vong co lament as its structural centrepiece",
+    "Direct descent from don ca tai tu chamber practice via ca ra bo",
+    "Commercial company repertoire of historical and contemporary plays"
+   ],
+   "keywords": [
+    "cai luong",
+    "vong co",
+    "reformed theatre",
+    "southern Vietnam",
+    "stage genre"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kroncong",
+   "name": "Kroncong",
+   "parents": [
+    "fado"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Indonesian song crystallised around 1880 from Portuguese song practice carried by the Mardijker and Tugu communities, and listed as Indonesian National Intangible Heritage in 2016. Gesang's Bengawan Solo of 1940 anchors its repertoire.",
+   "laws": [
+    "Interlocking cak and cuk strumming patterns",
+    "Pizzicato cello and bass under flute and violin",
+    "A composed song repertoire in Indonesian and Malay"
+   ],
+   "keywords": [
+    "kroncong",
+    "keroncong",
+    "Bengawan Solo",
+    "Gesang",
+    "Tugu"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kundiman",
+   "name": "Kundiman",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Filipino art song formalised by Francisco Santiago and Nicanor Abelardo in the decades around 1900, documented in the CCP Encyclopedia of Philippine Art. Its era runs from about 1880 to 1930.",
+   "laws": [
+    "Moderate triple metre throughout",
+    "A minor-key opening that must shift to the parallel major",
+    "A concert art-song repertoire of love and patriotic address"
+   ],
+   "keywords": [
+    "kundiman",
+    "Philippines",
+    "Santiago",
+    "Abelardo",
+    "art song"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "dondang-sayang",
+   "name": "Dondang Sayang",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Malay and Peranakan love-song duelling of Malacca, inscribed by UNESCO in 2018 and carried in Singapore's national genre taxonomy. The improvised verse exchange is the genre itself.",
+   "laws": [
+    "Improvised pantun quatrain duels between singers, in question and answer",
+    "A fixed asli-derived melodic frame under the exchange",
+    "Peranakan and Malay court and wedding repertoire"
+   ],
+   "keywords": [
+    "dondang sayang",
+    "pantun",
+    "Malacca",
+    "UNESCO",
+    "Peranakan"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "zapin",
+   "name": "Zapin",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Malay dance music of Hadhrami Arab derivation, codified in Johor. Its formal law runs from free improvisation to a fixed acceleration, the reverse of a medley.",
+   "laws": [
+    "A gambus or oud taksim opening in free rhythm",
+    "A sung core in fixed metre",
+    "A closing kopak or wainab acceleration section"
+   ],
+   "keywords": [
+    "zapin",
+    "Johor",
+    "gambus",
+    "kopak",
+    "Malay dance music"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "malay-ghazal",
+   "name": "Malay Ghazal",
+   "parents": [
+    "ghazal"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Johor's localisation of the ghazal, documented as a genre in its own right in Singapore's national genre lists. It is a derived genre, parented to the entered ghazal node, not a branch of it by name only.",
+   "laws": [
+    "Malay pantun quatrains sung in ghazal form",
+    "Salon ensemble of harmonium, violin, tabla and gambus",
+    "A Johor court and radio repertoire distinct from the Urdu and Persian ghazal"
+   ],
+   "keywords": [
+    "ghazal Melayu",
+    "Ghazal Johor",
+    "Johor",
+    "pantun",
+    "Malay ghazal"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "gambang-kromong",
+   "name": "Gambang Kromong",
+   "parents": [
+    "sundanese-gamelan"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Betawi Peranakan orchestra genre of Jakarta, documented in Wikipedia and the musicological literature. It fuses a Sundanese-derived gamelan with Chinese bowed lutes and a Jakarta songbook.",
+   "laws": [
+    "Gambang and kromong gamelan instruments fused with Chinese tehyan and kongahyan lutes",
+    "A distinct Betawi song repertoire",
+    "Wedding and festival orchestra function in Jakarta's Peranakan community"
+   ],
+   "keywords": [
+    "gambang kromong",
+    "Betawi",
+    "Jakarta",
+    "Peranakan",
+    "tehyan"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "cambodian-rock",
+   "name": "Cambodian Rock",
+   "parents": [
+    "rock",
+    "psychedelic-rock"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Phnom Penh rock of 1959 to 1975, with a standalone Wikipedia genre article: Sinn Sisamouth, Ros Serey Sothea and Pen Ran over Khmer melody and dance rhythm. The repertoire was extinguished with the Khmer Rouge in 1975.",
+   "laws": [
+    "Khmer pentatonic melody and vocal ornament over rock instrumentation",
+    "Romvong and saravan rhythms under the beat",
+    "A bounded repertoire from Baksey Cham Krong in 1959 to 1975"
+   ],
+   "keywords": [
+    "Cambodian rock",
+    "Sinn Sisamouth",
+    "Ros Serey Sothea",
+    "Phnom Penh",
+    "Khmer rock"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "rock": "fused",
+    "psychedelic-rock": "fused"
+   }
+  },
+  {
+   "id": "pop-yeh-yeh",
+   "name": "Pop Yeh-Yeh",
+   "parents": [
+    "pop",
+    "rock"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Malay beat-group pop of 1964 to 1969, documented in its own Wikipedia genre treatment. Its kugiran bands modelled themselves on British beat while building a Malay star system and repertoire.",
+   "laws": [
+    "Kugiran beat-group format: guitars, bass, drums and organ",
+    "Malay-language songs over a British-beat chassis",
+    "A bounded 1964 to 1969 star repertoire"
+   ],
+   "keywords": [
+    "pop yeh-yeh",
+    "kugiran",
+    "Malaysia",
+    "1960s Malay pop",
+    "beat group"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "pop": "fused",
+    "rock": "fused"
+   }
+  },
+  {
+   "id": "georgian-polyphony",
+   "name": "Georgian Polyphony",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Georgia's self-contained vocal polyphony system, proclaimed a UNESCO Masterpiece in 2001. Its fifteen or more regional dialects and sharp-dissonance harmony are documented in Wikipedia's Music of Georgia and the Grove tradition.",
+   "laws": [
+    "Three-part vocal polyphony in more than fifteen regional dialects",
+    "Three structural types: Svaneti complex polyphony, Kakheti drone dialogue, and western contrasting three-part singing",
+    "Sharp-dissonance harmonic law, with independent table, ritual and work repertoires"
+   ],
+   "keywords": [
+    "Georgian polyphony",
+    "UNESCO",
+    "Svaneti",
+    "Kakheti",
+    "supra"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "armenian-ashugh",
+   "name": "Armenian Ashugh",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Professional poet-singer art of Armenia, documented as the succession of the ancient gusans, with Sayat-Nova (1712 to 1795) as its codifier. Wikipedia's Music of Armenia treats gusan and ashugh art as a distinct tradition.",
+   "laws": [
+    "Poet-singers compose and perform their own verse-music as a profession",
+    "Kamancha and saz self-accompaniment",
+    "An independent song repertoire transmitted from the gusan line"
+   ],
+   "keywords": [
+    "ashugh",
+    "Sayat-Nova",
+    "gusan",
+    "Armenian",
+    "kamancha"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "azerbaijani-ashig",
+   "name": "Azerbaijani Ashig",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Saz bardic art of Azerbaijan, inscribed on UNESCO's Representative List in 2009. It is mugham's sibling, not its child: an epic and lyric tradition wholly distinct from the improvisational modal system.",
+   "laws": [
+    "Saz-accompanied epic dastan performance",
+    "Codified apprenticeship under the ustad to shagird system",
+    "A dastan and lyric repertoire separate from the mugham system"
+   ],
+   "keywords": [
+    "ashig",
+    "ashiq",
+    "UNESCO",
+    "saz",
+    "dastan"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kyrgyz-kuu",
+   "name": "Kyrgyz Kuu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Programmatic instrumental pieces for the komuz, documented in Grove's Central Asia article. It is the exact Kyrgyz parallel of the entered kazakh-kuy: if one passes, the other must.",
+   "laws": [
+    "Programmatic narrative pieces that tell a legend or event without words",
+    "Solo komuz performance",
+    "A named master repertoire transmitted by named komuz players"
+   ],
+   "keywords": [
+    "kyrgyz kuu",
+    "komuz",
+    "Kyrgyz",
+    "programmatic",
+    "kui"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "turkmen-mukamlar",
+   "name": "Turkmen Mukamlar",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Named cyclic instrumental suites for dutar, documented in Grove's Central Asia article under the bakshy tradition. They are distinct from shashmaqam's vocal maqam system; bakshy itself is the performer role, not the genre.",
+   "laws": [
+    "Named cyclic instrumental suites for the dutar",
+    "A fixed suite repertoire carried by the bakshy tradition",
+    "Instrumental, against shashmaqam's vocal maqam cycles"
+   ],
+   "keywords": [
+    "mukamlar",
+    "Turkmen",
+    "dutar",
+    "bakshy",
+    "Central Asia"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tajik-falak",
+   "name": "Tajik Falak",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Pamiri mountain song of devotional and philosophical character, with maintained genre treatment in Wikipedia's Falak article. It is separate from the shashmaqam the same culture also holds.",
+   "laws": [
+    "Devotional-philosophical mountain song of the Pamirs",
+    "Dutar, gidjak and setar accompaniment",
+    "A melodic and rhythmic identity distinct from shashmaqam"
+   ],
+   "keywords": [
+    "falak",
+    "Tajik",
+    "Pamir",
+    "devotional song",
+    "dutar"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "uzbek-estrada",
+   "name": "Uzbek Estrada",
+   "parents": [
+    "pop"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Uzbekistan's national estrada, documented as a genre in Kerstin Klenke's Routledge monograph The Sound State of Uzbekistan, with a Tashkent Institute of National Estrada and a founder figure in Botir Zokirov. This is the named verdict on the Central Asian popular residual class.",
+   "laws": [
+    "National-language orchestral televised song",
+    "Uzbek melody fused with Soviet variety-pop stagecraft",
+    "State institution transmission: the Estrada Orchestra of 1957 and the Tashkent institute"
+   ],
+   "keywords": [
+    "uzbek estrada",
+    "milliy estrada",
+    "Botir Zokirov",
+    "Klenke",
+    "Soviet variety"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kunqu",
+   "name": "Kunqu",
+   "parents": [
+    "chinese-classical-music",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The oldest surviving major Chinese opera form, refined in Kunshan in the 16th century and proclaimed a UNESCO Masterpiece in 2001. The Peony Pavilion heads a repertoire of more than thirty pieces still performed.",
+   "laws": [
+    "Qupai labelled-tune system led by the qudi flute",
+    "Refined water-mill vocal line",
+    "Literary chuanqi libretti sung in Wu-inflected stage diction"
+   ],
+   "keywords": [
+    "kunqu",
+    "Kun opera",
+    "UNESCO",
+    "Peony Pavilion",
+    "qupai"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "chinese-classical-music": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "qinqiang",
+   "name": "Qinqiang",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Shaanxi opera built on the bangzi clapper tune system, the ancestor form of the whole bangzi family. It carries a large regional repertoire in a high, forceful vocal style.",
+   "laws": [
+    "Bangzi clapper-accompanied arias",
+    "High, forceful Shaanxi vocal style",
+    "The huanyin and kuyin modal pair, joy and bitterness, governs expression"
+   ],
+   "keywords": [
+    "qinqiang",
+    "bangzi",
+    "Shaanxi opera",
+    "clapper opera",
+    "huanyin kuyin"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "peking-opera",
+   "name": "Peking Opera",
+   "parents": [
+    "kunqu",
+    "qinqiang"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "China's national opera form, fully formed by 1845 from Hui opera, Kunqu, Qinqiang and Han opera, and inscribed by UNESCO in 2010. Its repertoire runs to more than fourteen hundred works.",
+   "laws": [
+    "Arias built only on the xipi and erhuang tune families, over a jinghu-led orchestra",
+    "The sheng, dan, jing and chou role system",
+    "Speech, song, dance and combat as four codified skills"
+   ],
+   "keywords": [
+    "peking opera",
+    "jingju",
+    "UNESCO",
+    "xipi",
+    "erhuang"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "kunqu": "fused",
+    "qinqiang": "fused"
+   }
+  },
+  {
+   "id": "cantonese-opera",
+   "name": "Cantonese Opera",
+   "parents": [
+    "kunqu"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cantonese-language opera localised in Guangdong from Kun and Yiyang tunes in the late Ming and early Qing, inscribed by UNESCO in 2009 on a joint Guangdong, Hong Kong and Macao nomination. It is distinct from Shaoxing Yue opera.",
+   "laws": [
+    "Sung and spoken entirely in Cantonese",
+    "Bangqiang and qupai tune families",
+    "The wenwusheng civil-and-martial lead, combining singing with Shaolin-derived stage combat"
+   ],
+   "keywords": [
+    "cantonese opera",
+    "yueju",
+    "UNESCO",
+    "Guangdong",
+    "wenwusheng"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sichuan-opera",
+   "name": "Sichuan Opera",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Sichuan opera, unique among Chinese forms for synthesising five vocal systems inside one repertoire. Its codified special techniques, bianlian face-changing among them, are structural set pieces of the form.",
+   "laws": [
+    "Five vocal systems combined in one repertoire: gaoqiang, kunqiang, huqin, tanxi and dengdiao",
+    "Gaoqiang chorus-led singing",
+    "Codified special techniques including bianlian and fire-breathing"
+   ],
+   "keywords": [
+    "sichuan opera",
+    "chuanju",
+    "bianlian",
+    "face changing",
+    "gaoqiang"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "huangmei-opera",
+   "name": "Huangmei Opera",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Folk opera crystallised in Anhui in the 19th century from tea-picking song, carried nationwide by The Heavenly Match. It is named among the nationally performed forms in the Chinese opera reference surveys.",
+   "laws": [
+    "Natural, speech-close singing from Huangmei tea-picking song",
+    "Plain folk costuming",
+    "Short and full-length plays on ordinary people and fairy-tale subjects"
+   ],
+   "keywords": [
+    "huangmei opera",
+    "Anhui",
+    "tea-picking song",
+    "Heavenly Match",
+    "folk opera"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "yue-opera",
+   "name": "Yue Opera",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Shaoxing opera, the second most popular Chinese opera form nationally, originating in Shengzhou in 1906. The Butterfly Lovers heads its Wu-dialect lyric repertoire.",
+   "laws": [
+    "Lyrical Wu-dialect singing in thirteen named performer schools",
+    "Scholar-and-beauty romance repertoire",
+    "Female performers in both female and young-scholar male roles as the normative casting"
+   ],
+   "keywords": [
+    "yue opera",
+    "Shaoxing opera",
+    "Butterfly Lovers",
+    "all-female",
+    "Wu dialect"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "pingju",
+   "name": "Pingju",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Hebei opera formed in Tangshan in the 1910s from lotus song and bangzi, named among the five great forms in maintained surveys. Against the historical-only norm of older forms, it admitted modern-life subjects from its origin.",
+   "laws": [
+    "Bangzi-derived arias in natural voice and Tangshan diction",
+    "Contemporary and domestic subjects admitted from the form's origin",
+    "A repertoire of modern-life plays alongside historical pieces"
+   ],
+   "keywords": [
+    "pingju",
+    "Tangshan",
+    "Hebei opera",
+    "lianhualao",
+    "five great forms"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "yu-opera",
+   "name": "Yu Opera",
+   "parents": [
+    "qinqiang"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Henan opera, a five-great-forms member with the largest troupe base of any Chinese form, crystallised in Kaifeng in the early 20th century along the Henan bangzi line from qinqiang.",
+   "laws": [
+    "High, bright bangzi arias in Henan diction",
+    "A strong dan female-role tradition",
+    "Historical repertoire performed by large permanent troupes"
+   ],
+   "keywords": [
+    "yu opera",
+    "yuju",
+    "Henan bangzi",
+    "Kaifeng",
+    "five great forms"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "taiwanese-opera",
+   "name": "Taiwanese Opera",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The only Han traditional drama form originating in Taiwan, formed in Yilan from Zhangzhou folk song and designated an Important Traditional Performing Art in 2009.",
+   "laws": [
+    "Sung in Taiwanese Hokkien, literary and colloquial registers mixed",
+    "The qizidiao seven-character tune and kudiao crying tune as core melodies",
+    "A kezaixian-led ensemble"
+   ],
+   "keywords": [
+    "taiwanese opera",
+    "gezaixi",
+    "Yilan",
+    "Hokkien",
+    "qizidiao"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "nanyin",
+   "name": "Nanyin",
+   "parents": [
+    "chinese-classical-music"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Minnan chamber canon formed in Quanzhou by the Song dynasty, inscribed by UNESCO in 2009. It is a separate canon from the entered Chinese classical entry, whose concept names yayue, guqin and Jiangnan sizhu only.",
+   "laws": [
+    "Sung in Quanzhou dialect by a five-musician ensemble led by the horizontal pipa and dongxiao",
+    "Slow, elegant heterophony",
+    "A gongche-notated fixed repertoire of two to three thousand scores in zhi, pu and qu categories"
+   ],
+   "keywords": [
+    "nanyin",
+    "nanguan",
+    "Quanzhou",
+    "UNESCO",
+    "gongche"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "guangdong-music",
+   "name": "Guangdong Music",
+   "parents": [
+    "cantonese-opera",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cantonese instrumental genre that emerged as independent in the 1920s and 1930s from Cantonese opera interludes, with its own Springer encyclopedia entry and a repertoire of five hundred to a thousand tunes. The gaohu was invented for it by Lu Wencheng.",
+   "laws": [
+    "Small sizhu ensemble led by the gaohu",
+    "Bright, ornamented Pearl River Delta tunes from opera interludes and new compositions",
+    "Western instruments admitted without changing the tune system"
+   ],
+   "keywords": [
+    "Guangdong music",
+    "Cantonese music",
+    "gaohu",
+    "Lu Wencheng",
+    "sizhu"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "cantonese-opera": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "teochew-string-music",
+   "name": "Teochew String Music",
+   "parents": [
+    "chinese-classical-music"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Chaozhou string chamber music, classed as sizhu but strings-only, with a modal system in which mode means motif, ornament and intonation together. Chaozhou music entered China's first national heritage list in 2006.",
+   "laws": [
+    "Strings-only chamber ensemble led by the erxian",
+    "Variation suites, taoqu, on stock qupai melodies",
+    "Modes defined by motif, ornament and intonation, including the characteristic huowu mode"
+   ],
+   "keywords": [
+    "teochew string music",
+    "Chaozhou xianshi",
+    "erxian",
+    "taoqu",
+    "huowu"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "suzhou-pingtan",
+   "name": "Suzhou Pingtan",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Suzhou narrative art some four hundred years old, first on China's national heritage list in 2006. It fuses pinghua spoken epic and tanci sung narrative in one performance, in Suzhou dialect.",
+   "laws": [
+    "Pinghua speech and tanci song performed as one art, under the five skills of shuo, xue, tan, chang and yan",
+    "Tanci accompanied only by sanxian and pipa",
+    "Long-chapter stories serialised in teahouse and bookhouse performance, in named singing schools"
+   ],
+   "keywords": [
+    "suzhou pingtan",
+    "pingtan",
+    "tanci",
+    "Suzhou dialect",
+    "quyi"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tibetan-opera",
+   "name": "Tibetan Opera",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Ache lhamo, Tibetan sung theatre attributed to Thang Tong Gyalpo in the 15th century and inscribed by UNESCO in 2009. Its classic repertoire is a closed canon of eight or nine namthar scripts.",
+   "laws": [
+    "Masked sung theatre on an open circular ground around a central ritual tree",
+    "Narrator-led namthar arias over drum and cymbals alone",
+    "Repertoire drawn from Buddhist folk tales and Tibetan historical legend"
+   ],
+   "keywords": [
+    "tibetan opera",
+    "ache lhamo",
+    "UNESCO",
+    "namthar",
+    "Thang Tong Gyalpo"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "uyghur-muqam",
+   "name": "Uyghur Muqam",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "The Uyghur twelve muqam, systematised at the 16th century Yarkent Khanate court, proclaimed by UNESCO in 2005 and canonised in the 1950s from Turdi Ahun. It is a distinct canon from the entered shashmaqam and Azerbaijani mugham: different language, suite architecture and repertoire.",
+   "laws": [
+    "Twelve modal suites, each in the fixed chong naghma, dastan and mashrap sequence",
+    "Classical Uyghur poetic texts",
+    "Satar and dutar-led oasis ensembles, with Dolan, Turpan and Hami regional systems as branches"
+   ],
+   "keywords": [
+    "uyghur muqam",
+    "on ikki muqam",
+    "UNESCO",
+    "Yarkent",
+    "Turdi Ahun"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "urtiin-duu",
+   "name": "Urtiin Duu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Mongolian long song, inscribed by UNESCO in 2008 as one of the two major Mongolian song forms. It is a ritual repertoire for weddings, naadam and lifecycle feasts, distinct from the short song.",
+   "laws": [
+    "Each syllable stretched through long ornamented melisma over free rhythm",
+    "Very wide range with falsetto leaps",
+    "Ritual, not entertainment, placement in nomadic celebration"
+   ],
+   "keywords": [
+    "urtiin duu",
+    "long song",
+    "Mongolia",
+    "UNESCO",
+    "naadam"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "khoomei",
+   "name": "Khoomei",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Mongolian throat singing, inscribed by UNESCO in 2010 as a traditional art. It is admitted under the traditions doctrine, not as a song genre: it carries named internal styles, a transmitted repertoire and its own pedagogy, which a mere technique label does not.",
+   "laws": [
+    "One singer produces a low drone and a simultaneous overtone melody by reshaping throat, tongue and nasal resonances",
+    "Named resonance styles govern timbre: kharkhiraa, isgeree, bagalzuuryn, tseejiin",
+    "Melodies imitate wind, water and birdsong"
+   ],
+   "keywords": [
+    "khoomei",
+    "throat singing",
+    "Mongolia",
+    "UNESCO",
+    "kharkhiraa"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "pansori",
+   "name": "Pansori",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Korean epic song originating in the 17th century southwest, proclaimed by UNESCO in 2003 and designated Korean National Intangible Heritage Number 5 in 1964. Five of an original twelve batang survive as a closed core repertoire.",
+   "laws": [
+    "One singer and one buk drummer only",
+    "Alternation of chang song, aniri speech and ballim gesture through jangdan cycles",
+    "Trained rough vocal production prized over smoothness"
+   ],
+   "keywords": [
+    "pansori",
+    "UNESCO",
+    "sorikkun",
+    "gosu",
+    "batang"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sinawi",
+   "name": "Sinawi",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Improvised shamanic ensemble music of Korea, documented in Garland and Korean Heritage references as the source genre of sanjo. It is a named genre of minsogak, distinct from court music and from pansori.",
+   "laws": [
+    "Ensemble collective improvisation rooted in shaman ritual music",
+    "A lead melodic instrument improvises over jangdan cycles while the ensemble answers",
+    "No fixed score"
+   ],
+   "keywords": [
+    "sinawi",
+    "Korean shaman music",
+    "jangdan",
+    "minsogak",
+    "improvisation"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sanjo",
+   "name": "Sanjo",
+   "parents": [
+    "pansori",
+    "sinawi"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Solo instrumental genre developed about 1890 by Kim Chang-jo for gayageum, from sinawi and pansori as Korean Heritage references document. Its schools, the ryu, are designated national heritage by instrument.",
+   "laws": [
+    "Solo melodic instrument with janggu only",
+    "One unbroken movement through jangdan cycles from jinyangjo, the slowest, to the fastest",
+    "Each school is a fixed melodic corpus attributed to its founder"
+   ],
+   "keywords": [
+    "sanjo",
+    "gayageum",
+    "Kim Chang-jo",
+    "jangdan",
+    "ryu"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "pansori": "fused",
+    "sinawi": "fused"
+   }
+  },
+  {
+   "id": "jiuta",
+   "name": "Jiuta",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The founding shamisen song genre of Kamigata, created and taught by the Todoza blind guild. The reference literature documents it as the predecessor from which nagauta and joruri stem.",
+   "laws": [
+    "Shamisen song of the Kamigata region in the in, or miyako-bushi, scale",
+    "Utaimono lyric form, voice and shamisen as one part",
+    "Tegoto instrumental interludes inside longer pieces"
+   ],
+   "keywords": [
+    "jiuta",
+    "shamisen",
+    "Kamigata",
+    "Todoza",
+    "tegotomono"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "nagauta",
+   "name": "Nagauta",
+   "parents": [
+    "jiuta"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Long shamisen song of kabuki, crystallised in the 18th century as the theatre's lyric music. Britannica documents a repertoire of over a hundred standard pieces and a concert form, ozashiki nagauta, independent of the stage.",
+   "laws": [
+    "Long shamisen song accompanying kabuki dance and reflective interludes",
+    "Singer-shamisen players with a Noh-derived hayashi of flute and three drums",
+    "Narrative carried by lyric image, not plot exposition"
+   ],
+   "keywords": [
+    "nagauta",
+    "kabuki",
+    "shamisen",
+    "hayashi",
+    "ozashiki"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "gidayu-bushi",
+   "name": "Gidayu-bushi",
+   "parents": [
+    "jiuta"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Narrative shamisen style created by Takemoto Gidayu, whose theatre opened in Osaka in 1684, for ningyo joruri puppet theatre. Britannica names it the most demanding of the narrative styles; the Chikamatsu repertoire is its canon.",
+   "laws": [
+    "One tayu chanter voices every character and all commentary alone",
+    "Futozao thick-neck shamisen sets scene and tempo",
+    "Emotional states, not events, carry the narration"
+   ],
+   "keywords": [
+    "gidayu-bushi",
+    "bunraku",
+    "Takemoto Gidayu",
+    "Chikamatsu",
+    "tayu"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sokyoku",
+   "name": "Sokyoku",
+   "parents": [
+    "gagaku"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The koto genre established in the 17th century by Yatsuhashi Kengyo, in parallel to jiuta: jiuta for shamisen, sokyoku for koto, each with its own repertoire in the sankyoku literature. The koto itself entered Japan in the gagaku ensemble.",
+   "laws": [
+    "Solo and sung koto music in hirajoshi tuning",
+    "Danmono sectional pieces built as chains of variations",
+    "Left-hand oshide pitch-bending as a core expressive law"
+   ],
+   "keywords": [
+    "sokyoku",
+    "koto",
+    "Yatsuhashi Kengyo",
+    "Rokudan",
+    "hirajoshi"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "honkyoku",
+   "name": "Honkyoku",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The shakuhachi repertoire of the Fuke sect's komuso monks, transmitted as named pieces within temple lineages, the Kinko school's thirty-six among them. Its practice is suizen, blowing Zen: meditation, not concert display.",
+   "laws": [
+    "Solo shakuhachi played as meditation, not concert display",
+    "Breath-led phrases with ma, silence, as structure",
+    "A named honkyoku repertoire transmitted within temple lineages"
+   ],
+   "keywords": [
+    "honkyoku",
+    "shakuhachi",
+    "komuso",
+    "suizen",
+    "Kinko"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tsugaru-jamisen",
+   "name": "Tsugaru-jamisen",
+   "parents": [
+    "folk",
+    "jiuta"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Solo shamisen genre developed in 19th century Tsugaru by bosama blind musicians, out of folk-song accompaniment and into solo display. Tsugaru Jonkara Bushi is its canonical piece.",
+   "laws": [
+    "Futozao shamisen played with percussive bachi strikes on body and strings",
+    "Fast, loud, improvisatory solo treatment of Tsugaru folk melodies",
+    "Accompaniment origin subordinated to solo display"
+   ],
+   "keywords": [
+    "tsugaru-jamisen",
+    "shamisen",
+    "Tsugaru",
+    "bosama",
+    "jonkara"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "jiuta": "fused"
+   }
+  },
+  {
+   "id": "ryukyuan-classical-music",
+   "name": "Ryukyuan Classical Music",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Court music of the Ryukyu Kingdom's Shuri court, the koten half of the accepted koten and minyo dichotomy in the Okinawan reference literature. It is a court canon parallel to gagaku and Korean court music, not a branch of either.",
+   "laws": [
+    "The singer accompanies himself on sanshin in slow, long-ornamented court song",
+    "Heterophonic texture on a single melodic line",
+    "The Ryukyu scale and kunkunshi notation govern transmission"
+   ],
+   "keywords": [
+    "ryukyu koten ongaku",
+    "uzagaku",
+    "sanshin",
+    "kunkunshi",
+    "Okinawa"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "yukar",
+   "name": "Yukar",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Ainu epic song, one of the tradition's two major genre groups in the reference literature, with named sub-classes of divine and heroic epics. The memorised epics are sung as single-voice monologue, the gods narrating as themselves in the kamuy yukar.",
+   "laws": [
+    "Long epics sung from memory as a single-voice melodic chant",
+    "A fixed refrain, the sakehe, punctuates the narrative",
+    "Rhythm beaten with a stick on a wooden resonator, in first-person narration"
+   ],
+   "keywords": [
+    "yukar",
+    "Ainu",
+    "kamuy yukar",
+    "sakehe",
+    "epic song"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "xinyao",
+   "name": "Xinyao",
+   "parents": [
+    "mandopop"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Singapore Mandarin songwriting coined in 1982, with a Singapore National Library encyclopedia entry, a National Heritage Board heritage inventory listing and a Grove entry. Its repertoire runs from the 1984 album Mingtian 21 onward, in documented descent from the Taiwanese campus folk movement.",
+   "laws": [
+    "Mandarin ballads composed, written and performed by Singaporean youths themselves",
+    "Guitar-led simple accompaniment",
+    "Themes restricted to school life, friendship, teenage romance and Singapore places"
+   ],
+   "keywords": [
+    "xinyao",
+    "Singapore",
+    "Mandarin ballads",
+    "campus folk",
+    "Mingtian"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "hawaiian-music",
+   "name": "Hawaiian Music",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Hawaiian-language song formed in the 19th century from mele chant tradition fused with missionary himeni hymnody from about 1820 and imported string instruments. It is a maintained genre name in RYM and Every Noise and in Smithsonian Folkways' Musics of Hawai'i; its absence left the entered slack-key-guitar without a Hawaiian parent. One regional worker dissented, calling it an umbrella; the preponderance of maintained genre references carries the add.",
+   "laws": [
+    "Hawaiian-language song built on mele poetic conventions, with kaona veiled second meaning",
+    "Close vocal harmony and falsetto, leo ki'eki'e, with the register break, ha'i, emphasised rather than smoothed",
+    "Songs close with the short vamp turnaround"
+   ],
+   "keywords": [
+    "Hawaiian music",
+    "mele",
+    "himeni",
+    "kaona",
+    "falsetto",
+    "vamp"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "himene-tarava",
+   "name": "Himene Tarava",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Tahitian multipart choral singing originated at Tubuai in 1844, remaking missionary hymn material through Polynesian chant practice. Its competitive repertoire centres on the Heiva festival, held since 1881.",
+   "laws": [
+    "Unaccompanied large choir with named voice parts: perepere, fa'aaraara, maru, huti, haruru, ha'u",
+    "A solo fa'aaraara starts each stanza and the parts enter one by one",
+    "Phrases end on a dropped pitch, with men's rhythmic ha'u grunts under women's ornamented top voices"
+   ],
+   "keywords": [
+    "himene tarava",
+    "Tahiti",
+    "Heiva",
+    "fa'aaraara",
+    "Polynesian choir"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "lakalaka",
+   "name": "Lakalaka",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Tongan sung speech and dance developed in the 19th century from me'elaufola, proclaimed a UNESCO Masterpiece in 2003. A single work may run thirty minutes and employ several hundred performers.",
+   "laws": [
+    "Sung speech and multipart singing performed by the dancers themselves, men and women in opposed rows",
+    "A punake composes text, music and choreography as one work for a specific occasion",
+    "Little or no instrumental accompaniment"
+   ],
+   "keywords": [
+    "lakalaka",
+    "Tonga",
+    "UNESCO",
+    "punake",
+    "sung speech"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "melanesian-stringband",
+   "name": "Melanesian Stringband",
+   "parents": [
+    "folk",
+    "pop"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The dominant popular genre of Papua New Guinea, the Solomons and Vanuatu, documented in the Garland Melanesia literature: string bands first recorded in the early 1950s and commonplace by the 1960s, carried by a local-language cassette industry.",
+   "laws": [
+    "Acoustic guitars and ukuleles in hard-strummed, lightly swinging rhythm",
+    "Close part-harmony singing in local languages and Tok Pisin or Bislama",
+    "A homemade bass instrument marks the pulse"
+   ],
+   "keywords": [
+    "stringband",
+    "Papua New Guinea",
+    "Melanesia",
+    "Tok Pisin",
+    "Paramana Strangers"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "pop": "fused"
+   }
+  },
+  {
+   "id": "sanaani-song",
+   "name": "Song of Sana'a",
+   "parents": [],
+   "status": "established",
+   "featured": false,
+   "concept": "Al-Ghina al-San'ani, the sung poetry tradition of Sana'a, proclaimed by UNESCO in 2003. Its poetic traditions date from the 14th century; it meets the classical-forms doctrine as the other entered canons do, and was a conspicuous hole beside them.",
+   "laws": [
+    "Solo singer on qanbus or oud, with the sahn nuhasi copper tray",
+    "The three-stage accelerating qawma suite: das'a, wasta, sari'",
+    "A revered canonical repertoire of humayni and classical poetry"
+   ],
+   "keywords": [
+    "ghina san'ani",
+    "Sana'a song",
+    "Yemen",
+    "UNESCO",
+    "qanbus",
+    "qawma"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "malhun",
+   "name": "Malhun",
+   "parents": [
+    "andalusi-classical-music"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Maghrebi sung poetry that emerged in the Tafilalet in the 15th century, inscribed by UNESCO in 2023. It borrows modes from the Andalusi canon it sits under, but its dialectal qasida form is its own.",
+   "laws": [
+    "Dialectal-Arabic qasida sung solo in five codified metres, the bouhour",
+    "Verses broken by the harba refrain",
+    "A closing dridka acceleration"
+   ],
+   "keywords": [
+    "malhun",
+    "Morocco",
+    "Tafilalet",
+    "UNESCO",
+    "harba",
+    "qasida"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "samri",
+   "name": "Samri",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Najdi sung tradition about three hundred years old. Garland's Encyclopedia of World Music calls the samiri the richest repertoire in Saudi Arabia.",
+   "laws": [
+    "Nabati poetry sung antiphonally by two kneeling rows",
+    "Tar frame drum accompaniment at night gatherings, the samar",
+    "Exactly two rhythmic cycles carry the whole repertoire"
+   ],
+   "keywords": [
+    "samri",
+    "Najd",
+    "Saudi Arabia",
+    "Nabati poetry",
+    "tar",
+    "samar"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "stambeli",
+   "name": "Stambeli",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Tunisian music and possession rite, first evidenced in writing in the 1700s. Its references assert a distinct genre with a Bori-derived spirit pantheon and its own Dar Barnu and zawiya schools, parallel to but not identical with Moroccan gnawa.",
+   "laws": [
+    "Gumbri and shqashiq iron clappers drive the invocations",
+    "Sung invocation through a Bori-derived pantheon of spirits",
+    "A healing possession rite as the performance frame"
+   ],
+   "keywords": [
+    "stambeli",
+    "Tunisia",
+    "gumbri",
+    "shqashiq",
+    "possession rite"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sawt",
+   "name": "Sawt",
+   "parents": [
+    "arabic-classical-music",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Urban Gulf song of Kuwait and Bahrain, with masters recorded from Abdallah al-Faraj to the 1932 HMV Baghdad sessions. Qatar Digital Library corroborates it as the traditional urban Gulf musical genre.",
+   "laws": [
+    "Solo oud and mirwas, later violin, setting classical or Nabati poetry",
+    "Sherbaka interlocking clapping",
+    "A closing tawshih fragment ends the song"
+   ],
+   "keywords": [
+    "sawt",
+    "Kuwait",
+    "Bahrain",
+    "Gulf song",
+    "tawshih",
+    "mirwas"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "arabic-classical-music": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "fijiri",
+   "name": "Fijiri",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Pearl divers' vocal repertoire of Bahrain and Kuwait, inscribed by UNESCO in 2021 and dated by Smithsonian Folkways and Aramco sources to the late 19th century. It is a self-contained repertoire system, not a work-song umbrella.",
+   "laws": [
+    "A nahham lead singer over male chorus, mirwas and jahlah",
+    "Eight named internal song genres, including bahri, adsani and mkholfi",
+    "Voices and clapping carry the sea work's rhythms ashore"
+   ],
+   "keywords": [
+    "fijiri",
+    "pearl divers",
+    "Bahrain",
+    "UNESCO",
+    "nahham",
+    "mirwas"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "liwa",
+   "name": "Liwa",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Afro-Arab dance music of the Gulf, Oman and Makran, about two hundred years old. Its Swahili singing records its East African formation inside the Gulf's port culture.",
+   "laws": [
+    "A mizmar or surnay shawm as the sole melodic voice",
+    "Three drums and struck metal idiophone under it",
+    "Singing in Swahili, in a circling dance"
+   ],
+   "keywords": [
+    "liwa",
+    "Oman",
+    "Gulf",
+    "surnay",
+    "Swahili",
+    "Afro-Arab"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "aita",
+   "name": "Aita",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Bedouin song style of Morocco's Atlantic plains, with named regional variants and a 19th century repertoire crowned by Kharboucha. The settled record already makes aita the documented parent of moroccan-chaabi; until now that parent had no entry.",
+   "laws": [
+    "Cheikhat-led troupes sing long suite-like laments",
+    "Violin and frame drums accompany",
+    "Named regional variants: Marsaouia, Zaaria, Haouzia"
+   ],
+   "keywords": [
+    "aita",
+    "Morocco",
+    "cheikhat",
+    "Kharboucha",
+    "Atlantic plains"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "haqeeba",
+   "name": "Haqeeba",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Foundational style of modern Sudanese popular music, formed in 1920s Omdurman and carried by 78s and Radio Omdurman. Its basis is a maintained country-article treatment rather than a dedicated genre article, the weakest basis in this batch, and it is flagged as such.",
+   "laws": [
+    "Lead singer and shayyalin chorus over the tar frame drum alone",
+    "Fusha-inflected poetry in pentatonic melody",
+    "A named recording canon from Sarour and Khalil Farah to Aisha al-Falatiya"
+   ],
+   "keywords": [
+    "haqeeba",
+    "Sudan",
+    "Omdurman",
+    "Radio Omdurman",
+    "tar"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "fantezi",
+   "name": "Fantezi",
+   "parents": [
+    "ottoman-classical-music",
+    "turkish-folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Turkish commercial vocal genre of the 1920s to 1980s, arising from the commercialisation of Turkish classical music and kanto. Its references distinguish it from arabesque: sectional free form against arabesque's steady emotive form.",
+   "laws": [
+    "A vocal work in several sections, each in a different tempo and method",
+    "Makam melody commercialised through folk song",
+    "The taverna and gazino stage as its venue"
+   ],
+   "keywords": [
+    "fantezi",
+    "Turkey",
+    "kanto",
+    "gazino",
+    "commercial classical"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "ottoman-classical-music": "fused",
+    "turkish-folk": "fused"
+   }
+  },
+  {
+   "id": "mezoued",
+   "name": "Mezoued",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Working-class urban genre of 1950s Tunis, banned from state airwaves in its first decades, with a star repertoire from Hedi Habbouba to Samir Loussif. The genre is the bagpipe-led song repertoire, not the instrument alone.",
+   "laws": [
+    "The mizwad bagpipe and darbouka drive the songs",
+    "Tunisian modal rhythms under Derja singing",
+    "Working-class urban repertoire of Tunis"
+   ],
+   "keywords": [
+    "mezoued",
+    "Tunisia",
+    "mizwad",
+    "darbouka",
+    "Habbouba"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sakara",
+   "name": "Sakara",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Yoruba genre of 1930s Lagos, with a Wikipedia genre article and infobox. It is the documented eldest sibling of the entered Yoruba family of juju, apala and fuji.",
+   "laws": [
+    "Goje fiddle and the clay sakara frame drum",
+    "Slow, melismatic, philosophical praise song",
+    "A recorded canon from Abibu Oluwa to Yusuf Olatunji's Philips catalogue"
+   ],
+   "keywords": [
+    "sakara",
+    "Yoruba",
+    "Lagos",
+    "goje",
+    "Yusuf Olatunji"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "waka",
+   "name": "Waka",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Islamic-oriented Yoruba genre, older than juju and fuji, with a dedicated Wikipedia article. Batile Alake made the first waka album; Salawa Abeni was crowned Queen of Waka in 1992.",
+   "laws": [
+    "Women-led call-and-response singing",
+    "Gangan and bata percussion, melody carried by voice rather than guitar",
+    "Islamic moral and praise repertoire"
+   ],
+   "keywords": [
+    "waka",
+    "Yoruba",
+    "Batile Alake",
+    "Salawa Abeni",
+    "gangan"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "famo",
+   "name": "Famo",
+   "parents": [
+    "marabi",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Lesotho's most prominent genre per its country literature, born in 1920s migrant-labour shebeens as an outgrowth of koriana marabi. Its recording canon runs from Tau ea Matsekha in the late 1960s onward.",
+   "laws": [
+    "Koriana accordion, moropa tin drum and bottle-cap jangles",
+    "Competitive Sesotho singing",
+    "Migrant-labour shebeen origin and repertoire"
+   ],
+   "keywords": [
+    "famo",
+    "Lesotho",
+    "koriana",
+    "accordion",
+    "shebeen"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "marabi": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "qaraami",
+   "name": "Qaraami",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Somali love song set to the oud by Abdullahi Qarshe in the 1940s and 1950s, out of the 1930s Zeila poetry movement. Ethnomusicology journal literature documents its canon of transcribed melodies and named singers.",
+   "laws": [
+    "Intimate oud, the kaban, accompaniment",
+    "Melismatic singing of love poetry",
+    "Sparse, voice-led arrangement"
+   ],
+   "keywords": [
+    "qaraami",
+    "Somalia",
+    "oud",
+    "kaban",
+    "Qarshe",
+    "Zeila"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kadongo-kamu",
+   "name": "Kadongo Kamu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Uganda's first popular genre per Wikipedia's Music of Uganda, with a dedicated genre article and infobox. This add reverses Coverage Pass 1's grouped rejection on stronger evidence, on the seggae and maloya reversal precedent.",
+   "laws": [
+    "One guitar only",
+    "Long Luganda narrative songs foregrounding story over dance rhythm and chorus",
+    "A founder and master canon from Masagazi and Wamala to Basudde and Kafeero"
+   ],
+   "keywords": [
+    "kadongo kamu",
+    "Uganda",
+    "one guitar",
+    "Luganda",
+    "Basudde"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "igbo-highlife",
+   "name": "Igbo Highlife",
+   "parents": [
+    "highlife",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Igbo-language highlife with a Wikipedia genre article and infobox: Osadebe, Oliver De Coque, the Oriental Brothers and Celestine Ukwu. It is the named residual class of West African guitar dance families in its clearest documented form.",
+   "laws": [
+    "Fingerstyle guitar bands with horns",
+    "Igbo proverb repertoire sung in Igbo",
+    "Highlife's dance-band frame carried in a regional language and guitar practice"
+   ],
+   "keywords": [
+    "Igbo highlife",
+    "Osadebe",
+    "Oliver De Coque",
+    "Oriental Brothers",
+    "guitar highlife"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "highlife": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "gumbe",
+   "name": "Gumbe",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Guinea-Bissau's polyrhythmic fusion genre, with a dedicated Wikipedia article and a Journal of International Library of African Music study. Its modern form dates from Ernesto Dabo's 1973 recording and Super Mama Djombo. The add reverses Pass 1's grouped rejection on stronger evidence; the infobox's zouk origin line conflicts with the country article's traditional-fusion account, and the contest is recorded here.",
+   "laws": [
+    "A fusion of some ten Bissau-Guinean folk traditions, the tina water drum at the core",
+    "Singing in Kriol",
+    "Polyrhythmic ensemble practice across the fused traditions"
+   ],
+   "keywords": [
+    "gumbe",
+    "Guinea-Bissau",
+    "Kriol",
+    "Super Mama Djombo",
+    "tina"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "assiko",
+   "name": "Assiko",
+   "parents": [
+    "palm-wine"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cameroonian palm-wine variant created as a rhythm by Jean Bikoko Aladin and popular around independence. Its bottle-and-cutlery percussion is a signature no other palm-wine entry carries, and the references document it as an ancestor of makossa's guitar style.",
+   "laws": [
+    "A singer-guitarist plus a percussionist striking an empty bottle with cutlery",
+    "Palm-wine tempo raised to a dance",
+    "Guitar practice ancestral to makossa"
+   ],
+   "keywords": [
+    "assiko",
+    "Cameroon",
+    "palm-wine",
+    "Jean Bikoko",
+    "bottle percussion"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "boeremusiek",
+   "name": "Boeremusiek",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "South African and Namibian concertina dance music formed in the 19th century from European dance forms meeting indigenous music and minstrelsy, with a Bloomsbury Encyclopedia entry and a recorded canon from the 1930s. Preservation institutions maintain it as a named genre.",
+   "laws": [
+    "Concertina-led instrumental dance music, mostly without vocals or drums",
+    "A codified local set: vastrap, a South African invention, with wals, settees, polka and mazurka",
+    "A named recorded repertoire maintained by preservation societies"
+   ],
+   "keywords": [
+    "boeremusiek",
+    "concertina",
+    "vastrap",
+    "South Africa",
+    "dance music"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "bend-skin",
+   "name": "Bend-Skin",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Urban Cameroonian popular music popular from 1993 in Douala's New-Bell quarter, documented in its own Wikipedia treatment, with a 21st century revival on record.",
+   "laws": [
+    "Drums and soda-can maracas only",
+    "A vocalist alternating song and rap in Medumba and Bamileke languages",
+    "A named repertoire from Kouchouam Mbada to Andre-Marie Tala"
+   ],
+   "keywords": [
+    "bend-skin",
+    "Cameroon",
+    "Douala",
+    "Medumba",
+    "maracas"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "kidandali",
+   "name": "Kidandali",
+   "parents": [
+    "kadongo-kamu",
+    "soukous",
+    "dancehall"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Luganda band music of mid-1990s Kampala, with a dedicated Wikipedia genre article and infobox naming kadongo kamu, soukous and dancehall as its origins. The Eagles Production canon runs from Semakula and Mayinja to Chameleone and Bebe Cool.",
+   "laws": [
+    "Kadongo kamu bass practice under soukous guitar",
+    "The ragga dembow as rhythmic cement",
+    "Luganda band song for the Kampala dance floor"
+   ],
+   "keywords": [
+    "kidandali",
+    "Uganda",
+    "Kampala",
+    "Eagles Production",
+    "Luganda band"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "kadongo-kamu": "fused",
+    "soukous": "fused",
+    "dancehall": "fused"
+   }
+  },
+  {
+   "id": "mugithi",
+   "name": "Mugithi",
+   "parents": [
+    "benga"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Kikuyu one-man-guitar genre documented in its own Wikipedia article and an African Studies Quarterly study. The one-man guitar is its documented performance law, not merely a format: a soloist stitches benga-derived medleys for hours.",
+   "laws": [
+    "One singer-guitarist with a drum machine",
+    "Gikuyu-language medleys stitched from benga-derived material, played for hours",
+    "The audience dances in a single-file train formation"
+   ],
+   "keywords": [
+    "mugithi",
+    "Kenya",
+    "Kikuyu",
+    "one man guitar",
+    "John De'Mathew"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "zimdancehall",
+   "name": "Zimdancehall",
+   "parents": [
+    "dancehall",
+    "reggae"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Zimbabwean dancehall speciation with a Wikipedia genre article and a Springer academic volume of 2024. Its late-1980s sound-system origins and Winky D-led repertoire make it a documented local speciation, not a scene label.",
+   "laws": [
+    "Shona and English chanting over adapted Jamaican riddims",
+    "Harare sound-system and studio culture as its institution",
+    "A named star repertoire led by Winky D"
+   ],
+   "keywords": [
+    "zimdancehall",
+    "Zimbabwe",
+    "Winky D",
+    "riddim",
+    "Shona"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "dancehall": "fused",
+    "reggae": "fused"
+   }
+  },
+  {
+   "id": "pandza",
+   "name": "Pandza",
+   "parents": [
+    "marrabenta",
+    "dancehall"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Mozambique's newest and most popular style per Wikipedia's Music of Mozambique, invented in Maputo by N'Star, Ziqo and DJ Ardiles, with its own festival running since 2013.",
+   "laws": [
+    "Marrabenta sped up and digitised",
+    "Ragga and hip-hop fused into the marrabenta frame",
+    "Portuguese and Shangana youth repertoire"
+   ],
+   "keywords": [
+    "pandza",
+    "Mozambique",
+    "Maputo",
+    "marrabenta",
+    "Festival do Pandza"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "marrabenta": "fused",
+    "dancehall": "fused"
+   }
+  },
+  {
+   "id": "bubu",
+   "name": "Bubu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Temne ceremonial music of Sierra Leone, with a dedicated Wikipedia article: bamboo and metal pipe ensembles in single-note hocket, electrified and recorded by Janka Nabay from the 1990s. The claimed five-hundred-year origin is its modern exponent's legend, not documentation; the traditional form is carried as undated pre-colonial, with the 1990s electrification as its modern era. This is the weakest Sub-Saharan add in the batch and is flagged as such.",
+   "laws": [
+    "Ensembles of up to twenty bamboo and metal pipes, each playing a single note in hocket",
+    "Percussion under the interlocking pipe parts",
+    "Ceremonial and Ramadan processional use, electrified from the 1990s"
+   ],
+   "keywords": [
+    "bubu",
+    "Sierra Leone",
+    "Temne",
+    "Janka Nabay",
+    "hocket"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "gwoka",
+   "name": "Gwoka",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Guadeloupean drum music that emerged in the 17th century under slavery, inscribed by UNESCO in 2014. A recorded repertoire runs from Gerard Lockel's gwoka moden onward.",
+   "laws": [
+    "Exactly seven named rhythms: lewoz, kaladja, toumblak, padjanbel, graj, woule and mende",
+    "Boula and make ka drums with call-and-response Creole singing",
+    "The improvising lead drum answers the dancer"
+   ],
+   "keywords": [
+    "gwoka",
+    "gwo ka",
+    "Guadeloupe",
+    "UNESCO",
+    "ka drums",
+    "seven rhythms"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tambu",
+   "name": "Tambu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Music genre and dance form of Curacao, Bonaire and Aruba, traced to the early 17th century in its Wikipedia treatment. Its two-part performance structure is documented, not improvised ad hoc.",
+   "laws": [
+    "A single tambu drum with chapi hoe, agan iron and wiri scraper",
+    "A two-part open and closed, habri and sera, performance structure",
+    "Topical song in Papiamento"
+   ],
+   "keywords": [
+    "tambu",
+    "Curacao",
+    "Papiamento",
+    "habri sera",
+    "drum music"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "modinha",
+   "name": "Modinha",
+   "parents": [
+    "classical",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Brazilian sentimental song created in the 17th century, with a first golden age in the 1770s around Caldas Barbosa and a published corpus in the Jornal de Modinhas of 1792 to 1796. With lundu, one of the two founding Brazilian genres.",
+   "laws": [
+    "Two-part sentimental salon song",
+    "Minor-mode predominance in duple metre",
+    "One or two voices over plucked or keyboard accompaniment"
+   ],
+   "keywords": [
+    "modinha",
+    "Brazil",
+    "Caldas Barbosa",
+    "salon song",
+    "Jornal de Modinhas"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "classical": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "lundu",
+   "name": "Lundu",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Afro-Brazilian song-dance documented in 18th century Brazil and Portugal, with a composer repertoire from Caldas Barbosa to Xisto Bahia. It is the ancestor of maxixe and a root stock of samba.",
+   "laws": [
+    "Two-four time in major mode, in square four-bar phrases",
+    "Heavy syncopation and the umbigada dance figure",
+    "Viola and guitar accompaniment"
+   ],
+   "keywords": [
+    "lundu",
+    "Afro-Brazilian",
+    "umbigada",
+    "Xisto Bahia",
+    "song-dance"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "contradanza",
+   "name": "Contradanza",
+   "parents": [
+    "folk",
+    "classical"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cuban creole contradance of composed two-part thirty-two-bar form, with a named composer repertoire in Saumell and Cervantes. The registry's habanera entry already derives habanera from it, and the parentage audit flagged the dangling node. Contest recorded: Carpentier held that habanera was simply the name used outside Cuba for the Cuban contradanza; the preponderance treats contradanza as the parent form.",
+   "laws": [
+    "Composed two-part 32-bar salon form",
+    "The cinquillo-bearing creole repertoire",
+    "Parent form of habanera and danzon"
+   ],
+   "keywords": [
+    "contradanza",
+    "Cuban contradanza",
+    "Saumell",
+    "Cervantes",
+    "cinquillo"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "classical": "fused"
+   }
+  },
+  {
+   "id": "danza-puertorriquena",
+   "name": "Danza",
+   "parents": [
+    "contradanza",
+    "habanera"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Puerto Rican musical and choreographed genre of the 19th century, the island's dominant dance music from about 1850 to the 1930s, with a composed repertoire in Tavarez, Morel Campos and Quinton.",
+   "laws": [
+    "Four repeated sections opened by a paseo",
+    "The habanera rhythm loosened into a romantic couple dance",
+    "Composed piano and orchestra repertoire"
+   ],
+   "keywords": [
+    "danza",
+    "Puerto Rican danza",
+    "Morel Campos",
+    "paseo",
+    "contradanza"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "contradanza": "fused",
+    "habanera": "fused"
+   }
+  },
+  {
+   "id": "cuban-rumba",
+   "name": "Cuban Rumba",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The Cuban rumba complex, inscribed by UNESCO in 2016, with a recorded repertoire from Los Munequitos de Matanzas to Los Papines. The earlier rejection was of rumba as a generic label; the Cuban genre itself stood under no node until now. Its three styles, yambu, guaguanco and columbia, are forms of this one node, not separate nodes.",
+   "laws": [
+    "Rumba clave under three tumbadoras, the quinto improvising",
+    "Diana, canto and coro structure",
+    "Three styles over one percussion ruleset: yambu, guaguanco and columbia in 6/8"
+   ],
+   "keywords": [
+    "cuban rumba",
+    "guaguanco",
+    "yambu",
+    "columbia",
+    "UNESCO",
+    "quinto"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tumba-francesa",
+   "name": "Tumba Francesa",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Secular Afro-Cuban genre of dance, song and drumming that arrived with Saint-Domingue refugees in the 1790s, inscribed by UNESCO in 2008. Surviving sociedades hold its repertoire.",
+   "laws": [
+    "Cata, premier, bula and segon drums with tambora, under a mayora de plaza",
+    "Three documented toques: mason, yuba and frente",
+    "Creole compose singing"
+   ],
+   "keywords": [
+    "tumba francesa",
+    "Cuba",
+    "UNESCO",
+    "sociedades",
+    "toques"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "changui",
+   "name": "Changüí",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Guantanamo genre coalesced in the 1850s and 1860s, named first among son cubano's stylistic origins in son's own infobox and flagged as missing by the parentage audit. Its ensemble law differs from son's in the one instrument it refuses.",
+   "laws": [
+    "Tres, bongo, marimbula and guayo, with no clave played",
+    "Improvised tres and bongo conversation",
+    "Faster and looser than son"
+   ],
+   "keywords": [
+    "changui",
+    "Guantanamo",
+    "son origins",
+    "marimbula",
+    "Elio Reve"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "maxixe",
+   "name": "Maxixe",
+   "parents": [
+    "lundu",
+    "choro"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Rio dance music of 1868, feeding directly into samba and the choro canon through the published piano repertoire of Nazareth and Chiquinha Gonzaga.",
+   "laws": [
+    "Fast two-four time",
+    "A habanera bass figure under sixteenth-note syncopation",
+    "The lundu body carried in the polka's frame"
+   ],
+   "keywords": [
+    "maxixe",
+    "Rio",
+    "Nazareth",
+    "Chiquinha Gonzaga",
+    "Brazilian tango"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "lundu": "fused",
+    "choro": "fused"
+   }
+  },
+  {
+   "id": "samba-de-roda",
+   "name": "Samba de Roda",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Reconcavo samba tradition inscribed by UNESCO in 2005, the documented root stock from which Rio samba speciated. The registry's Rio-centric samba entry understates this parent.",
+   "laws": [
+    "Samba chulo sung verses over samba corrido responsorial drumming",
+    "An atabaque battery",
+    "The umbigada dance at the centre of the roda"
+   ],
+   "keywords": [
+    "samba de roda",
+    "Reconcavo",
+    "UNESCO",
+    "samba chulo",
+    "samba corrido"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "currulao",
+   "name": "Currulao",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Core genre of the marimba music of Colombia and Ecuador's South Pacific, inscribed by UNESCO in 2010 and extended in 2015. It emerged among Pacific mining communities in the colonial era.",
+   "laws": [
+    "Marimba de chonta played by two, with cununos, bombo and guasa",
+    "Fluid 6/8 cross-rhythm",
+    "Responsorial cantadora singing"
+   ],
+   "keywords": [
+    "currulao",
+    "marimba de chonta",
+    "Pacific Colombia",
+    "UNESCO",
+    "cantadora"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "gaita-zuliana",
+   "name": "Gaita Zuliana",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Venezuelan Christmas genre of Zulia, with a dedicated Spanish Wikipedia genre article, named subgenres and a large commercial repertoire from Ricardo Aguirre onward. It took shape in 19th century Zulia.",
+   "laws": [
+    "The furro friction drum as bass, with cuatro, charrasca, tambora and maracas",
+    "Six-eight gaita de furro form",
+    "Communal Christmas chorus song"
+   ],
+   "keywords": [
+    "gaita zuliana",
+    "Zulia",
+    "furro",
+    "Ricardo Aguirre",
+    "Christmas genre"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "punta",
+   "name": "Punta",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Garifuna dance music documented in Music of Belize as the most popular Garifuna form, and named in Wikipedia's Caribbean genre list. The registry's punta-rock entry presupposes this parent, which was never entered. Garifuna settlement on the Central American coast dates to 1797 to 1802.",
+   "laws": [
+    "Primero and segunda drum dialogue in driving duple metre",
+    "Women's responsorial song in Garifuna",
+    "Dance music of the Garifuna coast from Belize to Guatemala"
+   ],
+   "keywords": [
+    "punta",
+    "Garifuna",
+    "Belize",
+    "primero segunda",
+    "drum dialogue"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "rake-and-scrape",
+   "name": "Rake-and-Scrape",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Bahamian genre with a dedicated Wikipedia article and infobox naming junkanoo music, quadrille and Christian hymns among its origins. Smithsonian Folkways carries its recorded repertoire from the 1800s documentation onward.",
+   "laws": [
+    "Accordion or concertina, goatskin goombay drum and a scraped carpenter's saw",
+    "European dance forms carried in Afro-Bahamian rhythm",
+    "A fixed trio as the genre's ensemble law"
+   ],
+   "keywords": [
+    "rake-and-scrape",
+    "Bahamas",
+    "goombay",
+    "carpenter's saw",
+    "quadrille"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "tuk",
+   "name": "Tuk",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Barbadian fife and drum genre documented in the British Journal of Ethnomusicology and a scholarly monograph, with roots in 17th century plantation Barbados.",
+   "laws": [
+    "Kittle snare, bass drum, steel triangle and pennywhistle fife",
+    "British regimental band practice creolised with African rhythm",
+    "A documented village repertoire"
+   ],
+   "keywords": [
+    "tuk",
+    "Barbados",
+    "fife and drum",
+    "pennywhistle",
+    "regimental"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "quelbe",
+   "name": "Quelbe",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Official music of the US Virgin Islands since 2003. Wikipedia's fungi article states that fungi is also the native music of the US Virgin Islands, where it is known as quelbe: one tradition, two territorial names, so fungi is an alias of this node, not a second node.",
+   "laws": [
+    "Scratch band of squash scraper, barrel drum and accordion or cane flute lead",
+    "Topical, satirical song as oral history",
+    "A recorded repertoire from Stanley and the Ten Sleepless Knights onward"
+   ],
+   "keywords": [
+    "quelbe",
+    "fungi",
+    "US Virgin Islands",
+    "scratch band",
+    "Stanley"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "carimbo",
+   "name": "Carimbó",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Classic popular genre of Para, in Afropop Worldwide's phrase what samba is to Rio, from quilombo drum-and-song tradition. The registry's lambada entry already names carimbo as its source; the source had no node.",
+   "laws": [
+    "Curimbo log drum with banjo, maracas and wind lead",
+    "Call-and-response song of Amazon river life",
+    "A recorded repertoire from Mestre Verequete to Pinduca"
+   ],
+   "keywords": [
+    "carimbo",
+    "Para",
+    "curimbo",
+    "Verequete",
+    "Pinduca"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "musica-caipira",
+   "name": "Música Caipira",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Brazilian country music documented in its own Wikipedia article, whose subgenres list includes sertanejo itself. The registry's sertanejo entry describes its musica caipira roots in prose while the parent existed only as a keyword.",
+   "laws": [
+    "The ten-string viola caipira",
+    "Duo singing in parallel thirds",
+    "The moda de viola narrative song form"
+   ],
+   "keywords": [
+    "musica caipira",
+    "viola caipira",
+    "moda de viola",
+    "Cornelio Pires",
+    "sertanejo roots"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "nyabinghi",
+   "name": "Nyabinghi",
+   "parents": [
+    "jamaican"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Rastafari drum music codified by Count Ossie at Wareika Hill in the 1950s out of burru and kumina drumming, and recorded from the Mystic Revelation of Rastafari's Grounation of 1973. It is the documented rhythmic basis of ska.",
+   "laws": [
+    "Three akete drums, bass thunder, funde and repeater, in four-four",
+    "Psalm and hymn chanting over a heartbeat pulse",
+    "Ceremonial groundation performance as the repertoire's frame"
+   ],
+   "keywords": [
+    "nyabinghi",
+    "Count Ossie",
+    "akete",
+    "Rastafari",
+    "Grounation"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "brukdown",
+   "name": "Brukdown",
+   "parents": [
+    "calypso",
+    "mento"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Belizean Kriol genre evolved from buru in the interior logging camps, documented in Music of Belize among the most popular styles created by Kriol musicians. Mr Peters and the Boom and Chime Band carry its recorded repertoire.",
+   "laws": [
+    "Banjo, guitar, drums, dingaling bell, accordion and ass's jawbone",
+    "Broken-down calypso with mento influence",
+    "Satirical Kriol song from the logging camps"
+   ],
+   "keywords": [
+    "brukdown",
+    "Belize",
+    "Kriol",
+    "Mr Peters",
+    "logging camps"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "calypso": "fused",
+    "mento": "fused"
+   }
+  },
+  {
+   "id": "tipico-panameno",
+   "name": "Típico Panameño",
+   "parents": [
+    "cumbia"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Panamanian popular folkloric genre documented in Music of Panama under the names musica tipico and pindin, with named artists in the genre since the 1940s. The name pindin is contested as derogatory in the sources and is carried in keywords only.",
+   "laws": [
+    "Accordion lead, which displaced the violin in the early 1900s, over guiro and conga or caja",
+    "Cumbia, punto and pasillo rhythms",
+    "Saloma calls and decima singing from a dedicated vocalist"
+   ],
+   "keywords": [
+    "tipico panameno",
+    "pindin",
+    "Panama",
+    "Dorindo Cardenas",
+    "saloma"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "cuban-mozambique",
+   "name": "Cuban Mozambique",
+   "parents": [
+    "cuban-rumba"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Genre invented by Pello el Afrokan in 1963, called by its Wikipedia article the first new genre of post-revolution Cuba. Eddie Palmieri and Santana took up its repertoire; it heads the rhythm line that produced songo and timba. The id is disambiguated from the African nation and from marrabenta.",
+   "laws": [
+    "Massed congas, bombos and cowbells with trombones over rumba clave",
+    "A comparsa battery rebuilt as a dance band",
+    "A fixed battery law, not a single band's arrangement"
+   ],
+   "keywords": [
+    "mozambique",
+    "Pello el Afrokan",
+    "Cuba 1963",
+    "comparsa",
+    "rumba clave"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "songo",
+   "name": "Songo",
+   "parents": [
+    "son-cubano",
+    "cuban-rumba"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Genre of popular Cuban music created by Los Van Van in the early 1970s, in its Wikipedia article's words a documented departure from the son montuno and mambo structure. The registry's timba entry names songo as its input; the input had no node.",
+   "laws": [
+    "Rumba percussion rebuilt on a timbales and drum-kit hybrid, with Changuito's rudiment technique",
+    "Electric bass and charanga resources inside the son frame",
+    "Funk carried in clave"
+   ],
+   "keywords": [
+    "songo",
+    "Los Van Van",
+    "Changuito",
+    "timba precursor",
+    "Cuba"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "son-cubano": "fused",
+    "cuban-rumba": "fused"
+   }
+  },
+  {
+   "id": "guitarrada",
+   "name": "Guitarrada",
+   "parents": [
+    "carimbo",
+    "choro"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Instrumental genre of Para with a dedicated Wikipedia article and infobox, founded by Mestre Vieira's Lambadas das Quebradas of 1978. The registry's lambada entry names guitarrada as a source tradition.",
+   "laws": [
+    "The solo electric guitar carries the rhythms",
+    "Carimbo, merengue, cumbia and mambo rhythms played instrumentally",
+    "A continuing mestres repertoire from Vieira onward"
+   ],
+   "keywords": [
+    "guitarrada",
+    "Para",
+    "Mestre Vieira",
+    "electric guitar",
+    "lambada source"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "carimbo": "fused",
+    "choro": "fused"
+   }
+  },
+  {
+   "id": "rasin",
+   "name": "Rasin",
+   "parents": [
+    "folk",
+    "rock"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Haitian roots music with a dedicated Wikipedia article and infobox dating it to 1977, whose listed subgenres include raboday. Boukman Eksperyans, Boukan Ginen and RAM carried it to commercial success in the 1990s.",
+   "laws": [
+    "Rada and petro Vodou drums and rara horns under electric rock instrumentation",
+    "Creole ceremonial lyric repertoire",
+    "A fusion ruleset, not a rock band with percussion added"
+   ],
+   "keywords": [
+    "rasin",
+    "mizik rasin",
+    "Haiti",
+    "Boukman Eksperyans",
+    "Vodou"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "rock": "fused"
+   }
+  },
+  {
+   "id": "manguebeat",
+   "name": "Manguebeat",
+   "parents": [
+    "maracatu",
+    "alternative-rock"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Recife movement with a Wikipedia genre infobox and a written manifesto, Caranguejos com Cerebro of 1991, stating its fusion law. Contest recorded: Wikipedia frames it as a cultural movement; unlike a revival movement it invented a documented new ruleset, which is the doctrine's test. Chico Science and Nacao Zumbi and Mundo Livre S/A carry its two-wave repertoire.",
+   "laws": [
+    "Maracatu alfaia batteries locked to rock, funk and hip-hop",
+    "Mangrove traditions wired to electronic production",
+    "A manifesto-stated fusion law, documented at the genre's founding"
+   ],
+   "keywords": [
+    "manguebeat",
+    "Recife",
+    "Chico Science",
+    "maracatu",
+    "manifesto"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "maracatu": "fused",
+    "alternative-rock": "fused"
+   }
+  },
+  {
+   "id": "forro-eletronico",
+   "name": "Forró Eletrônico",
+   "parents": [
+    "forro"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Electronic forro named as a distinct substyle in the forro family references, built by Fortaleza stage bands such as Mastruz com Leite. Its law is precisely the repeal of the parent entry's fixed acoustic trio, and it is the documented parent of pisadinha.",
+   "laws": [
+    "The Gonzaga trio replaced by electronic keyboards, drum machines and full pop production",
+    "Baiao and xote rhythms under the new production",
+    "A mass 1990s stage-band repertoire"
+   ],
+   "keywords": [
+    "forro eletronico",
+    "Mastruz com Leite",
+    "Fortaleza",
+    "electronic forro",
+    "baiao"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "raboday",
+   "name": "Rabòday",
+   "parents": [
+    "rasin",
+    "electronic"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Haitian electronic dance music with a dedicated Wikipedia article and infobox naming rasin as its origin, and presence in RYM and Every Noise. Spearheaded by Fresh La after 2010, its fifteen-plus years of documentation clear the maturity bar that stops younger labels.",
+   "laws": [
+    "A traditional Vodou and rara rhythm rebuilt as electronic dance music",
+    "Tanbou, modular synth and computer production in driving four-four",
+    "High-energy dance form for the Haitian dance floor"
+   ],
+   "keywords": [
+    "raboday",
+    "Haiti",
+    "Fresh La",
+    "rasin child",
+    "electronic dance"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "rasin": "fused",
+    "electronic": "fused"
+   }
+  },
+  {
+   "id": "salsa-choke",
+   "name": "Salsa Choke",
+   "parents": [
+    "salsa",
+    "reggaeton"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Colombian genre documented in a Spanish Wikipedia genre article, from Tumaco in 2004. Cali Flow Latino's Ras Tas Tas carried it nationally through the 2014 World Cup moment.",
+   "laws": [
+    "Salsa piano montunos and brass looped over a heavy urban dembow downbeat",
+    "Digital programming in place of the big band",
+    "A stated ruleset contrast with salsa itself"
+   ],
+   "keywords": [
+    "salsa choke",
+    "Tumaco",
+    "Cali Flow Latino",
+    "Ras Tas Tas",
+    "urban salsa"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "salsa": "fused",
+    "reggaeton": "fused"
+   }
+  },
+  {
+   "id": "rkt",
+   "name": "RKT",
+   "parents": [
+    "cumbia-villera",
+    "reggaeton"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Argentine genre with a Spanish Wikipedia article and infobox naming reggaeton, cumbia argentina and cumbia villera as origins, born at the Rescate Bailable club in San Martin and exploded in 2020 with L-Gante. Cumbia 420 is its alias and turreo the remix practice it absorbed, per the Argentine cumbia article itself.",
+   "laws": [
+    "Cumbia villera DJ bases under reggaeton vocals",
+    "Filtered bass, remix-born construction",
+    "Made for the boliche and the feed"
+   ],
+   "keywords": [
+    "RKT",
+    "cumbia 420",
+    "L-Gante",
+    "Argentina",
+    "turreo"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "cumbia-villera": "fused",
+    "reggaeton": "fused"
+   }
+  },
+  {
+   "id": "sertanejo-universitario",
+   "name": "Sertanejo Universitário",
+   "parents": [
+    "sertanejo"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "The third era of sertanejo per Wikipedia's sertanejo article, which lists it among the genre's subgenres. It currently exists in the registry only as a keyword on sertanejo. Jorge and Mateus and Gusttavo Lima carry its mass repertoire.",
+   "laws": [
+    "Dupla singing over pop production",
+    "Synthesizers and electric guitars replacing accordion and violin, with arrocha beats",
+    "A university-party repertoire"
+   ],
+   "keywords": [
+    "sertanejo universitario",
+    "Jorge e Mateus",
+    "Gusttavo Lima",
+    "university sertanejo",
+    "arrocha beats"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "arrocha",
+   "name": "Arrocha",
+   "parents": [
+    "brega"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Bahian genre with a dedicated Wikipedia article, generated from seresta and brega in Candeias. It is the documented rhythmic input to sertanejo universitario.",
+   "laws": [
+    "Brega's sentimental song rebuilt on keyboard sounds and electronic beats",
+    "Slow, close, danceable romance",
+    "A two-decade Northeast repertoire from Pablo onward"
+   ],
+   "keywords": [
+    "arrocha",
+    "Bahia",
+    "brega",
+    "seresta",
+    "Pablo"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "pisadinha",
+   "name": "Pisadinha",
+   "parents": [
+    "forro-eletronico"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Electronic forro variant documented as defined by its keyboards over forro and arrocha material, with a national repertoire since Os Baroes da Pisadinha formed in 2015. Pisadinha and piseiro name the same style in the references weighed: one node, not two.",
+   "laws": [
+    "Electronic keyboard leads a stripped forro groove",
+    "Simple, fast construction for the piseiro dance floor",
+    "Forro and arrocha material under the keyboard law"
+   ],
+   "keywords": [
+    "pisadinha",
+    "piseiro",
+    "Baroes da Pisadinha",
+    "Joao Gomes",
+    "forro variant"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "brega-funk",
+   "name": "Brega Funk",
+   "parents": [
+    "funk-carioca",
+    "brega"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Recife subgenre of the early 2010s given a sonic, not thematic, definition in Wikipedia's funk carioca article, which is what separates it from the rejected thematic funk sub-labels. Its national hit repertoire is late-2010s.",
+   "laws": [
+    "Brega melody over funk drums",
+    "Syncopated MIDI pianos, pitched metallic caixa snares and a wobbling kick",
+    "Half-time feel at 160 to 180 BPM"
+   ],
+   "keywords": [
+    "brega funk",
+    "Recife",
+    "funk carioca",
+    "caixa",
+    "half-time"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "funk-carioca": "fused",
+    "brega": "fused"
+   }
+  },
+  {
+   "id": "spirituals",
+   "name": "Spirituals",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "African American sacred song documented from the early 1700s in hush harbors and the ring shout, published from 1867 and carried worldwide by the Fisk Jubilee Singers. Wikipedia's infobox names it a genre, with blues and Black gospel among its derivative forms: the registry's gospel and blues lines rested on no such parent, and the parentage audit flagged exactly this. This is the single largest North American gap the audit found.",
+   "laws": [
+    "Call-and-response congregational song from African practice and Protestant hymnody",
+    "Ring shout rhythm in the oldest stratum",
+    "Deliverance texts carrying double meaning"
+   ],
+   "keywords": [
+    "spirituals",
+    "Negro spirituals",
+    "ring shout",
+    "Fisk Jubilee Singers",
+    "hush harbor"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "sacred-harp",
+   "name": "Sacred Harp",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Shape-note singing tradition developed between 1770 and 1820, with a fixed tunebook repertoire in print since The Sacred Harp of 1844. Wikipedia's southern-gospel infobox lists sacred harp first among its stylistic origins: the descent runs from this node to southern gospel, not the reverse. Shape note itself is rejected as a separate node: it is the notation system, not a repertoire.",
+   "laws": [
+    "Four-shape fa-sol-la-mi singing in a hollow square",
+    "A cappella four-part harmony with the melody in the tenor",
+    "Fuging tunes inside a fixed printed tunebook repertoire"
+   ],
+   "keywords": [
+    "sacred harp",
+    "shape note",
+    "fa-sol-la",
+    "hollow square",
+    "fuging tune"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "barbershop",
+   "name": "Barbershop",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Close-harmony quartet singing rooted in late 19th century African American improvisational harmonising, with a dedicated Wikipedia genre article and an institutional canon in the Barbershop Harmony Society of 1938. Contest recorded: the Society itself calls barbershop a style of arranging rather than a genre; the preponderance of maintained references carries it.",
+   "laws": [
+    "A consonant four-part chord on every melody note",
+    "The lead sings in the second voice",
+    "Barbershop sevenths resolving around the circle of fifths, in just intonation"
+   ],
+   "keywords": [
+    "barbershop",
+    "quartet",
+    "barbershop seventh",
+    "Harmony Society",
+    "close harmony"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "western-music",
+   "name": "Western Music",
+   "parents": [
+    "folk",
+    "corrido",
+    "ranchera"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Cowboy music of the frontier, with a dedicated Wikipedia genre article and infobox. Country scholarship stresses it was historically a distinct genre from country, merged only by the industry's country-and-western banner; the registry holds western swing but never its parent.",
+   "laws": [
+    "Frontier balladry of the open range",
+    "Walk, trot and lope rhythms",
+    "Fiddle, harmonica and guitar song of cowboy life, with corrido and ranchera among its documented inputs"
+   ],
+   "keywords": [
+    "western music",
+    "cowboy music",
+    "Sons of the Pioneers",
+    "frontier ballad",
+    "country and western"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "folk": "fused",
+    "corrido": "fused",
+    "ranchera": "fused"
+   }
+  },
+  {
+   "id": "powwow",
+   "name": "Powwow Music",
+   "parents": [
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Intertribal drum-group music, its shared formal structure documented by Britannica and its genre status by the ethnomusicology literature. The first known intertribal powwow is Ponca, 1879; drum groups hold a commercial recorded repertoire on Canyon Records since the mid 20th century. Contest recorded: powwow is also an event, and Wikipedia genre lists do not carry it; the node rests on Britannica and scholarly naming.",
+   "laws": [
+    "Drum groups singing in unison around one big drum",
+    "Push-up song form with honor beats",
+    "Northern and Southern style distinction"
+   ],
+   "keywords": [
+    "powwow",
+    "drum group",
+    "push-up",
+    "honor beats",
+    "Canyon Records"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "conjunto",
+   "name": "Conjunto",
+   "parents": [
+    "norteno"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Original form of Tejano music per Britannica, born in South Texas at the end of the 19th century and commercialised from the 1920s. The parentage audit flagged tejano's infobox naming conjunto as an origin with no node. Contest recorded: AllMusic treats Texas norteno and conjunto as near-synonyms; the Britannica and Texas State Historical Association distinct-form treatment is the preponderance.",
+   "laws": [
+    "Button accordion lead freed by the bajo sexto playing the bass parts, Narciso Martinez's 1930s innovation",
+    "Tololoche, later electric bass, and drums",
+    "Polka-driven border dance music"
+   ],
+   "keywords": [
+    "conjunto",
+    "Tejano",
+    "Narciso Martinez",
+    "bajo sexto",
+    "tololoche"
+   ],
+   "legacy": true
+  },
+  {
+   "id": "chicken-scratch",
+   "name": "Chicken Scratch",
+   "parents": [
+    "norteno",
+    "folk"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Waila, the dance music of the Tohono O'odham, in Wikipedia's words at its root an interpretation of norteno music. Its codified modern law dates to the 1950s; it holds its own festival, Canyon Records catalogue and a Native American Music Award category.",
+   "laws": [
+    "All-instrumental dance band music",
+    "Accordion and alto saxophone, from the 1950s, over a fiddle-band base",
+    "A polka, schottische, mazurka and cumbia repertoire"
+   ],
+   "keywords": [
+    "chicken scratch",
+    "waila",
+    "Tohono O'odham",
+    "Canyon Records",
+    "polka"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "norteno": "fused",
+    "folk": "fused"
+   }
+  },
+  {
+   "id": "jawaiian",
+   "name": "Jawaiian",
+   "parents": [
+    "reggae",
+    "slack-key-guitar"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "Hawaiian reggae fusion named by AllMusic's Hawaiian pop overview as the style that exploded on the island in the 1990s, dominant on island radio from the 1980s. Its repertoire runs from Kapena in 1986 to Israel Kamakawiwo'ole's Jawaiian recordings.",
+   "laws": [
+    "One-drop reggae rebuilt with slack-key, ukulele and steel guitar",
+    "Dense, smooth nahenahe vocal harmony in place of roots reggae's open space",
+    "Island radio repertoire in Hawaiian and English"
+   ],
+   "keywords": [
+    "jawaiian",
+    "Hawaii",
+    "reggae fusion",
+    "Kapena",
+    "nahenahe"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "reggae": "fused",
+    "slack-key-guitar": "fused"
+   }
   }
  ]
 }
