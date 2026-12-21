@@ -710,12 +710,12 @@
     "progressive-rock": "fused",
     "psychedelic-folk": "fused",
     "psychedelic-rock": "fused",
-    "traditional-folk": "fused"
+    "turkish-folk": "fused"
    },
    "parents": [
     "psychedelic-rock",
     "progressive-rock",
-    "traditional-folk",
+    "turkish-folk",
     "psychedelic-folk",
     "folk-rock"
    ],
@@ -767,9 +767,14 @@
    "legacy": true,
    "name": "Arabesque",
    "parents": [
-    "folk"
+    "folk",
+    "turkish-folk"
    ],
-   "status": "established"
+   "status": "established",
+   "parentRelations": {
+    "folk": "fused",
+    "turkish-folk": "fused"
+   }
   },
   {
    "attribution": "ai",
@@ -1020,6 +1025,7 @@
    "legacy": true,
    "name": "Avant-Garde Metal",
    "parentRelations": {
+    "death-metal": "fused",
     "experimental": "fused",
     "jazz-fusion": "fused",
     "metal": "fused",
@@ -1029,7 +1035,8 @@
     "metal",
     "experimental",
     "jazz-fusion",
-    "progressive-rock"
+    "progressive-rock",
+    "death-metal"
    ],
    "status": "established"
   },
@@ -1389,12 +1396,16 @@
    "legacy": true,
    "name": "Baroque Pop",
    "parentRelations": {
+    "baroque-music": "fused",
     "classical": "fused",
-    "pop": "fused"
+    "pop": "fused",
+    "rock": "fused"
    },
    "parents": [
     "pop",
-    "classical"
+    "classical",
+    "rock",
+    "baroque-music"
    ],
    "status": "established"
   },
@@ -3771,12 +3782,20 @@
    "legacy": true,
    "name": "Country Folk",
    "parentRelations": {
+    "bluegrass": "fused",
     "country": "fused",
-    "folk": "fused"
+    "country-gospel": "fused",
+    "folk": "fused",
+    "progressive-folk": "fused",
+    "southern-gospel": "fused"
    },
    "parents": [
     "country",
-    "folk"
+    "folk",
+    "progressive-folk",
+    "country-gospel",
+    "southern-gospel",
+    "bluegrass"
    ],
    "status": "established"
   },
@@ -6526,6 +6545,7 @@
    "legacy": true,
    "name": "Folk Baroque",
    "parentRelations": {
+    "baroque-music": "fused",
     "blues": "fused",
     "folk": "fused",
     "jazz": "fused",
@@ -6537,7 +6557,8 @@
     "progressive-folk",
     "jazz",
     "blues",
-    "ragtime"
+    "ragtime",
+    "baroque-music"
    ],
    "status": "established"
   },
@@ -7166,10 +7187,10 @@
    "legacy": true,
    "name": "Galant",
    "parentRelations": {
-    "classical": "reaction"
+    "baroque-music": "reaction"
    },
    "parents": [
-    "classical"
+    "baroque-music"
    ],
    "status": "established"
   },
@@ -8131,14 +8152,18 @@
    "legacy": true,
    "name": "Hard Rock",
    "parentRelations": {
+    "acid-rock": "fused",
     "blues-rock": "fused",
     "garage-rock": "fused",
-    "psychedelic-rock": "fused"
+    "psychedelic-rock": "fused",
+    "rock-and-roll": "fused"
    },
    "parents": [
     "blues-rock",
     "psychedelic-rock",
-    "garage-rock"
+    "garage-rock",
+    "acid-rock",
+    "rock-and-roll"
    ],
    "status": "established"
   },
@@ -16424,12 +16449,14 @@
    "legacy": true,
    "name": "Space Rock",
    "parentRelations": {
+    "acid-rock": "fused",
     "progressive-rock": "fused",
     "psychedelic-rock": "fused"
    },
    "parents": [
     "psychedelic-rock",
-    "progressive-rock"
+    "progressive-rock",
+    "acid-rock"
    ],
    "status": "established",
    "eras": [
@@ -21014,6 +21041,171 @@
     "pop": "fused",
     "jazz": "fused"
    }
+  },
+  {
+   "concept": "The harder, rawer American wing of psychedelic rock from the mid 1960s, named for LSD and built by West Coast bands such as Jefferson Airplane, the Grateful Dead and Quicksilver Messenger Service, with Cream and the Jimi Hendrix Experience on the blues side. Where British psychedelia favoured whimsy and studio novelty, acid rock pushed volume, distortion and the long improvised jam.",
+   "id": "acid-rock",
+   "keywords": [
+    "acid rock",
+    "Jefferson Airplane",
+    "Grateful Dead",
+    "Jimi Hendrix",
+    "Cream",
+    "wah-wah",
+    "fuzz",
+    "LSD",
+    "West Coast",
+    "long jam"
+   ],
+   "laws": [
+    "Heavy, distorted guitar is the lead voice, worked with wah-wah and fuzz pedals rather than clean jangle",
+    "Long improvised jams stretch songs well past verse and chorus, often as the point of the performance",
+    "Blues based riffs and solos are played louder, harder and rawer than in other psychedelic rock",
+    "Lyrics and light shows invoke the acid trip directly: drug references, cosmic imagery and altered perception",
+    "Garage rock directness governs the attack, with little of the orchestral or novelty colouring of British psychedelia"
+   ],
+   "legacy": true,
+   "name": "Acid Rock",
+   "parentRelations": {
+    "blues": "fused",
+    "folk-rock": "fused",
+    "garage-rock": "fused",
+    "psychedelic-rock": "fused"
+   },
+   "parents": [
+    "psychedelic-rock",
+    "garage-rock",
+    "blues",
+    "folk-rock"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Slow, contemplative electronic music of the early 1970s onward, also called spacemusic or space ambient, that evokes floating, cruising and vast spatial imagery. It grew from German kosmische and krautrock electronics and took its name and American centre from the Hearts of Space radio programme, founded in Berkeley in 1973, with Steve Roach, Jonn Serrie and Constance Demby among its defining artists.",
+   "id": "space-music",
+   "keywords": [
+    "space music",
+    "spacemusic",
+    "space ambient",
+    "Hearts of Space",
+    "Steve Roach",
+    "Jonn Serrie",
+    "planetarium",
+    "cosmic",
+    "drone",
+    "contemplative"
+   ],
+   "laws": [
+    "Contemplative spaciousness is the governing aim: the music evokes floating, drifting and cosmic distance above all else",
+    "Slow pace with little or no conventional rhythm, harmony or melody, often beatless or in free time",
+    "Sustained synthesizer pads, drones and long reverbs build the sound, layered and dissolved over many minutes",
+    "Quiet, consonant and ethereal textures, usually instrumental, with nature sounds or wordless voices admitted as colour",
+    "Planetarium scale: pieces are composed as environments to inhabit, not songs to follow"
+   ],
+   "legacy": true,
+   "name": "Space Music",
+   "parentRelations": {
+    "ambient": "fused",
+    "krautrock": "fused"
+   },
+   "parents": [
+    "ambient",
+    "krautrock"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "The dominant style of Western classical music from about 1600 to 1750, between the Renaissance and the Classical period, from Monteverdi through Vivaldi, Handel and Bach. It formalised common practice tonality, figured bass and the modern orchestra, and established opera, cantata, oratorio, the solo concerto and the sonata as genres.",
+   "id": "baroque-music",
+   "keywords": [
+    "Baroque music",
+    "Bach",
+    "Handel",
+    "Vivaldi",
+    "Monteverdi",
+    "basso continuo",
+    "figured bass",
+    "harpsichord",
+    "counterpoint",
+    "1600 to 1750"
+   ],
+   "laws": [
+    "Basso continuo underpins the ensemble: a bass line with figured bass, realised by harpsichord, organ or lute with cello or viol on the line",
+    "Dense polyphony and imitative counterpoint run alongside the new melody and accompaniment texture",
+    "Ornamentation is expected of the performer, who improvises decoration on solo lines and accompaniment alike",
+    "Terraced dynamics and concertato contrast: sudden steps between loud and soft, solo against ensemble, fast against slow",
+    "Dance suite, concerto, sonata, aria and recitative are the governing forms, with one governing affect per movement"
+   ],
+   "legacy": true,
+   "name": "Baroque Music",
+   "parents": [
+    "classical"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "The traditional music of Turkish people in Anatolia and the former Ottoman territories, carried by türkü folk songs, regional dance tunes and the âşık minstrel tradition. Regional styles from the Aegean to the Black Sea sit under one umbrella, unified in the early Turkish Republic through folklore collection, and popularised in the 1960s by Aşık Veysel and Neşet Ertaş.",
+   "id": "turkish-folk",
+   "keywords": [
+    "Turkish folk",
+    "Türk Halk Müziği",
+    "türkü",
+    "bağlama",
+    "saz",
+    "âşık",
+    "Aşık Veysel",
+    "Neşet Ertaş",
+    "uzun hava",
+    "aksak",
+    "Anatolia"
+   ],
+   "laws": [
+    "The bağlama, or saz, is the central instrument, its movable frets producing the microtonal pitches of the folk scales",
+    "Melodies follow ayak folk scales, related to but distinct from Ottoman makam, often using only part of the scale",
+    "Two rhythmic families govern form: uzun hava, free and unmetered long melodies, and kırık hava, metrical dance tunes",
+    "Aksak limping meters such as 5/8, 7/8 and 9/8 sit alongside simple meters in dance forms like halay, zeybek and horon",
+    "Âşık minstrels sing their own poetry to the saz, and türkü lyrics treat love, separation, migration and local events"
+   ],
+   "legacy": true,
+   "name": "Turkish Folk",
+   "parents": [
+    "traditional-folk"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Rock and pop of the mid 1960s with a pronounced Indian classical influence in construction, timbre or instrumentation, emerging inside the psychedelic rock aesthetic. The term dates to March 1966 and the Byrds' Eight Miles High publicity, with the Beatles' Norwegian Wood and Within You Without You, the Yardbirds and the Kinks as early landmarks and Ravi Shankar as the central influence.",
+   "id": "raga-rock",
+   "keywords": [
+    "raga rock",
+    "sitar",
+    "tambura",
+    "tabla",
+    "Ravi Shankar",
+    "George Harrison",
+    "Eight Miles High",
+    "Norwegian Wood",
+    "drone",
+    "Indian classical"
+   ],
+   "laws": [
+    "Sitar, tambura and tabla enter the rock band, the sitar often taking the electric guitar's lead role",
+    "A sustained drone underpins modal melodies built on Indian scales rather than chord progressions",
+    "Additive tal rhythms and question and answer interplay between lead instruments replace straight rock time",
+    "Lead instruments mirror the vocal line, and vocal styling borrows from Indian classical practice",
+    "Lyrics turn to mysticism and religious symbolism, the Indian colour carrying the psychedelic meaning"
+   ],
+   "legacy": true,
+   "name": "Raga Rock",
+   "parentRelations": {
+    "pop": "fused",
+    "psychedelic-rock": "fused"
+   },
+   "parents": [
+    "psychedelic-rock",
+    "pop"
+   ],
+   "status": "established"
   }
  ],
  "roots": [
