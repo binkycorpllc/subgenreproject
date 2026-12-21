@@ -214,6 +214,39 @@
                 "novelty"
             ],
             "status": "in-development"
+        },
+        {
+            "attribution": "original",
+            "concept": "A subgenre of Cheesy Cheese set entirely at the fondue table: the communal pot, the long forks, the cheese pull, and the forfeit owed when a morsel is lost to the pot.",
+            "featured": false,
+            "id": "fondue",
+            "keywords": [
+                "fondue",
+                "communal pot",
+                "dipping",
+                "long fork",
+                "cheese pull",
+                "kirsch",
+                "la religieuse",
+                "dropped bread",
+                "forfeit",
+                "chalet",
+                "apres-ski",
+                "gruyere",
+                "emmental",
+                "shared meal"
+            ],
+            "laws": [
+                "Inherits the laws of Cheesy Cheese: literal cheese, the cheesy canon of tropes at full sincerity, total earnestness. If it breaks a parent law, it is not Fondue.",
+                "The pot is the setting: Every song takes place at the fondue table, with the communal pot at the center of the scene. Cheese away from the pot does not count.",
+                "The experience is the subject: Dipping, the long fork, the cheese pull, the kirsch, the golden crust at the bottom of the pot. A song about fondue that never touches the ritual of eating it has missed the genre.",
+                "The table sings together: Fondue is communal, so the choruses belong to the whole table: group vocals, call and response across the pot. And the dropped morsel is sacred material: whoever loses their bread to the pot owes the traditional forfeit, and the song must collect it."
+            ],
+            "name": "Fondue",
+            "parents": [
+                "cheesy-cheese"
+            ],
+            "status": "in-development"
         }
     ],
     "roots": [
