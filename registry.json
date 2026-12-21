@@ -709,7 +709,7 @@
             "legacy": true,
             "name": "Acid House",
             "parents": [
-                "house"
+                "chicago-house"
             ],
             "status": "established"
         },
@@ -780,8 +780,8 @@
             "legacy": true,
             "name": "Afro-Cuban Jazz",
             "parents": [
-                "jazz",
-                "latin"
+                "son-cubano",
+                "jazz"
             ],
             "status": "established"
         },
@@ -806,7 +806,8 @@
             "parents": [
                 "highlife",
                 "funk",
-                "jazz"
+                "jazz",
+                "soul"
             ],
             "status": "established"
         },
@@ -831,7 +832,7 @@
             "name": "Afrobeats",
             "parents": [
                 "afrobeat",
-                "pop",
+                "highlife",
                 "hip-hop"
             ],
             "status": "established"
@@ -855,7 +856,8 @@
             "legacy": true,
             "name": "Alt-Country",
             "parents": [
-                "americana",
+                "country",
+                "alternative-rock",
                 "country-rock"
             ],
             "status": "established"
@@ -994,7 +996,8 @@
             "name": "Amapiano",
             "parents": [
                 "kwaito",
-                "electronic",
+                "deep-house",
+                "gqom",
                 "jazz"
             ],
             "status": "established"
@@ -1089,7 +1092,9 @@
             "legacy": true,
             "name": "American Primitive Guitar",
             "parents": [
-                "folk"
+                "contemporary-folk",
+                "old-time-music",
+                "country-blues"
             ],
             "status": "established"
         },
@@ -1160,8 +1165,9 @@
             "legacy": true,
             "name": "Anatolian Rock",
             "parents": [
-                "folk",
-                "rock"
+                "psychedelic-rock",
+                "progressive-rock",
+                "folk-rock"
             ],
             "status": "established"
         },
@@ -1183,7 +1189,8 @@
             "legacy": true,
             "name": "Anti-Folk",
             "parents": [
-                "folk"
+                "contemporary-folk",
+                "punk-rock"
             ],
             "status": "established"
         },
@@ -1206,8 +1213,7 @@
             "legacy": true,
             "name": "Arabesque",
             "parents": [
-                "folk",
-                "pop"
+                "folk"
             ],
             "status": "established"
         },
@@ -1300,7 +1306,8 @@
             "legacy": true,
             "name": "Atmospheric Black Metal",
             "parents": [
-                "black-metal"
+                "black-metal",
+                "ambient"
             ],
             "status": "established"
         },
@@ -1346,7 +1353,9 @@
             "legacy": true,
             "name": "Avant-Garde Metal",
             "parents": [
-                "metal"
+                "metal",
+                "experimental",
+                "progressive-rock"
             ],
             "status": "established"
         },
@@ -1369,7 +1378,8 @@
             "legacy": true,
             "name": "Bachata",
             "parents": [
-                "latin"
+                "bolero",
+                "son-cubano"
             ],
             "status": "established"
         },
@@ -1391,8 +1401,10 @@
             "legacy": true,
             "name": "Bakersfield Sound",
             "parents": [
-                "honky-tonk",
-                "country"
+                "country",
+                "rock-and-roll",
+                "rockabilly",
+                "honky-tonk"
             ],
             "status": "established"
         },
@@ -1534,7 +1546,8 @@
             "legacy": true,
             "name": "Bebop",
             "parents": [
-                "jazz"
+                "swing",
+                "kansas-city-jazz"
             ],
             "status": "established"
         },
@@ -1649,7 +1662,8 @@
             "legacy": true,
             "name": "Black Metal",
             "parents": [
-                "metal"
+                "thrash-metal",
+                "hardcore-punk"
             ],
             "status": "established"
         },
@@ -1717,7 +1731,9 @@
             "legacy": true,
             "name": "Blackgaze",
             "parents": [
-                "black-metal"
+                "atmospheric-black-metal",
+                "shoegaze",
+                "post-metal"
             ],
             "status": "established"
         },
@@ -1836,7 +1852,7 @@
             "legacy": true,
             "name": "Boogie",
             "parents": [
-                "disco",
+                "post-disco",
                 "funk"
             ],
             "status": "established"
@@ -1904,7 +1920,7 @@
             "legacy": true,
             "name": "Bossa Nova",
             "parents": [
-                "latin",
+                "samba",
                 "jazz"
             ],
             "status": "established"
@@ -1973,7 +1989,8 @@
             "name": "Breakbeat Hardcore",
             "parents": [
                 "breakbeat",
-                "hardcore-techno"
+                "acid-house",
+                "new-beat"
             ],
             "status": "established"
         },
@@ -1996,7 +2013,8 @@
             "legacy": true,
             "name": "Breakcore",
             "parents": [
-                "breakbeat",
+                "jungle",
+                "drum-and-bass",
                 "hardcore-techno"
             ],
             "status": "established"
@@ -2067,7 +2085,10 @@
             "legacy": true,
             "name": "Bro-Country",
             "parents": [
-                "country-pop"
+                "country-pop",
+                "hip-hop",
+                "hard-rock",
+                "electronic"
             ],
             "status": "established"
         },
@@ -2090,8 +2111,9 @@
             "legacy": true,
             "name": "Broken Beat",
             "parents": [
-                "breakbeat",
-                "electronic"
+                "house",
+                "drum-and-bass",
+                "jazz-funk"
             ],
             "status": "established"
         },
@@ -2182,7 +2204,10 @@
             "legacy": true,
             "name": "Bubblegum Pop",
             "parents": [
-                "pop"
+                "pop",
+                "rock",
+                "garage-rock",
+                "novelty"
             ],
             "status": "established"
         },
@@ -2275,7 +2300,7 @@
             "legacy": true,
             "name": "Cha Cha Cha",
             "parents": [
-                "latin"
+                "mambo"
             ],
             "status": "established"
         },
@@ -2345,6 +2370,7 @@
             "name": "Chamber Pop",
             "parents": [
                 "pop",
+                "classical",
                 "indie-rock"
             ],
             "status": "established"
@@ -2368,7 +2394,7 @@
             "legacy": true,
             "name": "Chanson",
             "parents": [
-                "pop"
+                "classical"
             ],
             "status": "established"
         },
@@ -2390,7 +2416,7 @@
             "legacy": true,
             "name": "Chicago Blues",
             "parents": [
-                "blues"
+                "delta-blues"
             ],
             "status": "established"
         },
@@ -2434,7 +2460,9 @@
             "legacy": true,
             "name": "Chicago Soul",
             "parents": [
-                "soul"
+                "soul",
+                "gospel",
+                "doo-wop"
             ],
             "status": "established"
         },
@@ -2663,7 +2691,8 @@
             "legacy": true,
             "name": "Cloud Rap",
             "parents": [
-                "hip-hop"
+                "southern-hip-hop",
+                "trap"
             ],
             "status": "established"
         },
@@ -2686,7 +2715,7 @@
             "legacy": true,
             "name": "Congolese Rumba",
             "parents": [
-                "latin",
+                "son-cubano",
                 "folk"
             ],
             "status": "established"
@@ -2842,7 +2871,7 @@
             "name": "Cosmic Country",
             "parents": [
                 "country-rock",
-                "psychedelic-folk"
+                "psychedelic-rock"
             ],
             "status": "established"
         },
@@ -2956,7 +2985,8 @@
             "name": "Country Rap",
             "parents": [
                 "country",
-                "rap"
+                "hip-hop",
+                "southern-hip-hop"
             ],
             "status": "established"
         },
@@ -3025,8 +3055,8 @@
             "legacy": true,
             "name": "Cowpunk",
             "parents": [
-                "country",
-                "rock"
+                "punk-rock",
+                "country"
             ],
             "status": "established"
         },
@@ -3095,7 +3125,8 @@
             "name": "Crust Punk",
             "parents": [
                 "anarcho-punk",
-                "hardcore-punk"
+                "d-beat",
+                "metal"
             ],
             "status": "established"
         },
@@ -3214,7 +3245,7 @@
             "name": "Dance-Punk",
             "parents": [
                 "post-punk",
-                "electronic"
+                "disco"
             ],
             "status": "established"
         },
@@ -3237,7 +3268,8 @@
             "legacy": true,
             "name": "Dancehall",
             "parents": [
-                "reggae"
+                "reggae",
+                "dub"
             ],
             "status": "established"
         },
@@ -3261,7 +3293,6 @@
             "name": "Dangdut",
             "parents": [
                 "folk",
-                "pop",
                 "filmi"
             ],
             "status": "established"
@@ -3490,7 +3521,7 @@
             "legacy": true,
             "name": "Desert Blues",
             "parents": [
-                "folk",
+                "blues",
                 "rock"
             ],
             "status": "established"
@@ -3580,7 +3611,8 @@
             "legacy": true,
             "name": "Doo-Wop",
             "parents": [
-                "rnb"
+                "rhythm-and-blues",
+                "gospel"
             ],
             "status": "established"
         },
@@ -3602,7 +3634,8 @@
             "legacy": true,
             "name": "Doom Metal",
             "parents": [
-                "metal"
+                "metal",
+                "blues"
             ],
             "status": "established"
         },
@@ -3649,7 +3682,6 @@
             "legacy": true,
             "name": "Dream Pop",
             "parents": [
-                "pop",
                 "alternative-rock"
             ],
             "status": "established"
@@ -3671,7 +3703,8 @@
             "legacy": true,
             "name": "Drill",
             "parents": [
-                "hip-hop"
+                "trap",
+                "gangsta-rap"
             ],
             "status": "established"
         },
@@ -3812,6 +3845,7 @@
             "name": "Dub Techno",
             "parents": [
                 "techno",
+                "dub",
                 "ambient"
             ],
             "status": "established"
@@ -3836,7 +3870,8 @@
             "legacy": true,
             "name": "Dubstep",
             "parents": [
-                "uk-garage"
+                "uk-garage",
+                "dub"
             ],
             "status": "established"
         },
@@ -3859,9 +3894,8 @@
             "legacy": true,
             "name": "Dungeon Synth",
             "parents": [
-                "ambient",
-                "metal",
-                "electronic"
+                "dark-ambient",
+                "black-metal"
             ],
             "status": "established"
         },
@@ -3905,7 +3939,9 @@
             "legacy": true,
             "name": "Electronic Body Music",
             "parents": [
-                "electronic"
+                "industrial",
+                "post-punk",
+                "synth-pop"
             ],
             "status": "established"
         },
@@ -3950,7 +3986,8 @@
             "legacy": true,
             "name": "Electro",
             "parents": [
-                "electronic"
+                "funk",
+                "hip-hop"
             ],
             "status": "established"
         },
@@ -4089,8 +4126,8 @@
             "legacy": true,
             "name": "Electropop",
             "parents": [
-                "pop",
-                "electronic"
+                "synth-pop",
+                "pop"
             ],
             "status": "established"
         },
@@ -4114,6 +4151,7 @@
             "legacy": true,
             "name": "Emo",
             "parents": [
+                "post-hardcore",
                 "hardcore-punk"
             ],
             "status": "established"
@@ -4135,7 +4173,9 @@
             "legacy": true,
             "name": "Emo Rap",
             "parents": [
-                "trap"
+                "trap",
+                "cloud-rap",
+                "emo"
             ],
             "status": "established"
         },
@@ -4158,8 +4198,7 @@
             "legacy": true,
             "name": "Enka",
             "parents": [
-                "folk",
-                "pop"
+                "kayokyoku"
             ],
             "status": "established"
         },
@@ -4202,7 +4241,11 @@
             "legacy": true,
             "name": "Ethio-Jazz",
             "parents": [
-                "jazz"
+                "tizita",
+                "jazz",
+                "latin",
+                "soul",
+                "funk"
             ],
             "status": "established"
         },
@@ -4225,8 +4268,9 @@
             "legacy": true,
             "name": "Eurodance",
             "parents": [
-                "disco",
-                "house"
+                "house",
+                "eurodisco",
+                "hi-nrg"
             ],
             "status": "established"
         },
@@ -4248,7 +4292,9 @@
             "legacy": true,
             "name": "Eurodisco",
             "parents": [
-                "disco"
+                "disco",
+                "europop",
+                "electronic"
             ],
             "status": "established"
         },
@@ -4271,7 +4317,8 @@
             "legacy": true,
             "name": "Europop",
             "parents": [
-                "pop"
+                "pop",
+                "disco"
             ],
             "status": "established"
         },
@@ -4409,7 +4456,8 @@
             "legacy": true,
             "name": "Folk Metal",
             "parents": [
-                "metal"
+                "metal",
+                "folk"
             ],
             "status": "established"
         },
@@ -4526,8 +4574,10 @@
             "legacy": true,
             "name": "Free Improvisation",
             "parents": [
-                "experimental",
-                "jazz"
+                "free-jazz",
+                "avant-garde-jazz",
+                "serialism",
+                "experimental"
             ],
             "status": "established"
         },
@@ -4595,7 +4645,8 @@
             "legacy": true,
             "name": "Funeral Doom",
             "parents": [
-                "death-doom"
+                "death-doom",
+                "dark-ambient"
             ],
             "status": "established"
         },
@@ -4664,7 +4715,7 @@
             "name": "Future Bass",
             "parents": [
                 "dubstep",
-                "electronic"
+                "trap"
             ],
             "status": "established"
         },
@@ -4709,7 +4760,9 @@
             "legacy": true,
             "name": "G Funk",
             "parents": [
-                "gangsta-rap"
+                "west-coast-hip-hop",
+                "gangsta-rap",
+                "funk"
             ],
             "status": "established"
         },
@@ -4826,7 +4879,7 @@
             "legacy": true,
             "name": "Garage Rock",
             "parents": [
-                "rock"
+                "rock-and-roll"
             ],
             "status": "established"
         },
@@ -4871,7 +4924,9 @@
             "legacy": true,
             "name": "Glam Metal",
             "parents": [
-                "metal"
+                "metal",
+                "glam-rock",
+                "hard-rock"
             ],
             "status": "established"
         },
@@ -4966,7 +5021,9 @@
             "legacy": true,
             "name": "Go-Go",
             "parents": [
-                "funk"
+                "funk",
+                "latin",
+                "soul"
             ],
             "status": "established"
         },
@@ -5056,7 +5113,8 @@
             "name": "Gothic Country",
             "parents": [
                 "country",
-                "folk"
+                "gothic-rock",
+                "gospel"
             ],
             "status": "established"
         },
@@ -5078,7 +5136,8 @@
             "legacy": true,
             "name": "Gothic Metal",
             "parents": [
-                "death-doom"
+                "death-doom",
+                "gothic-rock"
             ],
             "status": "established"
         },
@@ -5124,8 +5183,8 @@
             "legacy": true,
             "name": "Grime",
             "parents": [
-                "hip-hop",
-                "uk-garage"
+                "uk-garage",
+                "jungle"
             ],
             "status": "established"
         },
@@ -5148,7 +5207,9 @@
             "name": "Grindcore",
             "parents": [
                 "hardcore-punk",
-                "death-metal"
+                "crust-punk",
+                "thrashcore",
+                "thrash-metal"
             ],
             "status": "established"
         },
@@ -5265,7 +5326,10 @@
             "legacy": true,
             "name": "Hard Bop",
             "parents": [
-                "bebop"
+                "bebop",
+                "blues",
+                "rhythm-and-blues",
+                "gospel"
             ],
             "status": "established"
         },
@@ -5313,7 +5377,9 @@
             "legacy": true,
             "name": "Hard Rock",
             "parents": [
-                "rock"
+                "blues-rock",
+                "psychedelic-rock",
+                "garage-rock"
             ],
             "status": "established"
         },
@@ -5406,7 +5472,9 @@
             "name": "Hardcore Techno",
             "parents": [
                 "techno",
-                "electronic"
+                "new-beat",
+                "ebm",
+                "acid-house"
             ],
             "status": "established"
         },
@@ -5430,7 +5498,8 @@
             "name": "Hardstyle",
             "parents": [
                 "hardcore-techno",
-                "hard-trance"
+                "hard-trance",
+                "hard-house"
             ],
             "status": "established"
         },
@@ -5452,7 +5521,10 @@
             "legacy": true,
             "name": "Harsh Noise",
             "parents": [
-                "noise"
+                "noise",
+                "no-wave",
+                "industrial",
+                "power-electronics"
             ],
             "status": "established"
         },
@@ -5521,7 +5593,8 @@
             "name": "Hip-Hop Soul",
             "parents": [
                 "rnb",
-                "hip-hop"
+                "hip-hop",
+                "new-jack-swing"
             ],
             "status": "established"
         },
@@ -5613,7 +5686,8 @@
             "legacy": true,
             "name": "Horrorcore",
             "parents": [
-                "hardcore-hip-hop"
+                "hardcore-hip-hop",
+                "gangsta-rap"
             ],
             "status": "established"
         },
@@ -5661,7 +5735,8 @@
             "name": "Hyperpop",
             "parents": [
                 "pop",
-                "electronic"
+                "electronic",
+                "hip-hop"
             ],
             "status": "established"
         },
@@ -5729,7 +5804,10 @@
             "legacy": true,
             "name": "Intelligent Dance Music",
             "parents": [
-                "electronic"
+                "ambient-techno",
+                "techno",
+                "acid-house",
+                "breakbeat"
             ],
             "status": "established"
         },
@@ -5776,7 +5854,7 @@
             "name": "Indie Folk",
             "parents": [
                 "contemporary-folk",
-                "rock"
+                "indie-rock"
             ],
             "status": "established"
         },
@@ -5871,7 +5949,7 @@
             "name": "Industrial Metal",
             "parents": [
                 "metal",
-                "electronic"
+                "industrial"
             ],
             "status": "established"
         },
@@ -5917,7 +5995,8 @@
             "legacy": true,
             "name": "Industrial Techno",
             "parents": [
-                "techno"
+                "techno",
+                "industrial"
             ],
             "status": "established"
         },
@@ -5961,7 +6040,9 @@
             "legacy": true,
             "name": "Italo Disco",
             "parents": [
-                "disco"
+                "eurodisco",
+                "post-disco",
+                "hi-nrg"
             ],
             "status": "established"
         },
@@ -5984,7 +6065,9 @@
             "legacy": true,
             "name": "J-pop",
             "parents": [
-                "pop"
+                "kayokyoku",
+                "pop",
+                "rock"
             ],
             "status": "established"
         },
@@ -6031,7 +6114,8 @@
             "name": "Jangle Pop",
             "parents": [
                 "pop",
-                "rock"
+                "folk-rock",
+                "post-punk"
             ],
             "status": "established"
         },
@@ -6100,7 +6184,8 @@
             "legacy": true,
             "name": "Jazz Rap",
             "parents": [
-                "hip-hop"
+                "hip-hop",
+                "jazz"
             ],
             "status": "established"
         },
@@ -6123,8 +6208,7 @@
             "legacy": true,
             "name": "Juju Music",
             "parents": [
-                "folk",
-                "highlife"
+                "folk"
             ],
             "status": "established"
         },
@@ -6146,7 +6230,9 @@
             "legacy": true,
             "name": "Jump Blues",
             "parents": [
-                "blues"
+                "blues",
+                "swing",
+                "boogie-woogie"
             ],
             "status": "established"
         },
@@ -6192,7 +6278,9 @@
             "legacy": true,
             "name": "Jungle",
             "parents": [
-                "breakbeat"
+                "breakbeat-hardcore",
+                "dancehall",
+                "dub"
             ],
             "status": "established"
         },
@@ -6239,7 +6327,10 @@
             "legacy": true,
             "name": "Kansas City Jazz",
             "parents": [
-                "jazz"
+                "ragtime",
+                "blues",
+                "stride",
+                "dixieland"
             ],
             "status": "established"
         },
@@ -6287,7 +6378,7 @@
             "name": "Klezmer",
             "parents": [
                 "folk",
-                "jazz"
+                "classical"
             ],
             "status": "established"
         },
@@ -6336,8 +6427,10 @@
             "legacy": true,
             "name": "Kwaito",
             "parents": [
-                "electronic",
-                "pop"
+                "house",
+                "mbaqanga",
+                "disco",
+                "hip-hop"
             ],
             "status": "established"
         },
@@ -6359,8 +6452,7 @@
             "legacy": true,
             "name": "Latin Jazz",
             "parents": [
-                "jazz",
-                "latin"
+                "afro-cuban-jazz"
             ],
             "status": "established"
         },
@@ -6431,8 +6523,8 @@
             "legacy": true,
             "name": "Latin Trap",
             "parents": [
-                "latin",
-                "trap"
+                "trap",
+                "reggaeton"
             ],
             "status": "established"
         },
@@ -6499,7 +6591,9 @@
             "legacy": true,
             "name": "Lovers Rock",
             "parents": [
-                "reggae"
+                "rocksteady",
+                "reggae",
+                "soul"
             ],
             "status": "established"
         },
@@ -6522,7 +6616,9 @@
             "legacy": true,
             "name": "Lowercase",
             "parents": [
-                "ambient"
+                "ambient",
+                "minimalism",
+                "noise"
             ],
             "status": "established"
         },
@@ -6571,7 +6667,8 @@
             "name": "Madchester",
             "parents": [
                 "alternative-rock",
-                "electronic"
+                "acid-house",
+                "psychedelic-rock"
             ],
             "status": "established"
         },
@@ -6592,6 +6689,7 @@
             "legacy": true,
             "name": "Mafioso Rap",
             "parents": [
+                "hardcore-hip-hop",
                 "gangsta-rap"
             ],
             "status": "established"
@@ -6616,7 +6714,8 @@
             "name": "Makossa",
             "parents": [
                 "folk",
-                "funk"
+                "highlife",
+                "congolese-rumba"
             ],
             "status": "established"
         },
@@ -6638,7 +6737,7 @@
             "legacy": true,
             "name": "Mambo",
             "parents": [
-                "latin"
+                "son-cubano"
             ],
             "status": "established"
         },
@@ -6661,7 +6760,8 @@
             "legacy": true,
             "name": "Manele",
             "parents": [
-                "balkan-pop-folk"
+                "folk",
+                "arabesque"
             ],
             "status": "established"
         },
@@ -6708,6 +6808,7 @@
             "legacy": true,
             "name": "Math Rock",
             "parents": [
+                "progressive-rock",
                 "indie-rock",
                 "post-hardcore"
             ],
@@ -6732,7 +6833,8 @@
             "name": "Mathcore",
             "parents": [
                 "metalcore",
-                "hardcore-punk"
+                "hardcore-punk",
+                "math-rock"
             ],
             "status": "established"
         },
@@ -6824,7 +6926,8 @@
             "legacy": true,
             "name": "Melodic Death Metal",
             "parents": [
-                "death-metal"
+                "death-metal",
+                "nwobhm"
             ],
             "status": "established"
         },
@@ -6914,7 +7017,9 @@
             "legacy": true,
             "name": "Memphis Soul",
             "parents": [
-                "soul"
+                "southern-soul",
+                "gospel",
+                "rnb"
             ],
             "status": "established"
         },
@@ -6982,7 +7087,8 @@
             "name": "Metalcore",
             "parents": [
                 "hardcore-punk",
-                "thrash-metal"
+                "crossover-thrash",
+                "groove-metal"
             ],
             "status": "established"
         },
@@ -7004,7 +7110,8 @@
             "legacy": true,
             "name": "Miami Bass",
             "parents": [
-                "southern-hip-hop"
+                "hip-hop",
+                "electro"
             ],
             "status": "established"
         },
@@ -7028,7 +7135,8 @@
             "name": "Microhouse",
             "parents": [
                 "house",
-                "techno"
+                "minimal-techno",
+                "glitch"
             ],
             "status": "established"
         },
@@ -7075,7 +7183,9 @@
             "legacy": true,
             "name": "Midwest Emo",
             "parents": [
-                "emo"
+                "emo",
+                "indie-rock",
+                "math-rock"
             ],
             "status": "established"
         },
@@ -7143,9 +7253,10 @@
             "legacy": true,
             "name": "Minneapolis Sound",
             "parents": [
-                "funk",
-                "rnb",
-                "pop"
+                "funk-rock",
+                "new-wave",
+                "synth-pop",
+                "rnb"
             ],
             "status": "established"
         },
@@ -7238,7 +7349,8 @@
             "legacy": true,
             "name": "Motown",
             "parents": [
-                "soul"
+                "soul",
+                "pop"
             ],
             "status": "established"
         },
@@ -7261,7 +7373,7 @@
             "legacy": true,
             "name": "Musique Concrete",
             "parents": [
-                "experimental"
+                "electroacoustic-music"
             ],
             "status": "established"
         },
@@ -7283,7 +7395,8 @@
             "legacy": true,
             "name": "Nashville Sound",
             "parents": [
-                "country"
+                "country",
+                "pop"
             ],
             "status": "established"
         },
@@ -7328,7 +7441,9 @@
             "legacy": true,
             "name": "Neo-Bop",
             "parents": [
-                "bebop"
+                "bebop",
+                "hard-bop",
+                "post-bop"
             ],
             "status": "established"
         },
@@ -7350,7 +7465,10 @@
             "legacy": true,
             "name": "Neo Soul",
             "parents": [
-                "soul"
+                "soul",
+                "rnb",
+                "quiet-storm",
+                "hip-hop"
             ],
             "status": "established"
         },
@@ -7371,7 +7489,9 @@
             "legacy": true,
             "name": "Neoclassical Metal",
             "parents": [
-                "metal"
+                "metal",
+                "classical",
+                "speed-metal"
             ],
             "status": "established"
         },
@@ -7485,7 +7605,8 @@
             "name": "New Beat",
             "parents": [
                 "ebm",
-                "electronic"
+                "acid-house",
+                "hi-nrg"
             ],
             "status": "established"
         },
@@ -7604,7 +7725,9 @@
             "legacy": true,
             "name": "Noise Pop",
             "parents": [
-                "indie-rock"
+                "noise-rock",
+                "indie-rock",
+                "pop"
             ],
             "status": "established"
         },
@@ -7628,6 +7751,7 @@
             "legacy": true,
             "name": "Noise Rock",
             "parents": [
+                "experimental-rock",
                 "punk-rock"
             ],
             "status": "established"
@@ -7745,7 +7869,11 @@
             "name": "Nu Metal",
             "parents": [
                 "alternative-metal",
-                "groove-metal"
+                "rap-metal",
+                "funk-metal",
+                "groove-metal",
+                "industrial-metal",
+                "grunge"
             ],
             "status": "established"
         },
@@ -7838,7 +7966,8 @@
             "legacy": true,
             "name": "New Wave of British Heavy Metal",
             "parents": [
-                "metal"
+                "metal",
+                "punk-rock"
             ],
             "status": "established"
         },
@@ -7862,7 +7991,7 @@
             "legacy": true,
             "name": "Oi!",
             "parents": [
-                "street-punk"
+                "punk-rock"
             ],
             "status": "established"
         },
@@ -7951,7 +8080,7 @@
             "legacy": true,
             "name": "P-Funk",
             "parents": [
-                "funk"
+                "psychedelic-funk"
             ],
             "status": "established"
         },
@@ -8018,7 +8147,9 @@
             "legacy": true,
             "name": "Philadelphia Soul",
             "parents": [
-                "soul"
+                "soul",
+                "funk",
+                "rnb"
             ],
             "status": "established"
         },
@@ -8063,7 +8194,8 @@
             "legacy": true,
             "name": "Piedmont Blues",
             "parents": [
-                "blues"
+                "blues",
+                "ragtime"
             ],
             "status": "established"
         },
@@ -8198,8 +8330,8 @@
             "legacy": true,
             "name": "Pop Rock",
             "parents": [
-                "rock",
-                "pop"
+                "pop",
+                "rock-and-roll"
             ],
             "status": "established"
         },
@@ -8221,7 +8353,9 @@
             "legacy": true,
             "name": "Post-Black Metal",
             "parents": [
-                "black-metal"
+                "black-metal",
+                "post-rock",
+                "shoegaze"
             ],
             "status": "established"
         },
@@ -8266,7 +8400,9 @@
             "legacy": true,
             "name": "Post-Disco",
             "parents": [
-                "disco"
+                "disco",
+                "funk",
+                "electronic"
             ],
             "status": "established"
         },
@@ -8315,7 +8451,9 @@
             "legacy": true,
             "name": "Post-Hardcore",
             "parents": [
-                "hardcore-punk"
+                "hardcore-punk",
+                "post-punk",
+                "noise-rock"
             ],
             "status": "established"
         },
@@ -8338,6 +8476,7 @@
             "legacy": true,
             "name": "Post-Metal",
             "parents": [
+                "post-rock",
                 "sludge-metal",
                 "ambient"
             ],
@@ -8434,7 +8573,9 @@
             "legacy": true,
             "name": "Post-Rock",
             "parents": [
-                "alternative-rock"
+                "experimental-rock",
+                "krautrock",
+                "ambient"
             ],
             "status": "established"
         },
@@ -8479,7 +8620,9 @@
             "legacy": true,
             "name": "Power Metal",
             "parents": [
-                "speed-metal"
+                "speed-metal",
+                "nwobhm",
+                "neoclassical-metal"
             ],
             "status": "established"
         },
@@ -8525,7 +8668,7 @@
             "legacy": true,
             "name": "Praise and Worship",
             "parents": [
-                "gospel"
+                "contemporary-christian-music"
             ],
             "status": "established"
         },
@@ -8570,7 +8713,8 @@
             "name": "Progressive Country",
             "parents": [
                 "country",
-                "rock"
+                "bakersfield-sound",
+                "rock-and-roll"
             ],
             "status": "established"
         },
@@ -8593,7 +8737,8 @@
             "legacy": true,
             "name": "Progressive Folk",
             "parents": [
-                "folk"
+                "traditional-folk",
+                "contemporary-folk"
             ],
             "status": "established"
         },
@@ -8638,7 +8783,8 @@
             "legacy": true,
             "name": "Progressive Metal",
             "parents": [
-                "metal"
+                "metal",
+                "progressive-rock"
             ],
             "status": "established"
         },
@@ -8684,7 +8830,10 @@
             "legacy": true,
             "name": "Progressive Soul",
             "parents": [
-                "soul"
+                "soul",
+                "funk",
+                "psychedelic-soul",
+                "progressive-rock"
             ],
             "status": "established"
         },
@@ -8778,7 +8927,7 @@
             "name": "Psychedelic Folk",
             "parents": [
                 "folk",
-                "rock"
+                "psychedelic-rock"
             ],
             "status": "established"
         },
@@ -8799,7 +8948,9 @@
             "legacy": true,
             "name": "Psychedelic Funk",
             "parents": [
-                "funk"
+                "funk",
+                "psychedelic-rock",
+                "psychedelic-soul"
             ],
             "status": "established"
         },
@@ -8845,7 +8996,9 @@
             "legacy": true,
             "name": "Psychedelic Soul",
             "parents": [
-                "soul"
+                "soul",
+                "psychedelic-rock",
+                "rnb"
             ],
             "status": "established"
         },
@@ -8917,7 +9070,9 @@
             "legacy": true,
             "name": "Punk Rock",
             "parents": [
-                "punk"
+                "garage-rock",
+                "proto-punk",
+                "rock-and-roll"
             ],
             "status": "established"
         },
@@ -8941,8 +9096,7 @@
             "legacy": true,
             "name": "Qawwali",
             "parents": [
-                "folk",
-                "gospel"
+                "folk"
             ],
             "status": "established"
         },
@@ -9009,7 +9163,9 @@
             "legacy": true,
             "name": "Ragga",
             "parents": [
-                "dancehall"
+                "dancehall",
+                "reggae",
+                "electronic"
             ],
             "status": "established"
         },
@@ -9032,7 +9188,8 @@
             "legacy": true,
             "name": "Ragga Jungle",
             "parents": [
-                "jungle"
+                "jungle",
+                "ragga"
             ],
             "status": "established"
         },
@@ -9055,7 +9212,8 @@
             "legacy": true,
             "name": "Ragtime",
             "parents": [
-                "jazz"
+                "folk",
+                "classical"
             ],
             "status": "established"
         },
@@ -9079,8 +9237,7 @@
             "legacy": true,
             "name": "Rai",
             "parents": [
-                "folk",
-                "pop"
+                "folk"
             ],
             "status": "established"
         },
@@ -9101,8 +9258,9 @@
             "legacy": true,
             "name": "Rap Metal",
             "parents": [
+                "rap-rock",
                 "alternative-metal",
-                "rap"
+                "funk-metal"
             ],
             "status": "established"
         },
@@ -9148,8 +9306,8 @@
             "legacy": true,
             "name": "Red Dirt",
             "parents": [
-                "alt-country",
-                "texas-country"
+                "texas-country",
+                "americana"
             ],
             "status": "established"
         },
@@ -9220,7 +9378,10 @@
             "legacy": true,
             "name": "Rhythm and Blues",
             "parents": [
-                "rnb"
+                "jump-blues",
+                "blues",
+                "jazz",
+                "gospel"
             ],
             "status": "established"
         },
@@ -9244,6 +9405,7 @@
             "legacy": true,
             "name": "Riot Grrrl",
             "parents": [
+                "hardcore-punk",
                 "punk-rock"
             ],
             "status": "established"
@@ -9265,7 +9427,7 @@
             "legacy": true,
             "name": "Road Rap",
             "parents": [
-                "hip-hop"
+                "gangsta-rap"
             ],
             "status": "established"
         },
@@ -9289,7 +9451,9 @@
             "legacy": true,
             "name": "Rock and Roll",
             "parents": [
-                "rock"
+                "rhythm-and-blues",
+                "country",
+                "gospel"
             ],
             "status": "established"
         },
@@ -9313,8 +9477,9 @@
             "legacy": true,
             "name": "Rockabilly",
             "parents": [
-                "rock",
-                "country"
+                "country",
+                "western-swing",
+                "rhythm-and-blues"
             ],
             "status": "established"
         },
@@ -9337,7 +9502,8 @@
             "legacy": true,
             "name": "Rocksteady",
             "parents": [
-                "ska"
+                "ska",
+                "soul"
             ],
             "status": "established"
         },
@@ -9383,7 +9549,8 @@
             "legacy": true,
             "name": "Salsa",
             "parents": [
-                "latin"
+                "son-cubano",
+                "mambo"
             ],
             "status": "established"
         },
@@ -9616,7 +9783,9 @@
             "legacy": true,
             "name": "Ska",
             "parents": [
-                "jamaican"
+                "mento",
+                "jazz",
+                "rnb"
             ],
             "status": "established"
         },
@@ -9688,7 +9857,8 @@
             "legacy": true,
             "name": "Skate Punk",
             "parents": [
-                "punk-rock"
+                "hardcore-punk",
+                "melodic-hardcore"
             ],
             "status": "established"
         },
@@ -9710,8 +9880,9 @@
             "legacy": true,
             "name": "Skiffle",
             "parents": [
-                "folk",
-                "rock"
+                "jazz",
+                "blues",
+                "folk"
             ],
             "status": "established"
         },
@@ -9755,7 +9926,8 @@
             "legacy": true,
             "name": "Slam Death Metal",
             "parents": [
-                "brutal-death-metal"
+                "brutal-death-metal",
+                "hardcore-punk"
             ],
             "status": "established"
         },
@@ -9848,8 +10020,7 @@
             "legacy": true,
             "name": "Soft Rock",
             "parents": [
-                "rock",
-                "pop"
+                "pop-rock"
             ],
             "status": "established"
         },
@@ -9941,8 +10112,9 @@
             "legacy": true,
             "name": "Soul Blues",
             "parents": [
-                "blues",
-                "soul"
+                "electric-blues",
+                "soul",
+                "rnb"
             ],
             "status": "established"
         },
@@ -9964,8 +10136,9 @@
             "legacy": true,
             "name": "Soul Jazz",
             "parents": [
-                "jazz",
-                "soul"
+                "hard-bop",
+                "blues",
+                "gospel"
             ],
             "status": "established"
         },
@@ -9987,7 +10160,7 @@
             "legacy": true,
             "name": "Sound Collage",
             "parents": [
-                "experimental"
+                "musique-concrete"
             ],
             "status": "established"
         },
@@ -10052,7 +10225,9 @@
             "legacy": true,
             "name": "Southern Metal",
             "parents": [
-                "sludge-metal"
+                "southern-rock",
+                "sludge-metal",
+                "groove-metal"
             ],
             "status": "established"
         },
@@ -10099,7 +10274,10 @@
             "legacy": true,
             "name": "Southern Soul",
             "parents": [
-                "soul"
+                "soul",
+                "blues",
+                "gospel",
+                "country"
             ],
             "status": "established"
         },
@@ -10146,7 +10324,8 @@
             "legacy": true,
             "name": "Space Rock",
             "parents": [
-                "psychedelic-rock"
+                "psychedelic-rock",
+                "progressive-rock"
             ],
             "status": "established"
         },
@@ -10191,7 +10370,8 @@
             "legacy": true,
             "name": "Speed Garage",
             "parents": [
-                "uk-garage"
+                "garage-house",
+                "jungle"
             ],
             "status": "established"
         },
@@ -10259,7 +10439,9 @@
             "legacy": true,
             "name": "Spiritual Jazz",
             "parents": [
-                "jazz"
+                "modal-jazz",
+                "free-jazz",
+                "post-bop"
             ],
             "status": "established"
         },
@@ -10282,7 +10464,8 @@
             "legacy": true,
             "name": "Stoner Metal",
             "parents": [
-                "doom-metal"
+                "doom-metal",
+                "psychedelic-rock"
             ],
             "status": "established"
         },
@@ -10307,7 +10490,7 @@
             "name": "Stoner Rock",
             "parents": [
                 "psychedelic-rock",
-                "hard-rock"
+                "doom-metal"
             ],
             "status": "established"
         },
@@ -10331,7 +10514,8 @@
             "legacy": true,
             "name": "Street Punk",
             "parents": [
-                "punk-rock"
+                "punk-rock",
+                "oi"
             ],
             "status": "established"
         },
@@ -10354,6 +10538,7 @@
             "legacy": true,
             "name": "Stride Jazz",
             "parents": [
+                "ragtime",
                 "jazz"
             ],
             "status": "established"
@@ -10377,7 +10562,8 @@
             "legacy": true,
             "name": "Sunshine Pop",
             "parents": [
-                "pop"
+                "pop",
+                "folk-rock"
             ],
             "status": "established"
         },
@@ -10401,7 +10587,7 @@
             "legacy": true,
             "name": "Surf Rock",
             "parents": [
-                "rock"
+                "rock-and-roll"
             ],
             "status": "established"
         },
@@ -10424,7 +10610,9 @@
             "legacy": true,
             "name": "Swing",
             "parents": [
-                "jazz"
+                "dixieland",
+                "ragtime",
+                "blues"
             ],
             "status": "established"
         },
@@ -10469,7 +10657,9 @@
             "legacy": true,
             "name": "Symphonic Metal",
             "parents": [
-                "metal"
+                "metal",
+                "classical",
+                "neoclassical-metal"
             ],
             "status": "established"
         },
@@ -10724,7 +10914,9 @@
             "legacy": true,
             "name": "Texas Blues",
             "parents": [
-                "blues"
+                "country-blues",
+                "swing",
+                "jazz"
             ],
             "status": "established"
         },
@@ -10817,6 +11009,7 @@
             "legacy": true,
             "name": "Timba",
             "parents": [
+                "son-cubano",
                 "salsa"
             ],
             "status": "established"
@@ -10839,7 +11032,8 @@
             "legacy": true,
             "name": "Traditional Black Gospel",
             "parents": [
-                "black-gospel"
+                "black-gospel",
+                "blues"
             ],
             "status": "established"
         },
@@ -10975,7 +11169,7 @@
             "name": "Trap Soul",
             "parents": [
                 "rnb",
-                "hip-hop"
+                "trap"
             ],
             "status": "established"
         },
@@ -11065,8 +11259,9 @@
             "legacy": true,
             "name": "Turbo Folk",
             "parents": [
-                "balkan-pop-folk",
-                "electronic"
+                "pop",
+                "eurodance",
+                "techno"
             ],
             "status": "established"
         },
@@ -11135,7 +11330,9 @@
             "legacy": true,
             "name": "2 Tone",
             "parents": [
-                "ska"
+                "ska",
+                "punk-rock",
+                "new-wave"
             ],
             "status": "established"
         },
@@ -11155,7 +11352,8 @@
             "legacy": true,
             "name": "UK Drill",
             "parents": [
-                "drill"
+                "drill",
+                "road-rap"
             ],
             "status": "established"
         },
@@ -11202,8 +11400,8 @@
             "legacy": true,
             "name": "UK Garage",
             "parents": [
-                "electronic",
-                "house"
+                "garage-house",
+                "jungle"
             ],
             "status": "established"
         },
@@ -11248,7 +11446,8 @@
             "legacy": true,
             "name": "Urban Contemporary Gospel",
             "parents": [
-                "black-gospel"
+                "traditional-black-gospel",
+                "contemporary-christian-music"
             ],
             "status": "established"
         },
@@ -11294,7 +11493,7 @@
             "name": "Viking Metal",
             "parents": [
                 "black-metal",
-                "folk-metal"
+                "folk"
             ],
             "status": "established"
         },
@@ -11340,7 +11539,8 @@
             "name": "War Metal",
             "parents": [
                 "black-metal",
-                "death-metal"
+                "death-metal",
+                "grindcore"
             ],
             "status": "established"
         },
@@ -11362,7 +11562,9 @@
             "legacy": true,
             "name": "West Coast Blues",
             "parents": [
-                "blues"
+                "texas-blues",
+                "jump-blues",
+                "jazz"
             ],
             "status": "established"
         },
@@ -11451,7 +11653,9 @@
             "legacy": true,
             "name": "Wonky Pop",
             "parents": [
-                "pop"
+                "synth-pop",
+                "dance-punk",
+                "post-punk-revival"
             ],
             "status": "established"
         },
@@ -11475,7 +11679,8 @@
             "name": "Zydeco",
             "parents": [
                 "cajun-music",
-                "blues"
+                "blues",
+                "rhythm-and-blues"
             ],
             "status": "established"
         },
@@ -11544,7 +11749,7 @@
             "legacy": true,
             "name": "Ars Nova",
             "parents": [
-                "classical"
+                "ars-antiqua"
             ],
             "status": "established"
         },
@@ -11590,7 +11795,7 @@
             "legacy": true,
             "name": "Burgundian School",
             "parents": [
-                "classical"
+                "ars-subtilior"
             ],
             "status": "established"
         },
@@ -11682,7 +11887,7 @@
             "legacy": true,
             "name": "Venetian Polychoral Style",
             "parents": [
-                "classical"
+                "franco-flemish-school"
             ],
             "status": "established"
         },
@@ -12027,7 +12232,8 @@
             "legacy": true,
             "name": "Singspiel",
             "parents": [
-                "classical"
+                "ballad-opera",
+                "opera-comique"
             ],
             "status": "established"
         },
@@ -12210,7 +12416,7 @@
             "legacy": true,
             "name": "Waltz",
             "parents": [
-                "classical"
+                "landler"
             ],
             "status": "established"
         },
@@ -12592,7 +12798,7 @@
             "legacy": true,
             "name": "M\u00e9lodie",
             "parents": [
-                "lied"
+                "chanson"
             ],
             "status": "established"
         },
@@ -12658,7 +12864,7 @@
             "legacy": true,
             "name": "New Complexity",
             "parents": [
-                "classical"
+                "serialism"
             ],
             "status": "established"
         },
@@ -12791,7 +12997,7 @@
             "legacy": true,
             "name": "Wandelweiser",
             "parents": [
-                "classical"
+                "new-york-school"
             ],
             "status": "established"
         },
@@ -12963,7 +13169,8 @@
             "legacy": true,
             "name": "Cybergrind",
             "parents": [
-                "grindcore"
+                "grindcore",
+                "electronic"
             ],
             "status": "established"
         },
@@ -13041,7 +13248,8 @@
             "legacy": true,
             "name": "Kuduro",
             "parents": [
-                "electronic"
+                "house",
+                "techno"
             ],
             "status": "established"
         },
@@ -13242,8 +13450,10 @@
             "legacy": true,
             "name": "Tribal Guarachero",
             "parents": [
-                "tribal-house",
-                "latin"
+                "cumbia",
+                "techno",
+                "electro-house",
+                "tribal-house"
             ],
             "status": "established"
         },
@@ -13269,7 +13479,8 @@
             "name": "Raptor House",
             "parents": [
                 "house",
-                "tribal-house"
+                "tribal-house",
+                "techno"
             ],
             "status": "established"
         },
@@ -13320,8 +13531,10 @@
             "legacy": true,
             "name": "Ghettotech",
             "parents": [
+                "ghetto-house",
                 "electro",
-                "house"
+                "detroit-techno",
+                "miami-bass"
             ],
             "status": "established"
         },
@@ -13346,7 +13559,7 @@
             "legacy": true,
             "name": "Hardbass",
             "parents": [
-                "house"
+                "hard-house"
             ],
             "status": "established"
         },
@@ -13371,7 +13584,7 @@
             "legacy": true,
             "name": "Donk",
             "parents": [
-                "house"
+                "hard-house"
             ],
             "status": "established"
         },
@@ -13396,8 +13609,7 @@
             "legacy": true,
             "name": "Azonto",
             "parents": [
-                "pop",
-                "hip-hop"
+                "afrobeats"
             ],
             "status": "established"
         },
@@ -13520,8 +13732,7 @@
             "legacy": true,
             "name": "Bongo Flava",
             "parents": [
-                "hip-hop",
-                "pop"
+                "hip-hop"
             ],
             "status": "established"
         },
@@ -13545,8 +13756,9 @@
             "legacy": true,
             "name": "Singeli",
             "parents": [
-                "electronic",
-                "taarab"
+                "taarab",
+                "muziki-wa-dansi",
+                "bongo-flava"
             ],
             "status": "established"
         },
@@ -13596,7 +13808,8 @@
             "legacy": true,
             "name": "Shashmaqam",
             "parents": [
-                "folk"
+                "folk",
+                "classical"
             ],
             "status": "established"
         },
