@@ -1604,6 +1604,70 @@
   {
    "id": "soul",
    "name": "Soul"
+  },
+  {
+   "id": "hindustani-classical",
+   "name": "Hindustani Classical Music"
+  },
+  {
+   "id": "carnatic-classical",
+   "name": "Carnatic Classical Music"
+  },
+  {
+   "id": "arabic-classical-music",
+   "name": "Arabic Classical Music"
+  },
+  {
+   "id": "persian-classical-music",
+   "name": "Persian Classical Music"
+  },
+  {
+   "id": "ottoman-classical-music",
+   "name": "Ottoman Turkish Classical Music"
+  },
+  {
+   "id": "chinese-classical-music",
+   "name": "Chinese Classical Music"
+  },
+  {
+   "id": "gagaku",
+   "name": "Gagaku"
+  },
+  {
+   "id": "korean-court-music",
+   "name": "Korean Court Music"
+  },
+  {
+   "id": "javanese-gamelan",
+   "name": "Javanese Gamelan"
+  },
+  {
+   "id": "balinese-gamelan",
+   "name": "Balinese Gamelan"
+  },
+  {
+   "id": "thai-classical-music",
+   "name": "Thai Classical Music"
+  },
+  {
+   "id": "vietnamese-nha-nhac",
+   "name": "Vietnamese Nha Nhac"
+  },
+  {
+   "id": "burmese-classical-music",
+   "name": "Burmese Classical Music"
+  },
+  {
+   "id": "ethiopian-chant",
+   "name": "Ethiopian Chant"
+  },
+  {
+   "id": "azerbaijani-mugham",
+   "name": "Azerbaijani Mugham"
+  },
+  {
+   "id": "shashmaqam",
+   "name": "Shashmaqam"
   }
  ],
  "entries": [
@@ -2393,13 +2457,15 @@
    "legacy": true,
    "name": "Arabesque",
    "parents": [
-    "folk",
-    "turkish-folk"
+    "turkish-folk",
+    "ottoman-classical-music",
+    "arab-pop"
    ],
    "status": "established",
    "parentRelations": {
-    "folk": "fused",
-    "turkish-folk": "fused"
+    "turkish-folk": "fused",
+    "ottoman-classical-music": "fused",
+    "arab-pop": "fused"
    }
   },
   {
@@ -2717,9 +2783,7 @@
    ],
    "legacy": true,
    "name": "Azerbaijani Mugham",
-   "parents": [
-    "folk"
-   ],
+   "parents": [],
    "status": "established"
   },
   {
@@ -9084,9 +9148,14 @@
    "legacy": true,
    "name": "Ghazal",
    "parents": [
-    "folk"
+    "folk",
+    "hindustani-classical"
    ],
-   "status": "established"
+   "status": "established",
+   "parentRelations": {
+    "folk": "fused",
+    "hindustani-classical": "fused"
+   }
   },
   {
    "concept": "Ghetto house, also called booty house, is a raw Chicago house style released mainly on the Dance Mania label in the 1990s by producers from the South and West sides, including DJ Funk, DJ Deeon and DJ Milton. It is the direct ancestor of Chicago juke and footwork.",
@@ -16170,9 +16239,16 @@
    "legacy": true,
    "name": "Qawwali",
    "parents": [
-    "folk"
+    "folk",
+    "hindustani-classical",
+    "persian-classical-music"
    ],
-   "status": "established"
+   "status": "established",
+   "parentRelations": {
+    "folk": "fused",
+    "hindustani-classical": "fused",
+    "persian-classical-music": "fused"
+   }
   },
   {
    "concept": "Slow, romantic, jazz tinged R and B named after Smokey Robinson 1975 album and the late night radio format it inspired.",
@@ -17289,14 +17365,7 @@
    ],
    "legacy": true,
    "name": "Shashmaqam",
-   "parentRelations": {
-    "classical": "fused",
-    "folk": "fused"
-   },
-   "parents": [
-    "folk",
-    "classical"
-   ],
+   "parents": [],
    "status": "established"
   },
   {
@@ -21126,7 +21195,8 @@
    "name": "Sufi Rock",
    "parents": [
     "rock",
-    "folk"
+    "folk",
+    "qawwali"
    ],
    "legacy": true,
    "status": "established",
@@ -21144,14 +21214,16 @@
    ],
    "parentRelations": {
     "rock": "fused",
-    "folk": "fused"
+    "folk": "fused",
+    "qawwali": "fused"
    }
   },
   {
    "id": "arab-pop",
    "name": "Arabic Pop",
    "parents": [
-    "pop"
+    "pop",
+    "arabic-classical-music"
    ],
    "legacy": true,
    "status": "established",
@@ -21167,7 +21239,11 @@
     "egyptian pop",
     "lebanese pop",
     "amr diab"
-   ]
+   ],
+   "parentRelations": {
+    "pop": "fused",
+    "arabic-classical-music": "fused"
+   }
   },
   {
    "id": "shaabi",
@@ -23008,12 +23084,14 @@
    "legacy": true,
    "name": "Raga Rock",
    "parentRelations": {
+    "psychedelic-rock": "fused",
     "pop": "fused",
-    "psychedelic-rock": "fused"
+    "hindustani-classical": "fused"
    },
    "parents": [
     "psychedelic-rock",
-    "pop"
+    "pop",
+    "hindustani-classical"
    ],
    "status": "established"
   },
@@ -23962,7 +24040,7 @@
    "id": "algerian-chaabi",
    "name": "Algerian Chaabi",
    "parents": [
-    "folk"
+    "andalusi-classical-music"
    ],
    "status": "established",
    "featured": false,
@@ -25515,7 +25593,8 @@
    "parents": [
     "folk",
     "pop",
-    "dangdut"
+    "dangdut",
+    "javanese-gamelan"
    ],
    "status": "established",
    "featured": false,
@@ -25537,7 +25616,8 @@
    "parentRelations": {
     "folk": "fused",
     "pop": "fused",
-    "dangdut": "fused"
+    "dangdut": "fused",
+    "javanese-gamelan": "fused"
    }
   },
   {
@@ -28022,9 +28102,16 @@
    "legacy": true,
    "name": "Indo Jazz",
    "parents": [
-    "jazz"
+    "jazz",
+    "hindustani-classical",
+    "carnatic-classical"
    ],
-   "status": "established"
+   "status": "established",
+   "parentRelations": {
+    "jazz": "fused",
+    "hindustani-classical": "fused",
+    "carnatic-classical": "fused"
+   }
   },
   {
    "concept": "The official genre and dance of Cuba, codified by Miguel Faílde in 1879: a stately charanga form whose nuevo ritmo section, added by Orestes López in 1938, directly generated mambo and cha-cha-chá, both already in this archive without their parent.",
@@ -28502,6 +28589,805 @@
     "folk"
    ],
    "status": "established"
+  },
+  {
+   "id": "hindustani-classical",
+   "name": "Hindustani Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical music of North India, Pakistan and Bangladesh, one of the two principal canons of Indian classical music. It diverged from the shared older Indian art music stream from the 14th century onward, absorbing Persian and Central Asian elements in the courts of the Delhi Sultanate and the Mughal Empire, and it remains a living concert and teaching tradition organised around raga, tala and disciplined improvisation.",
+   "laws": [
+    "Raga is the melodic law: each raga prescribes its ascent and descent, its characteristic phrases and its strong and secondary notes, and a performance may not leave the raga",
+    "Ragas are classified under 10 parent scales called thaats in the system of Vishnu Narayan Bhatkhande",
+    "Tala is the rhythmic law: music is set in repeating beat cycles such as Teental of 16 beats and Ektaal of 12, and soloist and drummer meet on the first beat, the sam",
+    "A full performance typically opens with alap, a slow, unmetered exposition of the raga over the tanpura drone, before any composition or drum enters",
+    "Improvisation is extensive but rule bound: the composed bandish or gat is a fixed point that the performer elaborates and returns to inside the raga and tala",
+    "Transmission and style are organised by gharana, named schools descended from master lineages, and by long guru and disciple training"
+   ],
+   "keywords": [
+    "hindustani",
+    "north indian classical",
+    "raga",
+    "tala",
+    "khayal",
+    "dhrupad",
+    "gharana",
+    "tabla",
+    "alap"
+   ]
+  },
+  {
+   "id": "carnatic-classical",
+   "name": "Carnatic Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical music of South India, practised in Tamil Nadu, Karnataka, Andhra Pradesh, Telangana and Kerala, and one of the two principal canons of Indian classical music. It is a composition centred and largely devotional tradition: fixed compositions, above all the kriti, carry the repertoire, and improvisation is practised in codified forms around them in the concert called a kutcheri.",
+   "laws": [
+    "Ragas are derived from 72 parent scales called melakartas, set out by Venkatamakhin in the 17th century, and hundreds of janya ragas descend from them",
+    "Gamaka, the ornamentation and oscillation of notes, is not decoration: it is part of what makes a raga itself and distinguishes one raga from another with the same notes",
+    "Tala is organised in seven families that generate 35 standard cycles, counted with hand gestures of claps, finger counts and waves",
+    "Music divides into kalpita sangita, the precomposed repertoire, and manodharma sangita, improvisation in set forms: raga alapana, tanam, niraval and kalpana swara",
+    "The kriti repertoire is the centre of the canon, above all the compositions of Purandara Dasa and of the Trinity: Tyagaraja, Muthuswami Dikshitar and Syama Sastri",
+    "The standard ensemble is a lead vocalist or instrumentalist with violin following the melody, mridangam as the principal percussion, and supporting percussion such as ghatam and kanjira"
+   ],
+   "keywords": [
+    "carnatic",
+    "karnataka sangeetam",
+    "south indian classical",
+    "melakarta",
+    "kriti",
+    "kutcheri",
+    "mridangam",
+    "tyagaraja"
+   ]
+  },
+  {
+   "id": "arabic-classical-music",
+   "name": "Arabic Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The art music of the Arab world, built on the maqam system of melodic modes and performed across Egypt, the Levant, Iraq and North Africa. Medieval theorists including al-Kindi, al-Farabi and Safi al-Din al-Urmawi codified its theory, Cairo and Aleppo became its modern centres, and the 1932 Cairo Congress of Arab Music documented its practice for the modern era. Its heritage repertoire, called turath, is distinct from both Arab folk music and Arabic pop.",
+   "laws": [
+    "Each maqam is built from ajnas scale segments and specifies characteristic phrases, a melodic path called sayr, focal tones and licensed modulations, not only a scale",
+    "Microtonal intervals, including neutral seconds and thirds, are tuned by ear and vary by maqam and by regional school",
+    "Rhythm is organised by named iqa cycles, from short cycles such as wahda and maqsum to long cycles such as samai thaqil in 10/8",
+    "Texture is heterophonic: the takht ensemble of oud, qanun, nay, violin and riq ornaments one shared melodic line",
+    "Tarab, the shared emotional transport of singer and audience, is the governing aesthetic, and audiences answer the singer aloud",
+    "Improvisation inside the maqam, as taqsim, mawwal and layali, is a required competence alongside the composed repertoire"
+   ],
+   "keywords": [
+    "arabic classical music",
+    "maqam",
+    "tarab",
+    "takht",
+    "turath",
+    "oud",
+    "qanun",
+    "cairo congress 1932"
+   ]
+  },
+  {
+   "id": "persian-classical-music",
+   "name": "Persian Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The art music of Iran, organised by the dastgah modal system and preserved in the radif, a memorised canon of melodic figures. The system was standardised in the 19th century, above all in the radif of Mirza Abdollah, from an older Persian modal practice distinct from the Arabic and Ottoman systems. UNESCO inscribed the Radif of Iranian music on the Representative List of the Intangible Cultural Heritage of Humanity in 2009.",
+   "laws": [
+    "Twelve modal systems govern the music: seven dastgah and five derivative avaz, each with its own interval structure and melodic behaviour",
+    "Koron and sori inflections lower or raise notes by roughly a quarter tone and are structural, not ornamental",
+    "Each dastgah is a body of gushe melodic figures in a fixed order, moving from the daramad opening through rising registers to the forud return",
+    "The radif, about 250 gushe memorised in full, is the licence to improvise: improvisation reworks memorised material and invents nothing outside it",
+    "Classical Persian poetry, above all the ghazals of Hafez and Rumi, supplies the sung texts",
+    "Transmission is master to student by oral teaching, with tar, setar, santur, kamancheh and ney as the core instruments"
+   ],
+   "keywords": [
+    "persian classical music",
+    "dastgah",
+    "radif",
+    "gushe",
+    "avaz",
+    "mirza abdollah",
+    "koron",
+    "unesco 2009"
+   ]
+  },
+  {
+   "id": "ottoman-classical-music",
+   "name": "Ottoman Turkish Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical music of the Ottoman Empire, continued in the Turkish Republic as Turk sanat muzigi, Turkish art music. Developed from the 14th century in the palace, in major Ottoman cities and in Sufi lodges, it reached a golden age around the early 18th century and was documented by Prince Dimitrie Cantemir. Its repertoire of vocal and instrumental forms is performed as the fasil, a suite in a single makam.",
+   "laws": [
+    "Each makam specifies a scale, a seyir melodic progression, a durak tonic and a guclu secondary focal tone; more than 120 makams are formally defined and in common use",
+    "Usul rhythmic cycles govern composed forms, including large cycles such as devr-i kebir of 28 beats and cenber of 24 beats",
+    "Performance is organised as a fasil: a suite of instrumental and vocal pieces in one makam, ordered from large forms and slow cycles to small forms and fast cycles",
+    "A solo singer with a small to medium instrumental ensemble, including tanbur, ney, ud, kemenche, kanun and violin, is the classic format",
+    "Taksim, unmetered improvisation following the seyir of the makam, opens and links the composed pieces",
+    "Secular court repertoire and religious and Sufi repertoire share the same makam system and many of the same musicians"
+   ],
+   "keywords": [
+    "ottoman music",
+    "turkish classical music",
+    "turk sanat muzigi",
+    "makam",
+    "usul",
+    "fasil",
+    "cantemir",
+    "seyir"
+   ]
+  },
+  {
+   "id": "chinese-classical-music",
+   "name": "Chinese Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical art music tradition of China, whose court and ritual core is yayue, the elegant music formalised in the Zhou dynasty and treated in Confucian thought as the proper music of a well governed state. Around that core sit the literati traditions, above all guqin music, and refined regional ensemble traditions such as Jiangnan sizhu, all distinct from Chinese folk and popular music. Yayue forms transmitted abroad survive in Korean aak, Japanese gagaku and Vietnamese nha nhac.",
+   "laws": [
+    "A pentatonic core of gong, shang, jue, zhi and yu, extended in many repertoires to seven note scales",
+    "Instruments are classified by the bayin eight sounds system, by material: metal, stone, silk, bamboo, gourd, clay, hide and wood",
+    "Yayue, the court and ritual repertoire, is governed by Confucian correctness: music paired with ritual as an instrument of order and self cultivation, set against popular suyue",
+    "Literati music values restraint, subtle timbre and individual cultivation over display, most fully in guqin practice",
+    "Ensemble classical forms are heterophonic, with each instrument elaborating a shared melodic line in its own idiom"
+   ],
+   "keywords": [
+    "chinese classical music",
+    "yayue",
+    "guqin",
+    "bayin",
+    "pentatonic",
+    "literati music",
+    "jiangnan sizhu"
+   ]
+  },
+  {
+   "id": "gagaku",
+   "name": "Gagaku",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The ancient court music and dance of the Japanese imperial court, its name the Japanese reading of the characters for elegant music. Imported music from China and Korea, established as a court tradition by the 8th century, was reorganised in Japan alongside native Shinto song and dance into a single preserved system. It is maintained today by the Music Department of the Imperial Household Agency and is often described as the oldest continuously performed orchestral tradition in the world.",
+   "laws": [
+    "The foreign repertoire is split into togaku, Tang derived music of the left, and komagaku, Korean derived music of the right, which uses no string instruments",
+    "Native kuniburi no utamai, including mikagura and other Shinto ritual song and dance, forms a separate pillar beside the imported repertoire",
+    "Performance takes three forms: kangen instrumental ensemble, bugaku dance with accompaniment, and vocal forms such as saibara and roei",
+    "Pieces follow jo ha kyu pacing, beginning slow and unmetered and accelerating toward a faster close",
+    "The core winds are sho mouth organ, hichiriki oboe and transverse flute, with strings and percussion assigned by repertoire category",
+    "Transmission is hereditary and oral first, taught through shoga mnemonic singing by court musician families"
+   ],
+   "keywords": [
+    "gagaku",
+    "togaku",
+    "komagaku",
+    "bugaku",
+    "kangen",
+    "imperial court",
+    "japan"
+   ]
+  },
+  {
+   "id": "korean-court-music",
+   "name": "Korean Court Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The court and ritual music of Korea, known collectively as jeongak, proper music, in contrast to folk music. It comprises three documented branches: aak, Confucian ritual music derived from Song dynasty Chinese yayue and received in 1116; dangak, Tang derived banquet music; and hyangak, native Korean court music. Its principal custodian is the National Gugak Center in Seoul, direct successor of the Joseon court music office.",
+   "laws": [
+    "The repertoire is organised in three branches: aak for Confucian rites, dangak of Chinese origin, and hyangak of native Korean origin",
+    "Rhythmic organisation follows jangdan cycles, first codified in the court manual Akhak gwebeom of 1493",
+    "Jeongak delivery is slow, spacious and restrained, with long tones and dignity valued over display",
+    "Ritual performance is inseparable from its rite: Jongmyo jeryeak joins orchestra, song and ilmu line dance for the royal ancestors",
+    "Aak instrumentation preserves bells, stone chimes, winds and strings assigned by ritual function, derived from the yayue orchestra"
+   ],
+   "keywords": [
+    "korean court music",
+    "jeongak",
+    "aak",
+    "dangak",
+    "hyangak",
+    "jongmyo jeryeak",
+    "gugak"
+   ]
+  },
+  {
+   "id": "javanese-gamelan",
+   "name": "Javanese Gamelan",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical ensemble music of Central Java, called karawitan, centred on the courts of Surakarta and Yogyakarta and on wayang shadow puppet theatre and court dance. An ensemble of tuned bronze metallophones, gongs and gong chimes, drums, strings, flute and voices is forged and tuned as a single set, and important sets are treated as named heirlooms. Its sound is soft, slow and meditative beside the faster Balinese tradition.",
+   "laws": [
+    "Two tuning systems are used, slendro with five tones and pelog with seven, played on separate instrument sets, with each set tuned to itself and no universal pitch standard",
+    "Melody is organised by pathet, modal frameworks that govern pitch choice, cadence tones and mood",
+    "Form is colotomic: repeating cycles called gongan are punctuated by nested gong strokes, from kethuk and kenong up to the gong ageng that closes the cycle",
+    "Texture is stratified around the balungan core melody, with elaborating instruments playing at fixed density levels set by irama",
+    "The kendang drummer leads the ensemble, setting tempo and signalling transitions and irama changes"
+   ],
+   "keywords": [
+    "javanese gamelan",
+    "karawitan",
+    "slendro",
+    "pelog",
+    "pathet",
+    "colotomic",
+    "balungan",
+    "gong ageng"
+   ]
+  },
+  {
+   "id": "balinese-gamelan",
+   "name": "Balinese Gamelan",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The ensemble music of Bali, strong, dynamic and fast beside the soft, slow Javanese tradition from which it historically separated. It is owned and played by village communities (banjar) for temple ceremony, dance and theatre, in dozens of ensemble types from the ancient sacred selonding to the large ceremonial gong gede. Its dominant modern style, gong kebyar, appeared in North Bali around 1915 and is now the island's most widespread gamelan.",
+   "laws": [
+    "Metallophones are built in pairs tuned slightly apart, and the interference beating between them, ombak, is a required part of the sound",
+    "Fast figuration is played as kotekan: two players, polos and sangsih, each play a pattern incomplete on its own, and the melody exists only in their interlocking combination",
+    "Gong kebyar style is governed by explosive synchronised attacks, sudden full stops and abrupt shifts of tempo and dynamics",
+    "Form remains cyclic and colotomic, with gong strokes nesting smaller cycles inside the main gong cycle",
+    "Each ensemble type has a fixed ceremonial job: gender wayang for shadow theatre, angklung for cremations, gong gede for major temple rites"
+   ],
+   "keywords": [
+    "balinese gamelan",
+    "gong kebyar",
+    "kotekan",
+    "ombak",
+    "gong gede",
+    "gender wayang",
+    "bali"
+   ]
+  },
+  {
+   "id": "thai-classical-music",
+   "name": "Thai Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The stylised court ensemble music of central Thailand, formed in the royal centres of Sukhothai, Ayutthaya and Bangkok over some 800 years. It is played by three primary ensembles that share one theory and repertoire: the piphat of xylophones, gong circles, oboe and drums; the string ensemble khrueang sai; and the mixed mahori, traditionally a women's court ensemble combining both. It accompanies court ceremony, khon masked dance drama, puppet theatre and funerals.",
+   "laws": [
+    "Tuning uses seven approximately equidistant tones to the octave, with five of the seven serving as principal pitches in any given mode",
+    "Texture is stratified heterophony: every instrument plays the same melody at once, each varying it in its own idiom, register and density",
+    "The small ching cymbals mark the primary beat reference in all three ensembles, with drums outlining the rhythmic structure and a suspended gong closing phrases",
+    "Large pieces use thao form, in which a melody is stated three times at slow, double and fastest speed levels",
+    "Transmission is framed by the wai khru rite honouring teachers, and the traditional repertoire is anonymous and orally transmitted"
+   ],
+   "keywords": [
+    "thai classical music",
+    "piphat",
+    "mahori",
+    "khrueang sai",
+    "ranat",
+    "khong wong",
+    "ching",
+    "thao"
+   ]
+  },
+  {
+   "id": "vietnamese-nha-nhac",
+   "name": "Vietnamese Nha Nhac",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "Nha nhac, elegant music, is the court music and dance of Vietnam, performed from the 15th century to the mid 20th century for anniversaries, religious rites, coronations, funerals and the reception of envoys. Developed under the Le dynasty and strictly institutionalised under the Nguyen emperors at Hue, it is, in UNESCO's assessment, the only Vietnamese music genre to have reached national stature. Its name is the Vietnamese reading of the same characters as yayue and gagaku, but the Hue system is its own codified tradition.",
+   "laws": [
+    "Music is assigned by ceremony: separate repertoires serve sacrifices to Heaven and Earth, ancestral temple rites, great court audiences, envoy receptions and royal banquets",
+    "Two orchestras divide the work: dai nhac, the great music of drums and winds for major rites, and tieu nhac, the small music of strings and flutes for banquets and celebrations",
+    "Ensemble size, instrumentation, costume and repertoire for each occasion were fixed by court regulation under the Nguyen emperors",
+    "The Nguyen court orchestra used about 42 types of instrument across percussion, wind and string sections, with a prominent drum section",
+    "Performance is ritual first: musicians and dancers follow each prescribed step of the ceremony, with song and dance integrated into the rite"
+   ],
+   "keywords": [
+    "nha nhac",
+    "vietnamese court music",
+    "hue",
+    "nguyen dynasty",
+    "dai nhac",
+    "tieu nhac",
+    "elegant music"
+   ]
+  },
+  {
+   "id": "burmese-classical-music",
+   "name": "Burmese Classical Music",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical song tradition of Myanmar, called thachin gyi, great songs, whose complete body of repertoire is the Mahagita, the great music. It is the court tradition of the Burman majority, sung principally with the saung gauk boat shaped harp in an indoor chamber ensemble, with a separate outdoor sidaw ensemble for royal ceremonial functions. Its repertoire absorbed Mon material (talaing than) and Ayutthaya Thai material (yodaya) into a Burmese system over several centuries.",
+   "laws": [
+    "The repertoire is divided into named song genres with distinct functions and forms, including kyo, bwe and thachin gan as the oldest layers, pat pyo court songs, lwan chin songs of longing, nat chin spirit songs and yodaya songs adapted from Ayutthaya",
+    "Melody is built hierarchically, with segments combined into patterns and patterns into verses, and the performer manipulates the levels in performance",
+    "Harmonic practice, twe lone, pairs tones in chord like combinations within an otherwise melodic, unharmonised texture",
+    "Time is organised in fixed cycles, principally 4/4 (na yi se), 2/4 (wa let se) and 8/16 (wa let a myan)",
+    "Two ensemble divisions are maintained: the indoor chamber ensemble of singer with saung harp, pattala xylophone, zither, flute and fiddle, and the outdoor sidaw ceremonial ensemble of large hne oboe and drums"
+   ],
+   "keywords": [
+    "burmese classical music",
+    "mahagita",
+    "thachin gyi",
+    "saung gauk",
+    "myanmar",
+    "burma",
+    "sidaw"
+   ]
+  },
+  {
+   "id": "ethiopian-chant",
+   "name": "Ethiopian Chant",
+   "parents": [],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The liturgical chant, zema, of the Ethiopian Orthodox Tewahedo Church, sung in Ge'ez and traditionally attributed to the 6th century Saint Yared of Aksum, who is credited with its hymns and its modes. It is a monophonic chant system with its own indigenous notation, unrelated to Byzantine, Gregorian or Coptic chant, and it remains the daily sung office of Ethiopian and Eritrean churches. It is entirely distinct from Ethiopia's secular traditions such as tizita.",
+   "laws": [
+    "Chant is sung in three manners: ge'ez, in which most melodies are performed; araray, higher and more cheerful and used less often; and ezil, reserved for fasting and sorrow and used exclusively in Holy Week",
+    "Notation is melekket: Ge'ez characters written above the text, each sign cueing a specific melodic formula, serayu, which the singer must have memorised to perform",
+    "Only three ritual instruments are permitted in church, the kebero drum, the tsenatsil sistrum and the maqwamiya prayer staff; no wind or string instruments are used",
+    "Performance belongs to the debtera, trained unordained church singers schooled for years in the repertoire, the liturgy and the distinctions of mood and manner",
+    "The repertoire is fixed by the liturgical year and sung in Ge'ez, the classical liturgical language, not in vernacular languages"
+   ],
+   "keywords": [
+    "ethiopian chant",
+    "zema",
+    "ge'ez chant",
+    "saint yared",
+    "deggwa",
+    "melekket",
+    "debtera",
+    "ethiopian orthodox"
+   ]
+  },
+  {
+   "id": "dhrupad",
+   "name": "Dhrupad",
+   "parents": [
+    "hindustani-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The oldest surviving vocal form of Hindustani classical music, formalised in the medieval period and associated with the court of Akbar and the singer Tansen. Dhrupad is austere and devotional in character: a long, wordless alap explores the raga before a fixed composition is sung to the pakhawaj drum, with purity of raga and of sound placed above display.",
+   "laws": [
+    "The performance begins with an extended unmetered alap, sung on syllables such as nom and tom, with no drum and no words",
+    "The composition has four sections: sthayi, antara, sanchari and abhoga",
+    "Accompaniment is the pakhawaj, not the tabla, and the common talas are Chautaal of 12 beats and Dhamar of 14",
+    "Ornament is restrained and the raga is kept pure: frivolous decoration and light raga mixing are excluded",
+    "Improvisation works through systematic rhythmic play with the composition, including layakari and the doubling and fractioning of its phrases against the tala"
+   ],
+   "keywords": [
+    "dhrupad",
+    "dhruvapada",
+    "pakhawaj",
+    "tansen",
+    "alap",
+    "dagar",
+    "chautaal"
+   ]
+  },
+  {
+   "id": "khayal",
+   "name": "Khayal",
+   "parents": [
+    "hindustani-classical",
+    "dhrupad"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The dominant vocal form of modern Hindustani classical music. Khayal, a word meaning imagination, developed from dhrupad in the 18th century, above all through the court composers Sadarang and Adarang, and loosened the older form: a short composition becomes the basis for wide ranging melodic and rhythmic improvisation, sung with tabla and harmonium or sarangi.",
+   "laws": [
+    "A performance pairs a bada khayal in very slow tempo with a chhota khayal in fast tempo, usually in the same raga and in different talas",
+    "The bandish is short, often two lines: it states the raga and the tala and is the point every improvisation returns to",
+    "Improvisation proceeds in recognised stages, including slow melodic development, bol bant play with the words, sargam passages and fast taan runs",
+    "The tabla accompanies and the soloist and drummer converge on the sam, the first beat of the tala cycle",
+    "Style is marked by gharana: schools such as Gwalior, Agra, Kirana and Patiala each keep distinct khayal conventions"
+   ],
+   "keywords": [
+    "khayal",
+    "khyal",
+    "bada khayal",
+    "chhota khayal",
+    "bandish",
+    "sadarang",
+    "taan"
+   ],
+   "parentRelations": {
+    "hindustani-classical": "fused",
+    "dhrupad": "fused"
+   }
+  },
+  {
+   "id": "thumri",
+   "name": "Thumri",
+   "parents": [
+    "hindustani-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The principal semi classical vocal form of Hindustani music, developed in the 19th century at the Lucknow court of Wajid Ali Shah and in Banaras, and closely tied to Kathak dance and to the courtesan salon tradition. Where khayal serves the raga, thumri serves the words: a short romantic or devotional text, usually of Radha and Krishna, is unfolded for its emotion.",
+   "laws": [
+    "The text leads: bol banao, the improvised melodic interpretation of individual words and phrases, is the core technique",
+    "Light ragas such as Khamaj, Pilu, Kafi, Bhairavi and Des are used, and their rules may be bent, including touches of other ragas, for expressive effect",
+    "Common talas are the lighter cycles: Deepchandi of 14 beats, Dadra of 6 and Keherwa of 8",
+    "Named regional styles govern delivery: Lucknow, Banaras or Purab, and Punjab thumri differ in tempo and ornament",
+    "Lyrics are in Braj Bhasha, Awadhi and related dialects, in a female voice persona, on love and separation"
+   ],
+   "keywords": [
+    "thumri",
+    "semi classical",
+    "bol banao",
+    "wajid ali shah",
+    "banaras",
+    "begum akhtar",
+    "girija devi"
+   ]
+  },
+  {
+   "id": "tarana",
+   "name": "Tarana",
+   "parents": [
+    "hindustani-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "A Hindustani classical vocal form built from rhythmic syllables instead of meaningful words, traditionally credited to Amir Khusrau in the 13th century and sung at medium or fast tempo, usually toward the end of a concert. Its syllables draw on Persian and Arabic words and on the spoken bols of tabla, pakhawaj and Kathak, and the singer uses a few lines as the basis for fast improvisation. The Carnatic tillana is documented as based on the tarana.",
+   "laws": [
+    "The text is syllables, not poetry: words such as ta, na, dim and tom, and drum and dance bols, carry the composition",
+    "Tempo is medium or fast and the mood is elation: the tarana is a display of rhythmic and vocal agility",
+    "A second, contrasting and usually higher melody is introduced once before the main melody returns",
+    "A Persian quatrain may be embedded in the composition",
+    "The raga and tala rules of Hindustani music apply in full: only the words are replaced"
+   ],
+   "keywords": [
+    "tarana",
+    "amir khusrau",
+    "amir khan",
+    "bols",
+    "drut laya",
+    "tillana source"
+   ]
+  },
+  {
+   "id": "kriti",
+   "name": "Kriti",
+   "parents": [
+    "carnatic-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The central composition form of Carnatic music and the backbone of the kutcheri concert. A kriti is a devotional song composed in one raga and one tala, perfected by the Trinity of Tyagaraja, Muthuswami Dikshitar and Syama Sastri, whose kritis, with those of Purandara Dasa and later composers, make up most of the living concert repertoire.",
+   "laws": [
+    "Three sections: pallavi, the opening refrain line; anupallavi, the following section; and charanam, the concluding verse, after which the pallavi returns",
+    "The composition stays inside one raga: a kriti does not deviate from the notes and phrases of its raga, except in the deliberate multi raga form called ragamalika",
+    "The composer signs the work with a mudra, a signature word woven into the text, such as Tyagaraja or Guruguha",
+    "Composed variations called sangatis may be written into a section and are sung as composed, not improvised",
+    "In performance a kriti is the frame for codified improvisation: raga alapana before it, and niraval and kalpana swara built on its lines during it"
+   ],
+   "keywords": [
+    "kriti",
+    "krithi",
+    "pallavi",
+    "anupallavi",
+    "charanam",
+    "mudra",
+    "trinity",
+    "sangati"
+   ]
+  },
+  {
+   "id": "kutcheri",
+   "name": "Kutcheri",
+   "parents": [
+    "carnatic-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The Carnatic concert itself as a codified tradition. The modern kutcheri format, standardised in the early 20th century by the vocalist Ariyakudi Ramanuja Iyengar and still in use, orders a concert of about three hours from an opening varnam through kritis of increasing weight to a main item, lighter closing pieces and a final mangalam.",
+   "laws": [
+    "The concert opens with a varnam, played or sung at lively tempo as a warm up and a statement of the first raga",
+    "Kritis follow in a planned sequence of ragas and talas, mixing short items with one or two given full alapana treatment",
+    "One main item carries the concert, and it includes a tani avartanam, a solo section in which the percussionists perform alone",
+    "A ragam tanam pallavi may serve as the main item or follow it as the second centrepiece",
+    "The closing section is lighter by rule: pieces such as tillana and javali and requested songs, and the concert ends with a mangalam, a short prayer of thanks"
+   ],
+   "keywords": [
+    "kutcheri",
+    "katcheri",
+    "carnatic concert",
+    "ariyakudi ramanuja iyengar",
+    "tani avartanam",
+    "mangalam",
+    "madras music season"
+   ]
+  },
+  {
+   "id": "varnam",
+   "name": "Varnam",
+   "parents": [
+    "carnatic-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "A Carnatic form with no counterpart in Hindustani music, serving two documented roles: the most complete study piece in Carnatic training, displaying the characteristic phrases of a raga, and the standard opening item of a kutcheri. Pada varnams belong to dance and tana varnams to the concert platform.",
+   "laws": [
+    "Two main parts: purvanga, comprising pallavi, anupallavi and a passage of pure solfa called muktayi swara; and uttaranga, the charanam with its own swara passages called ettugada swaras",
+    "The text, the sahitya, is secondary: in the swara passages the raga is sung in note names, which is what makes the varnam a complete map of its raga",
+    "In concert it is sung at two speeds, the second at double the tempo of the first",
+    "It is composed in a single raga and tala, most often Adi tala or Ata tala",
+    "Its phrases are treated as authoritative statements of the raga and are quoted in teaching and in improvisation"
+   ],
+   "keywords": [
+    "varnam",
+    "tana varnam",
+    "pada varnam",
+    "muktayi swara",
+    "ettugada swara",
+    "concert opener"
+   ]
+  },
+  {
+   "id": "ragam-tanam-pallavi",
+   "name": "Ragam Tanam Pallavi",
+   "parents": [
+    "carnatic-classical"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The centrepiece of improvisation in a Carnatic concert, usually shortened to RTP. It is not a composition but a three stage form built live on one raga: an unmetered melodic exposition, a pulsed improvisation, and a single composed line of text set in a chosen tala, on which the performers then improvise at the highest level of difficulty in the canon.",
+   "laws": [
+    "Ragam: the raga is improvised without tala or words, in phrases of increasing range and complexity, with the violin answering the lead artist",
+    "Tanam: improvisation continues but gains a rhythmic pulse, still without tala or percussion, traditionally sung to syllables such as anamta and tom",
+    "Pallavi: one short line of devotional text, composed or chosen for the occasion, is set in a tala that is often long or complex",
+    "The pallavi line is then subjected to niraval, melodic variation that keeps its words and its tala position, and to kalpana swara patterns that must land exactly on the line",
+    "A tani avartanam percussion solo and a closing return to the pallavi complete the item"
+   ],
+   "keywords": [
+    "ragam tanam pallavi",
+    "rtp",
+    "tanam",
+    "niraval",
+    "kalpana swara",
+    "main item"
+   ]
+  },
+  {
+   "id": "tillana",
+   "name": "Tillana",
+   "parents": [
+    "carnatic-classical",
+    "tarana"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "A brisk, rhythmic Carnatic form used as a closing item in concerts and as a virtuoso piece in Bharatanatyam dance. The tillana is documented as based on the Hindustani tarana: most of it is sung to rhythmic jati syllables rather than words, with a short devotional text appearing only in its final section.",
+   "laws": [
+    "Most of the piece is jati syllables, the spoken rhythmic patterns of dance and percussion, set as melody in one raga and tala",
+    "Real words, the sahitya, enter only in the charanam, usually a brief devotional line, often carrying the composer signature",
+    "Tempo is brisk and the character is rhythmic display: the form shows off tala control rather than raga exposition",
+    "Its concert position is fixed by convention: a closing or near closing item, after the heavy pieces",
+    "In dance it is a standard finale, with the dancer matching the jati patterns in footwork"
+   ],
+   "keywords": [
+    "tillana",
+    "thillana",
+    "jati",
+    "bharatanatyam",
+    "tarana derived",
+    "concert finale"
+   ],
+   "parentRelations": {
+    "carnatic-classical": "fused",
+    "tarana": "fused"
+   }
+  },
+  {
+   "id": "andalusi-classical-music",
+   "name": "Andalusi Classical Music",
+   "parents": [
+    "arabic-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The classical music that developed in al-Andalus from the 9th century and was carried to North Africa by refugees after the fall of Granada in 1492 and the Morisco expulsion of 1609 to 1614. It survives as regional schools: al-Ala in Morocco, san'a in Algiers, gharnati in Tlemcen, and ma'luf in eastern Algeria, Tunisia and Libya. Its core form is the nuba, a long suite in a single mode.",
+   "laws": [
+    "Each nuba is dominated by one tab mode and is performed as a single long suite",
+    "A nuba runs through five rhythmic sections, the mawazin, with tempo increasing from section to section",
+    "Song texts are muwashshah and zajal strophic poetry created in al-Andalus",
+    "Regional schools keep separate repertoires and anthologies, such as the 18th century Moroccan Kunnash al-Ha'ik",
+    "The ensemble is led by oud, rabab, qanun and nay with frame drum and darbuka, with solo singer and chorus"
+   ],
+   "keywords": [
+    "andalusi music",
+    "arab-andalusian music",
+    "nuba",
+    "al-ala",
+    "gharnati",
+    "san'a",
+    "ma'luf",
+    "muwashshah",
+    "zajal"
+   ]
+  },
+  {
+   "id": "wasla",
+   "name": "Wasla",
+   "parents": [
+    "arabic-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The suite form of Arabic classical music, above all in Egypt and in Aleppo: a sequence of instrumental and vocal pieces in a single maqam, performed as one sitting of five minutes to an hour. A typical wasla moves from taqsim and an instrumental sama'i through layali and mawwal improvisation and muwashshahat to heavier composed songs, closing with lighter qudud. Aleppo is its best documented home, carried in the 20th century by singers such as Sabah Fakhri.",
+   "laws": [
+    "All pieces in a wasla share one maqam, and intensity is built to peak late in the suite",
+    "Improvised sections, taqsim, layali and mawwal, alternate with composed sections in a recognised order",
+    "Muwashshahat form the composed core of the Levantine wasla",
+    "The suite, not the single song, is the unit of a classical performance"
+   ],
+   "keywords": [
+    "wasla",
+    "arabic suite",
+    "aleppo",
+    "sabah fakhri",
+    "muwashshah",
+    "sama'i"
+   ]
+  },
+  {
+   "id": "muwashshah",
+   "name": "Muwashshah",
+   "parents": [
+    "arabic-classical-music",
+    "andalusi-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "A strophic song form on classical Arabic poetry, created in al-Andalus and preserved in both the Levantine wasla and the North African Andalusi nuba. A lead singer, the mutrib, sings with answering backing vocalists, repeating composed sections with improvised variation and modulation in the practice called tafrid. Lamma Bada Yatathanna is its most famous example.",
+   "laws": [
+    "Strophic poems in classical Arabic, built in sections with returning refrains and often a closing kharja",
+    "Complex and odd rhythmic cycles are characteristic, from 5/4 and 7/8 to 10/8 and cycles of up to 32 beats",
+    "Lead singer and chorus answer each other, rather than a solo song delivery",
+    "Composed melody is repeated with improvised tafrid variation, so composition and improvisation are both required"
+   ],
+   "keywords": [
+    "muwashshah",
+    "andalusi song",
+    "lamma bada yatathanna",
+    "tafrid",
+    "strophic"
+   ],
+   "parentRelations": {
+    "arabic-classical-music": "fused",
+    "andalusi-classical-music": "fused"
+   }
+  },
+  {
+   "id": "radif",
+   "name": "Radif",
+   "parents": [
+    "persian-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The canonical repertoire of Persian classical music: about 250 short melodic figures, called gushe, organised in a fixed order inside the seven dastgah and five avaz. The versions of Mirza Abdollah and his brother Mirza Hossein-Qoli, codified in the 19th century, remain the standard teaching radifs. UNESCO inscribed the Radif of Iranian music in 2009.",
+   "laws": [
+    "A student memorises the whole radif before being licensed to improvise in concert",
+    "Gushe order inside each dastgah is fixed by the radif and is itself part of the tradition",
+    "Named versions, above all Mirza Abdollah's, are kept distinct and are cited by lineage",
+    "Transmission is oral and master to student, with notation used as an aid and not as the authority"
+   ],
+   "keywords": [
+    "radif",
+    "gushe",
+    "mirza abdollah",
+    "persian repertoire",
+    "unesco 2009",
+    "dastgah repertoire"
+   ]
+  },
+  {
+   "id": "fasil",
+   "name": "Fasil",
+   "parents": [
+    "ottoman-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The suite form of Ottoman Turkish classical music: a set of instrumental and vocal works in a single makam, performed in a fixed order. The classical order runs taksim, pesrev, kar, two beste, agir semai, yuruk semai and a closing saz semaisi, moving from large forms and slow usul cycles to smaller forms and faster ones. Cantemir already describes the ordered suite in the early 18th century.",
+   "laws": [
+    "Every piece in a fasil is in the same makam",
+    "Order is fixed by form and by usul size, from large and slow to small and fast",
+    "Instrumental and vocal pieces both belong in a complete fasil",
+    "Taksim improvisations open the suite and may link pieces inside it"
+   ],
+   "keywords": [
+    "fasil",
+    "ottoman suite",
+    "pesrev",
+    "beste",
+    "saz semaisi",
+    "makam suite"
+   ]
+  },
+  {
+   "id": "guqin-music",
+   "name": "Guqin Music",
+   "parents": [
+    "chinese-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The solo music of the guqin, the seven string fretless zither that was the instrument of the Chinese scholar class and one of the four arts a scholar was expected to master. UNESCO proclaimed guqin music a Masterpiece of the Oral and Intangible Heritage of Humanity in 2003 and inscribed it on the Representative List in 2008. Its repertoire, notation and aesthetics are distinct from every other branch of Chinese classical music.",
+   "laws": [
+    "Music is written in jianzipu tablature, which records finger positions and techniques rather than pitches and rhythm, so each generation reconstructs rhythm through the dapu process",
+    "Three sound types structure the playing: open strings, stopped notes and harmonics, the harmonics read from the 13 inlaid hui markers",
+    "The instrument is quiet and played for the self and a few listeners, with cultivation valued over public display",
+    "Pieces are programmatic and literary, tied to poems, landscapes and stories such as the Boya and Ziqi friendship behind Gao Shan Liu Shui"
+   ],
+   "keywords": [
+    "guqin",
+    "guqin music",
+    "jianzipu",
+    "dapu",
+    "seven string zither",
+    "literati"
+   ]
+  },
+  {
+   "id": "jiangnan-sizhu",
+   "name": "Jiangnan Sizhu",
+   "parents": [
+    "chinese-classical-music"
+   ],
+   "legacy": true,
+   "status": "established",
+   "featured": false,
+   "concept": "The silk and bamboo chamber music of the Jiangnan region, southern Jiangsu, western Zhejiang and Shanghai, named for its two instrument families: silk strings such as erhu, pipa and yangqin, and bamboo winds such as dizi and xiao. It is amateur social music, played in teahouses, homes and clubs rather than on the concert stage, and was placed in the first batch of China's national intangible cultural heritage list in 2006.",
+   "laws": [
+    "The core repertoire is the Eight Great Pieces, including Hua Liu Ban, San Liu and Huan Le Ge, which all ensembles hold in common",
+    "Players improvise around a shared mother melody under a documented rule of mutual yielding: you elaborate, I simplify; you go high, I go low",
+    "Percussion is deliberately restrained to a single quiet drum and clapper, marking the music as indoor chamber music against loud outdoor wind and percussion bands",
+    "Ensembles are flexible, from two or three instruments up to ten or more players, with most pieces played in the keys of D or G"
+   ],
+   "keywords": [
+    "jiangnan sizhu",
+    "silk and bamboo",
+    "eight great pieces",
+    "erhu",
+    "dizi",
+    "shanghai",
+    "jiangnan"
+   ]
   }
  ]
 };
