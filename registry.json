@@ -13987,7 +13987,7 @@
   },
   {
    "attribution": "original",
-   "concept": "Spa music with the complexity cranked to 11: odd meters, polyrhythms and interlocking cycles under a surface that never stops being calm, at roughly 50 BPM or slower, in one lush forest and water biome.",
+   "concept": "Spa music with the complexity cranked to 11: odd meters, polyrhythms and interlocking cycles under a surface that never stops being calm, at roughly 50 BPM or slower. The genre takes in every advancement within spa music and every environment a spa can evoke, from the founding forest stream to desert canyon, coast and hot spring.",
    "featured": true,
    "id": "progressive-spa",
    "keywords": [
@@ -14012,14 +14012,20 @@
     "nature",
     "calm",
     "fretless bass",
-    "talea"
+    "talea",
+    "desert",
+    "canyon",
+    "hot spring",
+    "onsen",
+    "coast",
+    "desert spa"
    ],
    "laws": [
     "Spa first: Tempo stays at roughly 50 BPM or slower and the calm never breaks. Complexity is never an excuse for tension, volume, or hurry. If a passage would startle someone in a massage, it is out, no matter how clever it is.",
-    "The full ensemble, every song: No solo showcases. Cedar flute, singing bowls, koto, handpan, marimba and metallophones, hand drums, piano, fretless bass, throaty wordless vocals and the nature bed all play at once, interlocking throughout. The genre lives in how the whole trope orchestra fits together.",
+    "A full ensemble, woven together: No solo showcases. Many voices play at once and interlock throughout: flutes, bowls, strings, hand drums, piano, low end, wordless vocals and the sounds of the setting itself. The exact orchestra belongs to the world each work inhabits; the weaving is the law. The genre lives in how the whole ensemble fits together.",
     "Complexity lives in the structure: The intricacy is architectural, not decorative: 7/8 and 9/8 meters, 3-over-7 polyrhythms, canons at the fifth, talea cycles of 7, 11 and 13 that realign only rarely, palindromic forms, single chords revoiced for an entire track. You feel it as depth, not difficulty.",
-    "One biome only: Lush forest, pure water, woodland creatures, sunbeams through canopy. That is the whole world. Canyon and desert are out. A subgenre needs borders, and these are Progressive Spa's.",
-    "Organic sound, clean low end: Percussion is organic only, the low end stays flat and steady, and known AI artifacts are hunted down and removed: no bubbling, no whooping, no tabla. What is left should sound like it was recorded in the forest, not rendered near one."
+    "One world, fully held: Each work commits to a single environment and renders it completely. Lush forest and pure water is the founding world, not the border: red-rock desert and canyon, coast, hot spring, high snowfield, any environment a real spa can evoke is native ground for the genre. A progressive desert spa written for a place like Amangiri obeys every law in this list. The border of Progressive Spa is the commitment to one world, held completely, never the choice of biome.",
+    "Sound that belongs to its world: The sound serves the setting. The low end stays flat and steady, nothing startles, and nothing sounds pasted in from somewhere else. A work should sound like it was recorded inside its world, not rendered near one."
    ],
    "name": "Progressive Spa",
    "parents": [

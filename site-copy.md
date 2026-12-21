@@ -210,7 +210,7 @@ Original creation
 Progressive *Spa*
 
 === spa.tagline ===
-Spa music: forest, streams, cedar flutes, singing bowls, hand drums, wordless vocals, **with the complexity cranked to 11.** Every trope of the relaxation aisle, executed with progressive-rock architecture underneath: odd meters, polyrhythms, canons and interlocking cycles, all moving so slowly and gently that the surface never stops being calm.
+Spa music, the whole relaxation aisle included, **with the complexity cranked to 11.** Every trope of spa music, forest streams and cedar flutes, desert stillness, hot-spring steam, executed with progressive-rock architecture underneath: odd meters, polyrhythms, canons and interlocking cycles, all moving so slowly and gently that the surface never stops being calm.
 
 === spa.quote ===
 “The joke that is also a real brief: total serenity on the surface, total intricacy underneath.”
@@ -267,10 +267,10 @@ Tempo stays at roughly 50 BPM or slower and the calm never breaks. Complexity is
 LAW 2
 
 === spa.law2_title ===
-The full ensemble, every song
+A full ensemble, woven together
 
 === spa.law2_body ===
-No solo showcases. Cedar flute, singing bowls, koto, handpan, marimba and metallophones, hand drums, piano, fretless bass, throaty wordless vocals and the nature bed all play at once, interlocking throughout. The genre lives in how the whole trope orchestra fits together.
+No solo showcases. Many voices play at once and interlock throughout: flutes, bowls, strings, hand drums, piano, low end, wordless vocals and the sounds of the setting itself. The exact orchestra belongs to the world each work inhabits; the weaving is the law. The genre lives in how the whole ensemble fits together.
 
 === spa.law3_label ===
 LAW 3
@@ -285,19 +285,19 @@ The intricacy is architectural, not decorative: 7/8 and 9/8 meters, 3-over-7 pol
 LAW 4
 
 === spa.law4_title ===
-One biome only
+One world, fully held
 
 === spa.law4_body ===
-Lush forest, pure water, woodland creatures, sunbeams through canopy. That’s the whole world. Canyon and desert are out. A subgenre needs borders, and these are Progressive Spa’s.
+Each work commits to a single environment and renders it completely. Lush forest and pure water is the founding world, not the border: red-rock desert and canyon, coast, hot spring, high snowfield, any environment a real spa can evoke is native ground for the genre. A progressive desert spa written for a place like Amangiri obeys every law in this list. The border of Progressive Spa is the commitment to one world, held completely, never the choice of biome.
 
 === spa.law5_label ===
 LAW 5
 
 === spa.law5_title ===
-Organic sound, clean low end
+Sound that belongs to its world
 
 === spa.law5_body ===
-Percussion is organic only, the low end stays flat and steady, and known AI artifacts are hunted down and removed: no bubbling, no whooping, no tabla. What’s left should sound like it was recorded in the forest, not rendered near one.
+The sound serves the setting. The low end stays flat and steady, nothing startles, and nothing sounds pasted in from somewhere else. A work should sound like it was recorded inside its world, not rendered near one.
 
 === spa.catalogue_heading ===
 From the catalogue
