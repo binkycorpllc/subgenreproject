@@ -1,1 +1,245 @@
-{"roots":[{"id":"rap","name":"Rap"},{"id":"disco","name":"Disco"},{"id":"spa-music","name":"Spa Music"},{"id":"death-metal","name":"Death Metal"}],"entries":[{"attribution":"original","concept":"Spa music with the complexity cranked to 11: odd meters, polyrhythms and interlocking cycles under a surface that never stops being calm, at roughly 50 BPM or slower, in one lush forest and water biome.","featured":true,"id":"progressive-spa","keywords":["singing bowls","cedar flute","koto","handpan","marimba","polyrhythm","7/8","9/8","slow tempo","50 BPM","forest","stream","water","relaxation","massage","canon","palindrome","wordless vocals","nature","calm","fretless bass","talea"],"laws":["Spa first: Tempo stays at roughly 50 BPM or slower and the calm never breaks. Complexity is never an excuse for tension, volume, or hurry. If a passage would startle someone in a massage, it is out, no matter how clever it is.","The full ensemble, every song: No solo showcases. Cedar flute, singing bowls, koto, handpan, marimba and metallophones, hand drums, piano, fretless bass, throaty wordless vocals and the nature bed all play at once, interlocking throughout. The genre lives in how the whole trope orchestra fits together.","Complexity lives in the structure: The intricacy is architectural, not decorative: 7/8 and 9/8 meters, 3-over-7 polyrhythms, canons at the fifth, talea cycles of 7, 11 and 13 that realign only rarely, palindromic forms, single chords revoiced for an entire track. You feel it as depth, not difficulty.","One biome only: Lush forest, pure water, woodland creatures, sunbeams through canopy. That is the whole world. Canyon and desert are out. A subgenre needs borders, and these are Progressive Spa's.","Organic sound, clean low end: Percussion is organic only, the low end stays flat and steady, and known AI artifacts are hunted down and removed: no bubbling, no whooping, no tabla. What is left should sound like it was recorded in the forest, not rendered near one."],"name":"Progressive Spa","parents":["spa-music"],"status":"established"},{"attribution":"original","concept":"Genuinely cheery disco, and then the floor drops out: half-time breakdowns, chugging guitars and brutal, guttural vocals, especially over the happiest parts. You never stop being able to dance to it.","featured":true,"id":"deathmetal-disco","keywords":["disco","breakdown","four-on-the-floor","string stabs","funk bass","handclaps","mirror ball","death metal","guttural vocals","death growl","chugging guitars","half-time","dance floor","brutal","cheery"],"laws":["The disco stays genuinely cheery: Four-on-the-floor kick, string stabs, funk bass, handclaps, Nile Rodgers-style guitar chops, played straight and played joyful. No winking, no irony in the groove itself. If the disco parts would not work on their own as disco, the track fails before the breakdown even arrives.","Then the floor drops out: Every track earns a real breakdown: half-time, chugging guitars, the dance pulse collapsing into a pit. It has to feel like the floor giving way, not a brief metal garnish, and never so long that the party forgets it was dancing.","Brutal vocals, especially over the happiest parts: The vocals are brutal and guttural, full stop. And they do not wait for the heavy sections. A death growl over the sunniest string stab is the signature sound of the subgenre. That contrast is the joke, and the hook.","Both genres at full strength: No metal-lite and no disco pastiche. The disco side must satisfy a disco ear and the metal side must satisfy a metal ear, in the same track, without either side apologising for the other. Diluting either half to make the blend safer is a fail.","You never stop being able to dance to it: However brutal it gets, the pulse stays findable. The breakdown grooves, the growls land on the beat, and when the strings come back the floor refills instantly. If a passage only works standing still with your arms crossed, it is metal wearing a disco costume. Out."],"name":"Deathmetal Disco","parents":["disco","death-metal"],"status":"in-development"},{"attribution":"original","concept":"Rap as royal one-upmanship: formal gardens, tablescapes, private opera performances and every other status display rival courts competed on, delivered as a flex over harpsichord, strings, oboes, trumpets and timpani.","featured":true,"id":"baroque-rap","keywords":["harpsichord","Versailles","formal gardens","tablescape","private opera","castrato","fountains","candles","flex","braggadocio","timpani","oboes","trumpets","baroque","court","one-upmanship","orangery","menagerie","mirror gallery","rap"],"laws":["The flex is period-accurate: Bragging targets are Baroque status displays: parterre gardens and orangery collections, fountains and waterworks, tablescapes, private opera and castrato stars, menageries, fireworks on water, mirror galleries. The rival being outdone is always another court or noble: one-upmanship needs an opponent.","Rap delivery, Baroque instrumentation: Flow and rhyme carry it; the beat is built only from the period palette: harpsichord, strings, oboes, trumpets, timpani. No 808 bass, no trap hi-hats, no modern synths, no autotuned crooning, no electric guitar.","First-person magnificence: The narrator is the host showing the guest, and the rival, around. The tour is the track: garden alleys, then the table, then the opera.","Variation lives in the writing: No two tracks share a tempo, dance form, flow pattern or lyric architecture. Line length, rhyme placement, cadence and narrator stance differ per track, not only tempo and theme.","Hooks are chanted, never sung: No pop, no sung chorus, no melodic hook, no singalong refrain, no modern slang and no brand names. Period vocabulary throughout."],"name":"Baroque Rap","parents":["rap"],"status":"in-development"},{"attribution":"original","concept":"The host's tour: formal gardens, tablescapes, private opera performances and the other status displays rival Baroque courts competed on. Magnificence as hospitality and spectacle. The courtier shows you his gardens.","featured":false,"id":"court-baroque-rap","keywords":["gardens","tablescapes","opera","hospitality","spectacle","host","tour","fountains","orangery","menagerie","harpsichord","court","Versailles","candles"],"laws":["Inherits the laws of Baroque Rap: period-accurate flex, rap delivery over the Baroque palette only, first-person host narrator, variation in the writing, hooks chanted and never sung.","The tour is the track: the host walks the guest, and the rival, through the estate: garden alleys, then the table, then the opera.","Magnificence as hospitality and spectacle: the flex is what the court can show, serve and stage, from orangery collections to a thousand candles."],"name":"Court Baroque Rap","parents":["baroque-rap"],"status":"in-development"},{"attribution":"original","concept":"Cold, quiet power: tribute, turf, sit-downs and retained muscle. The same gardens, the same gold, walked at a very different pace. The Don shows you the men standing in those gardens.","featured":false,"id":"gangster-baroque-rap","keywords":["don","gangster","tribute","turf","sit-down","retained muscle","quiet power","ledger","debts","halberdiers","menace","cold","harpsichord","baroque"],"laws":["Inherits the laws of Baroque Rap: period-accurate flex, rap delivery over the Baroque palette only, variation in the writing, hooks chanted and never sung.","Posture is delivery, not subject: one solo voice, close and dry, quiet menace over a sparse looped figure. No chant, no march, no fanfare, no war energy.","Power is quiet: tribute, turf, debts and retained muscle, stated as period fact. The threats are specific: reach, steel and the men who never stepped back."],"name":"Gangster Baroque Rap","parents":["baroque-rap"],"status":"in-development"}]}
+{
+    "entries": [
+        {
+            "attribution": "original",
+            "concept": "Spa music with the complexity cranked to 11: odd meters, polyrhythms and interlocking cycles under a surface that never stops being calm, at roughly 50 BPM or slower, in one lush forest and water biome.",
+            "featured": true,
+            "id": "progressive-spa",
+            "keywords": [
+                "singing bowls",
+                "cedar flute",
+                "koto",
+                "handpan",
+                "marimba",
+                "polyrhythm",
+                "7/8",
+                "9/8",
+                "slow tempo",
+                "50 BPM",
+                "forest",
+                "stream",
+                "water",
+                "relaxation",
+                "massage",
+                "canon",
+                "palindrome",
+                "wordless vocals",
+                "nature",
+                "calm",
+                "fretless bass",
+                "talea"
+            ],
+            "laws": [
+                "Spa first: Tempo stays at roughly 50 BPM or slower and the calm never breaks. Complexity is never an excuse for tension, volume, or hurry. If a passage would startle someone in a massage, it is out, no matter how clever it is.",
+                "The full ensemble, every song: No solo showcases. Cedar flute, singing bowls, koto, handpan, marimba and metallophones, hand drums, piano, fretless bass, throaty wordless vocals and the nature bed all play at once, interlocking throughout. The genre lives in how the whole trope orchestra fits together.",
+                "Complexity lives in the structure: The intricacy is architectural, not decorative: 7/8 and 9/8 meters, 3-over-7 polyrhythms, canons at the fifth, talea cycles of 7, 11 and 13 that realign only rarely, palindromic forms, single chords revoiced for an entire track. You feel it as depth, not difficulty.",
+                "One biome only: Lush forest, pure water, woodland creatures, sunbeams through canopy. That is the whole world. Canyon and desert are out. A subgenre needs borders, and these are Progressive Spa's.",
+                "Organic sound, clean low end: Percussion is organic only, the low end stays flat and steady, and known AI artifacts are hunted down and removed: no bubbling, no whooping, no tabla. What is left should sound like it was recorded in the forest, not rendered near one."
+            ],
+            "name": "Progressive Spa",
+            "parents": [
+                "spa-music"
+            ],
+            "status": "established"
+        },
+        {
+            "attribution": "original",
+            "concept": "Genuinely cheery disco, and then the floor drops out: half-time breakdowns, chugging guitars and brutal, guttural vocals, especially over the happiest parts. You never stop being able to dance to it.",
+            "featured": true,
+            "id": "deathmetal-disco",
+            "keywords": [
+                "disco",
+                "breakdown",
+                "four-on-the-floor",
+                "string stabs",
+                "funk bass",
+                "handclaps",
+                "mirror ball",
+                "death metal",
+                "guttural vocals",
+                "death growl",
+                "chugging guitars",
+                "half-time",
+                "dance floor",
+                "brutal",
+                "cheery"
+            ],
+            "laws": [
+                "The disco stays genuinely cheery: Four-on-the-floor kick, string stabs, funk bass, handclaps, Nile Rodgers-style guitar chops, played straight and played joyful. No winking, no irony in the groove itself. If the disco parts would not work on their own as disco, the track fails before the breakdown even arrives.",
+                "Then the floor drops out: Every track earns a real breakdown: half-time, chugging guitars, the dance pulse collapsing into a pit. It has to feel like the floor giving way, not a brief metal garnish, and never so long that the party forgets it was dancing.",
+                "Brutal vocals, especially over the happiest parts: The vocals are brutal and guttural, full stop. And they do not wait for the heavy sections. A death growl over the sunniest string stab is the signature sound of the subgenre. That contrast is the joke, and the hook.",
+                "Both genres at full strength: No metal-lite and no disco pastiche. The disco side must satisfy a disco ear and the metal side must satisfy a metal ear, in the same track, without either side apologising for the other. Diluting either half to make the blend safer is a fail.",
+                "You never stop being able to dance to it: However brutal it gets, the pulse stays findable. The breakdown grooves, the growls land on the beat, and when the strings come back the floor refills instantly. If a passage only works standing still with your arms crossed, it is metal wearing a disco costume. Out."
+            ],
+            "name": "Deathmetal Disco",
+            "parents": [
+                "disco",
+                "death-metal"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "original",
+            "concept": "Rap as royal one-upmanship: formal gardens, tablescapes, private opera performances and every other status display rival courts competed on, delivered as a flex over harpsichord, strings, oboes, trumpets and timpani.",
+            "featured": true,
+            "id": "baroque-rap",
+            "keywords": [
+                "harpsichord",
+                "Versailles",
+                "formal gardens",
+                "tablescape",
+                "private opera",
+                "castrato",
+                "fountains",
+                "candles",
+                "flex",
+                "braggadocio",
+                "timpani",
+                "oboes",
+                "trumpets",
+                "baroque",
+                "court",
+                "one-upmanship",
+                "orangery",
+                "menagerie",
+                "mirror gallery",
+                "rap"
+            ],
+            "laws": [
+                "The flex is period-accurate: Bragging targets are Baroque status displays: parterre gardens and orangery collections, fountains and waterworks, tablescapes, private opera and castrato stars, menageries, fireworks on water, mirror galleries. The rival being outdone is always another court or noble: one-upmanship needs an opponent.",
+                "Rap delivery, Baroque instrumentation: Flow and rhyme carry it; the beat is built only from the period palette: harpsichord, strings, oboes, trumpets, timpani. No 808 bass, no trap hi-hats, no modern synths, no autotuned crooning, no electric guitar.",
+                "First-person magnificence: The narrator is the host showing the guest, and the rival, around. The tour is the track: garden alleys, then the table, then the opera.",
+                "Variation lives in the writing: No two tracks share a tempo, dance form, flow pattern or lyric architecture. Line length, rhyme placement, cadence and narrator stance differ per track, not only tempo and theme.",
+                "Hooks are chanted, never sung: No pop, no sung chorus, no melodic hook, no singalong refrain, no modern slang and no brand names. Period vocabulary throughout."
+            ],
+            "name": "Baroque Rap",
+            "parents": [
+                "rap"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "original",
+            "concept": "The host's tour: formal gardens, tablescapes, private opera performances and the other status displays rival Baroque courts competed on. Magnificence as hospitality and spectacle. The courtier shows you his gardens.",
+            "featured": false,
+            "id": "court-baroque-rap",
+            "keywords": [
+                "gardens",
+                "tablescapes",
+                "opera",
+                "hospitality",
+                "spectacle",
+                "host",
+                "tour",
+                "fountains",
+                "orangery",
+                "menagerie",
+                "harpsichord",
+                "court",
+                "Versailles",
+                "candles"
+            ],
+            "laws": [
+                "Inherits the laws of Baroque Rap: period-accurate flex, rap delivery over the Baroque palette only, first-person host narrator, variation in the writing, hooks chanted and never sung.",
+                "The tour is the track: the host walks the guest, and the rival, through the estate: garden alleys, then the table, then the opera.",
+                "Magnificence as hospitality and spectacle: the flex is what the court can show, serve and stage, from orangery collections to a thousand candles."
+            ],
+            "name": "Court Baroque Rap",
+            "parents": [
+                "baroque-rap"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "original",
+            "concept": "Cold, quiet power: tribute, turf, sit-downs and retained muscle. The same gardens, the same gold, walked at a very different pace. The Don shows you the men standing in those gardens.",
+            "featured": false,
+            "id": "gangster-baroque-rap",
+            "keywords": [
+                "don",
+                "gangster",
+                "tribute",
+                "turf",
+                "sit-down",
+                "retained muscle",
+                "quiet power",
+                "ledger",
+                "debts",
+                "halberdiers",
+                "menace",
+                "cold",
+                "harpsichord",
+                "baroque"
+            ],
+            "laws": [
+                "Inherits the laws of Baroque Rap: period-accurate flex, rap delivery over the Baroque palette only, variation in the writing, hooks chanted and never sung.",
+                "Posture is delivery, not subject: one solo voice, close and dry, quiet menace over a sparse looped figure. No chant, no march, no fanfare, no war energy.",
+                "Power is quiet: tribute, turf, debts and retained muscle, stated as period fact. The threats are specific: reach, steel and the men who never stepped back."
+            ],
+            "name": "Gangster Baroque Rap",
+            "parents": [
+                "baroque-rap"
+            ],
+            "status": "in-development"
+        },
+        {
+            "attribution": "original",
+            "concept": "The full trope kit of cheesy music, played completely straight, in songs that are literally about cheese: named varieties, aging, rind, melt and the wheel.",
+            "featured": false,
+            "id": "cheesy-cheese",
+            "keywords": [
+                "cheese",
+                "cheddar",
+                "brie",
+                "gouda",
+                "fondue",
+                "key change",
+                "saxophone solo",
+                "power ballad",
+                "earnest",
+                "novelty",
+                "aged",
+                "rind",
+                "melt"
+            ],
+            "laws": [
+                "Literal cheese only: Every song is about a specific, named cheese: its variety, aging, rind, melt behavior, the cave and the wheel. No metaphor drift: if the lyric could be about a person, it fails.",
+                "The cheesy canon, unironically: The arrangement deploys the tropes of cheesy music at full sincerity: the final-chorus key change up a semitone, the saxophone solo, the power-ballad piano, the whispered intro.",
+                "Total earnestness: The delivery never winks. The singer believes the brie deserves the key change. The comedy lives in the collision between trope and subject, never in the performance.",
+                "Specificity scales with cheese: The bigger the trope, the more specific the cheese. A generic lyric with a cheese name pasted in is not the genre; a fondue-consistency metaphor carried through three verses is."
+            ],
+            "name": "Cheesy Cheese",
+            "parents": [
+                "pop",
+                "novelty"
+            ],
+            "status": "in development"
+        }
+    ],
+    "roots": [
+        {
+            "id": "rap",
+            "name": "Rap"
+        },
+        {
+            "id": "disco",
+            "name": "Disco"
+        },
+        {
+            "id": "spa-music",
+            "name": "Spa Music"
+        },
+        {
+            "id": "death-metal",
+            "name": "Death Metal"
+        },
+        {
+            "id": "pop",
+            "name": "Pop"
+        },
+        {
+            "id": "novelty",
+            "name": "Novelty"
+        }
+    ]
+}
