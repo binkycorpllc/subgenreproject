@@ -11478,6 +11478,2345 @@
                 "blues"
             ],
             "status": "established"
+        },
+        {
+            "concept": "The 13th century French polyphonic practice that preceded Ars Nova, centred on Paris and the Notre Dame repertory. Its organum, conductus and early motet repertories are the first large surviving body of composed multi voice music in the West.",
+            "id": "ars-antiqua",
+            "keywords": [
+                "medieval",
+                "organum",
+                "conductus",
+                "motet",
+                "rhythmic modes"
+            ],
+            "laws": [
+                "Rhythmic modes govern note values in the upper voices",
+                "A plainsong tenor forms the structural foundation of organum and motet",
+                "Conductus sets rhymed Latin verse for two to four voices in largely chordal texture",
+                "Motets layer new texts, sometimes in two languages, over a chant derived tenor"
+            ],
+            "legacy": true,
+            "name": "Ars Antiqua",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The composers associated with Notre Dame Cathedral in Paris around 1170 to 1250, principally Leonin and Perotin, who produced the Magnus Liber Organi. They systematised measured polyphony for the liturgy.",
+            "id": "notre-dame-school",
+            "keywords": [
+                "organum",
+                "Leonin",
+                "Perotin",
+                "Paris",
+                "Magnus Liber"
+            ],
+            "laws": [
+                "Organum purum sustains chant notes under free melismatic upper voices",
+                "Discant passages move both voices in measured modal rhythm",
+                "Clausulae are self contained discant sections that later became motets",
+                "Works expand from two voices to three and four voice organa"
+            ],
+            "legacy": true,
+            "name": "Notre Dame School",
+            "parents": [
+                "ars-antiqua"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The 14th century French style named by Philippe de Vitry, defined by new rhythmic notation and practised above all by Guillaume de Machaut. It covers both sacred isorhythmic motets and refined secular chansons.",
+            "id": "ars-nova",
+            "keywords": [
+                "Machaut",
+                "isorhythm",
+                "mensuration",
+                "14th century",
+                "chanson"
+            ],
+            "laws": [
+                "Isorhythm repeats a rhythmic pattern, the talea, over a melodic color in the tenor",
+                "Mensuration signs allow duple as well as triple division of note values",
+                "Syncopation and hocket create rhythmic interplay between voices",
+                "Fixed poetic forms such as the ballade, rondeau and virelai structure the secular songs"
+            ],
+            "legacy": true,
+            "name": "Ars Nova",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A late 14th century refinement of Ars Nova found at the courts of Avignon, Aragon and Cyprus, noted for extreme rhythmic and notational complexity. Its repertory survives mainly in the Chantilly and Modena codices.",
+            "id": "ars-subtilior",
+            "keywords": [
+                "complexity",
+                "notation",
+                "Avignon",
+                "Chantilly Codex",
+                "syncopation"
+            ],
+            "laws": [
+                "Overlapping mensurations and proportional changes shift metre within a piece",
+                "Syncopation is pushed to the edge of performability",
+                "Special note shapes and colouration encode rhythmic alterations",
+                "Some scores are drawn in shapes such as hearts and harps as visual puzzles"
+            ],
+            "legacy": true,
+            "name": "Ars Subtilior",
+            "parents": [
+                "ars-nova"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The composers of the Burgundian court in the early to mid 15th century, led by Guillaume Du Fay and Gilles Binchois. Their chanson dominated European courtly music and absorbed the English sweet style known as the contenance angloise.",
+            "id": "burgundian-school",
+            "keywords": [
+                "Du Fay",
+                "Binchois",
+                "chanson",
+                "fauxbourdon",
+                "Burgundy"
+            ],
+            "laws": [
+                "The rondeau chanson for three voices is the central secular form",
+                "Fauxbourdon harmonises chant in parallel first inversion chords",
+                "Textures favour a clear top voice melody over tenor and contratenor",
+                "Consonant thirds and sixths soften the older medieval sonority"
+            ],
+            "legacy": true,
+            "name": "Burgundian School",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The generations of composers from the Low Countries and northern France, from Ockeghem to Josquin and Gombert, whose polyphony became the international style of Renaissance Europe. Their masses, motets and chansons form the core Renaissance repertory.",
+            "id": "franco-flemish-school",
+            "keywords": [
+                "Josquin",
+                "Ockeghem",
+                "imitation",
+                "parody mass",
+                "Renaissance polyphony"
+            ],
+            "laws": [
+                "Pervasive imitation gives all voices equal motivic material",
+                "Canonic writing, including mensuration canons, displays structural craft",
+                "Masses are unified by cantus firmus, paraphrase or parody of an existing model",
+                "Voice ranges expand to four, five and six parts with smooth dissonance control"
+            ],
+            "legacy": true,
+            "name": "Franco-Flemish School",
+            "parents": [
+                "burgundian-school"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The Italian secular vocal genre that flourished from the 1520s to the early 1600s, setting serious lyric poetry for unaccompanied voices. Composers from Marenzio to Monteverdi and Gesualdo made it the most expressive genre of the late Renaissance.",
+            "id": "madrigal",
+            "keywords": [
+                "secular",
+                "word painting",
+                "Marenzio",
+                "Gesualdo",
+                "Monteverdi"
+            ],
+            "laws": [
+                "Through composed setting follows each line of the poem without repeats",
+                "Word painting illustrates images and emotions in the text",
+                "Typically four to six voices in imitative polyphony for domestic singing",
+                "Late madrigals use bold chromaticism and dissonance for heightened expression"
+            ],
+            "legacy": true,
+            "name": "Madrigal",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The English adaptation of the Italian madrigal from about 1588 to 1627, led by Thomas Morley, Thomas Weelkes and John Wilbye. It is documented as a distinct school with lighter textures and dance derived forms such as the ballett.",
+            "id": "english-madrigal-school",
+            "keywords": [
+                "Morley",
+                "Weelkes",
+                "Wilbye",
+                "ballett",
+                "fa la"
+            ],
+            "laws": [
+                "Balletts use strophic verses with fa la refrains and dance like rhythm",
+                "Homophonic passages alternate with imitation to keep English text clear",
+                "Chromaticism is restrained compared with late Italian models",
+                "Pastoral and amorous English verse replaces Petrarchan intensity"
+            ],
+            "legacy": true,
+            "name": "English Madrigal School",
+            "parents": [
+                "madrigal"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The cori spezzati tradition of St Mark's Basilica in Venice, developed by Willaert and the Gabrielis in the later 16th century. Divided choirs answered each other across the building, often with instruments, shaping the early Baroque concertato style.",
+            "id": "venetian-polychoral-style",
+            "keywords": [
+                "cori spezzati",
+                "Gabrieli",
+                "St Mark's",
+                "antiphonal",
+                "Venice"
+            ],
+            "laws": [
+                "Two or more choirs sing antiphonally and join for full tutti passages",
+                "Contrasts of high and low choir groupings create spatial echo effects",
+                "Brass and string instruments double or replace voices in concertato works",
+                "Sonorities favour sonorous chordal blocks over intricate counterpoint"
+            ],
+            "legacy": true,
+            "name": "Venetian Polychoral Style",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The Rome based composers of the 16th and early 17th centuries, centred on Palestrina, who shaped sacred polyphony under Counter Reformation requirements. Reference works contrast their conservative clarity with the progressive Venetian school.",
+            "id": "roman-school",
+            "keywords": [
+                "Palestrina",
+                "Counter Reformation",
+                "Rome",
+                "sacred polyphony",
+                "text clarity"
+            ],
+            "laws": [
+                "Sung text must remain intelligible, per the Council of Trent's guidance",
+                "Dissonance is prepared and resolved by step in the codified Palestrina style",
+                "Predominantly unaccompanied voices in balanced imitative polyphony",
+                "Secular models and melodies are avoided as mass source material"
+            ],
+            "legacy": true,
+            "name": "Roman School",
+            "parents": [
+                "franco-flemish-school"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The solo song style created in Florence around 1600 by Caccini, Peri and their circle, in reaction against dense polyphony. Its accompanied solo singing supplied the recitative and aria language of early opera.",
+            "id": "monody",
+            "keywords": [
+                "Caccini",
+                "basso continuo",
+                "Florence",
+                "solo song",
+                "early opera"
+            ],
+            "laws": [
+                "A single voice carries the text over basso continuo accompaniment",
+                "Vocal rhythm follows speech accent and emotional inflection",
+                "Ornament is applied expressively by the singer rather than written into counterpoint",
+                "Strophic songs and free recitative are the two basic delivery modes"
+            ],
+            "legacy": true,
+            "name": "Monody",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The dominant mid 18th century style, also called style galant, that replaced Baroque counterpoint with clarity, elegance and singable melody. It is the bridge style between Baroque and Classical practice across Europe.",
+            "id": "galant",
+            "keywords": [
+                "style galant",
+                "Alberti bass",
+                "clarity",
+                "18th century",
+                "periodic melody"
+            ],
+            "laws": [
+                "Light textures place one clear melody above simple accompaniment",
+                "Short periodic phrases group into balanced two and four bar units",
+                "Alberti bass and related broken chord patterns animate the harmony",
+                "Learned counterpoint and dense ornament are deliberately reduced"
+            ],
+            "legacy": true,
+            "name": "Galant",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The north German sensitive style, or empfindsamer Stil, of the mid 18th century, embodied by C. P. E. Bach. It intensified galant simplicity with intimate, unpredictable expression, especially in keyboard music.",
+            "id": "empfindsamkeit",
+            "keywords": [
+                "C. P. E. Bach",
+                "empfindsamer Stil",
+                "sensitive style",
+                "clavichord",
+                "fantasia"
+            ],
+            "laws": [
+                "Sudden pauses, dynamic shocks and remote harmonies interrupt the flow",
+                "Sighing two note figures and appoggiaturas carry the affect",
+                "Free fantasia writing loosens periodic phrase structure",
+                "The clavichord's touch sensitive dynamics suit its private scale"
+            ],
+            "legacy": true,
+            "name": "Empfindsamkeit",
+            "parents": [
+                "galant"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The stormy musical counterpart of the German literary movement, heard in symphonies and operas of roughly 1765 to 1785. Haydn's minor key symphonies of the period are its best known instrumental examples.",
+            "id": "sturm-und-drang",
+            "keywords": [
+                "minor key",
+                "Haydn",
+                "agitation",
+                "1770s",
+                "dramatic"
+            ],
+            "laws": [
+                "Minor keys dominate where galant works favour the major",
+                "Tremolo strings, syncopation and driving repeated notes build agitation",
+                "Wide leaps and extreme dynamic contrasts replace graceful balance",
+                "Restless phrase lengths and abrupt silences heighten dramatic tension"
+            ],
+            "legacy": true,
+            "name": "Sturm und Drang",
+            "parents": [
+                "empfindsamkeit"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The composers and virtuoso court orchestra of Mannheim under Johann Stamitz in the mid 18th century. Their orchestral discipline and dynamic effects were famous across Europe and helped fix the Classical symphony.",
+            "id": "mannheim-school",
+            "keywords": [
+                "Stamitz",
+                "crescendo",
+                "rocket theme",
+                "symphony",
+                "orchestra"
+            ],
+            "laws": [
+                "The Mannheim crescendo builds a full orchestra swell from soft to loud",
+                "Rocket themes open works with a rising arpeggiated unison figure",
+                "Four movement symphony layout with a minuet becomes standard",
+                "Independent clarinet parts and precise ensemble discipline mark the orchestra"
+            ],
+            "legacy": true,
+            "name": "Mannheim School",
+            "parents": [
+                "galant"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The composers trained in the Naples conservatories in the 18th century, from Alessandro Scarlatti to Pergolesi and Paisiello. They codified opera seria and opera buffa and exported their conventions across Europe.",
+            "id": "neapolitan-school",
+            "keywords": [
+                "Naples",
+                "Scarlatti",
+                "Pergolesi",
+                "conservatories",
+                "opera"
+            ],
+            "laws": [
+                "Opera structure separates plot carrying recitative from reflective da capo arias",
+                "The Italian overture, or sinfonia, uses fast, slow, fast sections",
+                "Conservatory training standardised counterpoint and partimento practice",
+                "Coloratura singing and exit arias display the solo voice"
+            ],
+            "legacy": true,
+            "name": "Neapolitan School",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The name given to Haydn, Mozart, Beethoven and the young Schubert as the Viennese masters who crystallised the Classical style. Their symphonies, concertos and string quartets define the core Classical repertory.",
+            "id": "first-viennese-school",
+            "keywords": [
+                "Haydn",
+                "Mozart",
+                "Beethoven",
+                "sonata form",
+                "Vienna"
+            ],
+            "laws": [
+                "Sonata form organises movements through exposition, development and recapitulation",
+                "Themes are developed motivically rather than merely repeated",
+                "String quartet writing gives four voices conversational equality",
+                "Balanced periodic melody is combined with structural harmonic drama"
+            ],
+            "legacy": true,
+            "name": "First Viennese School",
+            "parents": [
+                "mannheim-school"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The serious Italian opera of the 18th century, built largely on Metastasio libretti about rulers, heroes and moral conflict. It was the prestige operatic genre of European courts, from Handel to the young Mozart.",
+            "id": "opera-seria",
+            "keywords": [
+                "Metastasio",
+                "da capo aria",
+                "Handel",
+                "serious opera",
+                "recitative"
+            ],
+            "laws": [
+                "Secco recitative advances the plot between closed musical numbers",
+                "Da capo arias present one affect and end with the singer's exit",
+                "Subjects are drawn from history and myth with noble characters",
+                "Virtuoso singing, historically led by castrati and prime donne, is central"
+            ],
+            "legacy": true,
+            "name": "Opera Seria",
+            "parents": [
+                "neapolitan-school"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Italian comic opera of the 18th century, growing out of the intermezzi performed between opera seria acts. Pergolesi, Mozart and Rossini made its everyday characters and ensemble finales a durable repertory.",
+            "id": "opera-buffa",
+            "keywords": [
+                "comic opera",
+                "intermezzo",
+                "patter",
+                "ensemble finale",
+                "Pergolesi"
+            ],
+            "laws": [
+                "Contemporary everyday characters replace noble heroes",
+                "Chain finales build ensembles as comic confusion accumulates",
+                "The basso buffo specialises in rapid patter delivery",
+                "Secco recitative keeps dialogue quick and conversational"
+            ],
+            "legacy": true,
+            "name": "Opera Buffa",
+            "parents": [
+                "neapolitan-school"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The French lyric tragedy created by Lully and Quinault from 1673 and continued by Rameau. It formed the French national opera tradition for almost a century.",
+            "id": "tragedie-en-musique",
+            "keywords": [
+                "Lully",
+                "Rameau",
+                "French opera",
+                "divertissement",
+                "five acts"
+            ],
+            "laws": [
+                "Five acts, early works preceded by an allegorical prologue praising the king",
+                "Recitative is moulded to French poetic declamation",
+                "Each act ends with a divertissement of chorus and ballet",
+                "Mythological subjects are treated with nobility rather than Italian style virtuoso display"
+            ],
+            "legacy": true,
+            "name": "Tragedie en Musique",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The French Baroque stage genre, exemplified by Campra's L'Europe galante and Rameau's Les Indes galantes, in which each act tells its own story. Dance is a structural element rather than decoration.",
+            "id": "opera-ballet",
+            "keywords": [
+                "Campra",
+                "Rameau",
+                "entrees",
+                "dance",
+                "French Baroque"
+            ],
+            "laws": [
+                "Self contained acts, called entrees, share a theme instead of one plot",
+                "Ballet numbers carry as much weight as sung scenes",
+                "Pastoral, exotic and amorous settings replace tragic mythology",
+                "Prologue frames the linked entrees under one allegorical idea"
+            ],
+            "legacy": true,
+            "name": "Opera Ballet",
+            "parents": [
+                "tragedie-en-musique"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The Restoration English stage form, flourishing from 1673 to about 1710, that combined spoken plays with masque like musical episodes. Purcell's King Arthur and The Fairy Queen are its major surviving works.",
+            "id": "semi-opera",
+            "keywords": [
+                "Purcell",
+                "Restoration",
+                "masque",
+                "King Arthur",
+                "spoken play"
+            ],
+            "laws": [
+                "Principal characters speak and never sing",
+                "Supernatural and minor characters sing and dance in inserted masques",
+                "Musical episodes usually follow love scenes or supernatural events",
+                "Stage machines and transformations supply spectacle between spoken scenes"
+            ],
+            "legacy": true,
+            "name": "Semi-opera",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The English comic stage genre launched by John Gay's The Beggar's Opera in 1728. It satirised Italian opera seria and contemporary politics using familiar tunes and low life characters.",
+            "id": "ballad-opera",
+            "keywords": [
+                "The Beggar's Opera",
+                "John Gay",
+                "satire",
+                "popular tunes",
+                "English"
+            ],
+            "laws": [
+                "Spoken dialogue replaces recitative throughout",
+                "New words are fitted to preexisting popular, folk and operatic tunes",
+                "Songs are kept short, often one stanza and a refrain",
+                "Criminal and lower class characters invert the values of serious opera"
+            ],
+            "legacy": true,
+            "name": "Ballad Opera",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The German language stage genre combining spoken dialogue with songs and ensembles. It ranges from Hiller's comic works to Mozart's Die Entfuhrung aus dem Serail and Die Zauberflote.",
+            "id": "singspiel",
+            "keywords": [
+                "German",
+                "spoken dialogue",
+                "Mozart",
+                "Zauberflote",
+                "comic"
+            ],
+            "laws": [
+                "Spoken German dialogue carries the plot between musical numbers",
+                "Simple folk like strophic songs sit beside formal arias and ensembles",
+                "Comic, romantic and fairy tale subjects predominate",
+                "Rescue plots and magic settings recur in the mature repertory"
+            ],
+            "legacy": true,
+            "name": "Singspiel",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The French genre defined by spoken dialogue within an otherwise operatic score, whatever the subject's seriousness. It runs from fairground comedy through Bizet's Carmen, which was first produced as an opera comique.",
+            "id": "opera-comique",
+            "keywords": [
+                "French",
+                "spoken dialogue",
+                "Carmen",
+                "fairground",
+                "romance"
+            ],
+            "laws": [
+                "Spoken dialogue alternates with arias, ensembles and choruses",
+                "Subject may be comic, sentimental or tragic despite the name",
+                "Romances and couplets favour direct, memorable melody",
+                "Origins lie in popular fairground theatre rather than the court"
+            ],
+            "legacy": true,
+            "name": "Opera Comique",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The Spanish lyric stage genre, named after the Palacio de la Zarzuela, alternating sung music with spoken dialogue from the 17th century onward. Its 19th century revival produced both full length genero grande and one act genero chico works.",
+            "id": "zarzuela",
+            "keywords": [
+                "Spanish",
+                "Madrid",
+                "genero chico",
+                "spoken dialogue",
+                "folk dance"
+            ],
+            "laws": [
+                "Sung numbers alternate with spoken dialogue in Spanish",
+                "Spanish dance rhythms and folk derived melody mark the score",
+                "Madrid street life and popular characters dominate the genero chico",
+                "Romanzas, duets and choruses follow operetta like structures"
+            ],
+            "legacy": true,
+            "name": "Zarzuela",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "In its musical sense, a stage work in which spoken text is delivered against orchestral music, without singing. Rousseau's Pygmalion and Georg Benda's Ariadne auf Naxos and Medea founded the genre in the 1770s, and it persisted in concert and salon works into the 20th century.",
+            "id": "melodrama",
+            "keywords": [
+                "spoken text",
+                "Benda",
+                "Rousseau",
+                "orchestral accompaniment",
+                "duodrama"
+            ],
+            "laws": [
+                "Actors speak rather than sing throughout",
+                "Music alternates with speech or continues beneath it as obbligato accompaniment",
+                "Short orchestral phrases announce and prepare spoken phrases",
+                "Monodrama and duodrama variants use one or two speaking performers"
+            ],
+            "legacy": true,
+            "name": "Melodrama",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The large scale Parisian opera of the 1830s and after, defined by Meyerbeer's works for the Paris Opera. Its formula of history, spectacle and mass forces shaped Verdi, Wagner and French opera generally.",
+            "id": "grand-opera",
+            "keywords": [
+                "Meyerbeer",
+                "Paris Opera",
+                "spectacle",
+                "five acts",
+                "ballet"
+            ],
+            "laws": [
+                "Five acts on historical subjects with public and private conflict",
+                "A ballet is structurally required, usually in the third act",
+                "Massed choruses and crowd scenes carry political weight",
+                "Spectacular scenic effects and processions are part of the design"
+            ],
+            "legacy": true,
+            "name": "Grand Opera",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The light opera genre developed by Offenbach in Paris and Johann Strauss II in Vienna from the 1850s. Satirical or romantic plots, spoken dialogue and dance music made it the dominant popular stage form before the musical.",
+            "id": "operetta",
+            "keywords": [
+                "Offenbach",
+                "Johann Strauss II",
+                "waltz",
+                "light opera",
+                "satire"
+            ],
+            "laws": [
+                "Spoken dialogue links songs, duets and ensembles",
+                "Contemporary dances, above all the waltz, supply signature numbers",
+                "Plots are comic, satirical or sentimental rather than heroic",
+                "Scores favour catchy couplets and finales built on dance rhythms"
+            ],
+            "legacy": true,
+            "name": "Operetta",
+            "parents": [
+                "opera-comique"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The fourteen comic operas by W. S. Gilbert and Arthur Sullivan, named for London's Savoy Theatre where most premiered. Reference works treat them as a distinct English comic opera tradition with fixed conventions of libretto and casting.",
+            "id": "savoy-opera",
+            "keywords": [
+                "Gilbert and Sullivan",
+                "patter song",
+                "Savoy Theatre",
+                "satire",
+                "comic opera"
+            ],
+            "laws": [
+                "Topsy turvy plots pursue one absurd premise with strict logic",
+                "A patter song for the principal comic baritone is a fixture",
+                "Spoken dialogue alternates with solos, ensembles and choruses",
+                "Satire targets British institutions such as Parliament, the law and the Navy"
+            ],
+            "legacy": true,
+            "name": "Savoy Opera",
+            "parents": [
+                "operetta"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The Italian realist opera school launched by Mascagni's Cavalleria rusticana in 1890 and Leoncavallo's Pagliacci in 1892. It transferred literary naturalism to the stage with contemporary, often violent, stories of ordinary people.",
+            "id": "verismo-opera",
+            "keywords": [
+                "Mascagni",
+                "Leoncavallo",
+                "realism",
+                "Cavalleria rusticana",
+                "Pagliacci"
+            ],
+            "laws": [
+                "Contemporary lower class settings replace historical and mythic subjects",
+                "Passionate declamatory singing blurs aria and recitative boundaries",
+                "Music runs largely continuously with few detachable set pieces",
+                "Short, intense one act structures are common in the core repertory"
+            ],
+            "legacy": true,
+            "name": "Verismo Opera",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A dance in triple meter that moved from ballrooms into a large concert repertoire of piano and orchestral waltzes. Composers from Schubert and Chopin to Tchaikovsky treated it as a self contained form rather than only dance accompaniment.",
+            "id": "waltz",
+            "keywords": [
+                "triple meter",
+                "ballroom",
+                "3/4",
+                "dance"
+            ],
+            "laws": [
+                "Triple meter, usually 3/4, with a strong first beat",
+                "Accompaniment pattern of bass note on beat one and chords on beats two and three",
+                "Closed turning couples dance origin retained as a lilting, flowing character",
+                "Concert waltzes often chain several contrasting waltz sections with an introduction and coda"
+            ],
+            "legacy": true,
+            "name": "Waltz",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The fast Viennese form of the waltz, codified by the Strauss family and Josef Lanner in nineteenth century Vienna. Its concert versions by Johann Strauss II form a distinct orchestral repertoire still central to Viennese musical identity.",
+            "id": "viennese-waltz",
+            "keywords": [
+                "Strauss",
+                "Vienna",
+                "ballroom",
+                "orchestral dance"
+            ],
+            "laws": [
+                "Fast tempo, noticeably quicker than the international slow waltz",
+                "Second beat played slightly early, giving the characteristic Viennese lilt",
+                "Strauss form chains five short waltz sections between a slow introduction and a coda recalling earlier themes",
+                "Brilliant orchestral scoring written for large dance orchestras and concert performance"
+            ],
+            "legacy": true,
+            "name": "Viennese Waltz",
+            "parents": [
+                "waltz"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "An Austrian and southern German folk dance in triple meter, slower and heavier than the waltz that developed from it. Haydn, Mozart, Beethoven, Schubert, Bruckner and Mahler all wrote stylized L\u00e4ndler movements.",
+            "id": "landler",
+            "keywords": [
+                "Austria",
+                "folk dance",
+                "triple meter",
+                "precursor of waltz"
+            ],
+            "laws": [
+                "Moderate to slow triple meter with a strongly accented first beat",
+                "Simple diatonic melodies in short repeated phrases, often with yodel like leaps",
+                "Rustic scoring associations, originally for small village dance bands",
+                "Stylized versions appear as symphony and quartet movements in place of the minuet"
+            ],
+            "legacy": true,
+            "name": "L\u00e4ndler",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A stately Polish processional dance in triple meter that became a vehicle for heroic piano and orchestral works. Chopin transformed it into a symbol of Polish national identity in pieces such as the Military and Heroic polonaises.",
+            "id": "polonaise",
+            "keywords": [
+                "Poland",
+                "Chopin",
+                "processional",
+                "national dance"
+            ],
+            "laws": [
+                "Moderate 3/4 tempo with a dignified processional character",
+                "Signature rhythm of an eighth note followed by two sixteenth notes on the first beat",
+                "Phrases often end with a characteristic cadential figure of rapid notes",
+                "Stylized works favor bold chordal writing, octaves and ceremonial fanfare gestures"
+            ],
+            "legacy": true,
+            "name": "Polonaise",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A Polish folk dance from Mazovia in triple meter, stylized above all in Chopin's more than fifty piano mazurkas. Its flexible rhythm and folk inflections make it a distinct piano tradition as well as a dance.",
+            "id": "mazurka",
+            "keywords": [
+                "Poland",
+                "Chopin",
+                "rubato",
+                "folk dance"
+            ],
+            "laws": [
+                "Triple meter with the accent displaced onto the second or third beat",
+                "Rubato delivery that stretches the beat, unlike strict dance tempo",
+                "Folk features include drone fifths, modal inflections such as the Lydian raised fourth, and dotted rhythms",
+                "Stylized mazurkas range from intimate miniatures to large concert pieces"
+            ],
+            "legacy": true,
+            "name": "Mazurka",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A night piece for piano originated by John Field and developed by Chopin into a central Romantic piano genre. Its singing melody over a wide arpeggiated accompaniment defines a durable set of conventions copied by Faur\u00e9, Scriabin and many others.",
+            "id": "nocturne",
+            "keywords": [
+                "piano",
+                "night piece",
+                "Chopin",
+                "Field",
+                "cantabile"
+            ],
+            "laws": [
+                "Cantabile, bel canto style melody in the right hand",
+                "Broad arpeggiated or broken chord accompaniment in the left hand",
+                "Dreamy nocturnal mood with expressive rubato and ornamental fioriture",
+                "Often a contrasting agitated middle section framed by the returning opening material"
+            ],
+            "legacy": true,
+            "name": "Nocturne",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A rapid southern Italian folk dance in compound meter, legendarily linked to the bite of the tarantula spider. Its whirling perpetual motion made it a favorite virtuoso showpiece in works by Rossini, Chopin, Liszt and Mendelssohn.",
+            "id": "tarantella",
+            "keywords": [
+                "Italy",
+                "Naples",
+                "6/8",
+                "virtuoso dance"
+            ],
+            "laws": [
+                "Fast 6/8 or 12/8 meter with a continuous triplet driven pulse",
+                "Perpetual motion figuration with few full stops until the close",
+                "Alternation of minor and major sections is a common convention",
+                "Folk associations include tambourine rhythms and Neapolitan melodic turns"
+            ],
+            "legacy": true,
+            "name": "Tarantella",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A slow Cuban dance rhythm derived from the contradanza that spread through Spain into European art music. Its best known classical uses are the habanera in Bizet's Carmen and works by Ravel, Debussy and Alb\u00e9niz.",
+            "id": "habanera",
+            "keywords": [
+                "Cuba",
+                "Carmen",
+                "dance rhythm",
+                "Spanish color"
+            ],
+            "laws": [
+                "Slow duple meter, usually 2/4, at a relaxed tempo",
+                "Defining bass rhythm of a dotted eighth, a sixteenth and two eighth notes",
+                "Syncopated, swaying melodic lines above the repeating rhythmic cell",
+                "Entered classical repertoire as a marker of Spanish and Latin American color"
+            ],
+            "legacy": true,
+            "name": "Habanera",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A French court dance in moderate triple meter that became the standard dance movement of the Classical symphony, sonata and string quartet. Haydn alone wrote hundreds, and the form persisted as an independent movement long after the social dance faded.",
+            "id": "minuet",
+            "keywords": [
+                "court dance",
+                "trio",
+                "Haydn",
+                "symphony movement"
+            ],
+            "laws": [
+                "Moderate 3/4 with clear two and four bar phrasing suited to dance steps",
+                "Binary form with repeats, paired with a contrasting trio and a da capo return",
+                "Elegant, restrained character distinct from the faster waltz and L\u00e4ndler",
+                "Haydn and his successors stretched the type toward the scherzo that eventually replaced it"
+            ],
+            "legacy": true,
+            "name": "Minuet",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A Hungarian dance built on a sharp tempo contrast, famous in classical music through Liszt's Hungarian Rhapsodies and the cs\u00e1rd\u00e1s in operettas by Strauss and Leh\u00e1r. Vittorio Monti's Cs\u00e1rd\u00e1s became a standalone violin showpiece.",
+            "id": "csardas",
+            "keywords": [
+                "Hungary",
+                "lassan",
+                "friss",
+                "Liszt"
+            ],
+            "laws": [
+                "Two part structure of a slow, melancholy lassan followed by a fast, wild friss",
+                "Sharp dotted rhythms and syncopations drawn from Hungarian verbunkos recruiting music",
+                "Accelerating tempo and increasing ornamentation toward the close",
+                "Gypsy band associations, with cimbalom style figuration imitated in piano and orchestral versions"
+            ],
+            "legacy": true,
+            "name": "Cs\u00e1rd\u00e1s",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A Spanish national dance in moderate triple meter, distinct from Ravel's orchestral piece that borrowed its rhythm. It developed in the late eighteenth century from the seguidilla and entered classical repertoire through works by Weber, Chopin and others.",
+            "id": "spanish-bolero",
+            "keywords": [
+                "Spain",
+                "castanets",
+                "national dance",
+                "seguidilla"
+            ],
+            "laws": [
+                "Moderate 3/4 tempo, slower and more stately than the fandango",
+                "Characteristic triplet figure on the first beat of the opening measures",
+                "Castanet and guitar accompaniment associations in its folk and stage forms",
+                "Danced by a soloist or couple with restrained, proud carriage"
+            ],
+            "legacy": true,
+            "name": "Bolero (Spanish Dance)",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A lively Spanish couple dance in triple meter with a long classical pedigree, quoted by Gluck, Mozart in Le nozze di Figaro, Boccherini and Rimsky-Korsakov. Its harmonic pattern also underlies a major flamenco family, but the court and stage fandango has its own composed repertoire.",
+            "id": "fandango",
+            "keywords": [
+                "Spain",
+                "triple meter",
+                "castanets",
+                "stage dance"
+            ],
+            "laws": [
+                "Brisk triple meter with hand clapping, castanets and guitar in folk practice",
+                "Repeating harmonic cycle supporting improvised or varied verses",
+                "Sudden full stops in the music where dancers freeze are a signature device",
+                "Classical versions stylize the dance as a symbol of Spanish character"
+            ],
+            "legacy": true,
+            "name": "Fandango",
+            "parents": [
+                "folk",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The march tradition codified by John Philip Sousa for the professional concert band, later carried forward by composers such as Henry Fillmore, Karl King and Edwin Franko Goldman. Its fixed multi strain form is one of the most rule bound structures in Western music.",
+            "id": "american-concert-march",
+            "keywords": [
+                "Sousa",
+                "concert band",
+                "trio",
+                "dogfight"
+            ],
+            "laws": [
+                "Standard form of introduction, two strains, trio, break strain or dogfight, and a final strain",
+                "Trio shifts to the subdominant key and carries the most lyrical melody",
+                "Cut time or 6/8 meter at a steady tempo near 120 beats per minute",
+                "Final strain restates the trio melody with added countermelodies, often piccolos and low brass"
+            ],
+            "legacy": true,
+            "name": "American Concert March",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The march repertoire of the British brass band contesting tradition, shaped by composers such as Kenneth Alford and William Rimmer. Marches are judged as set contest items and as street marches at events such as the Whit Friday contests, within a fixed all brass instrumentation.",
+            "id": "british-contest-march",
+            "keywords": [
+                "brass band",
+                "Alford",
+                "contesting",
+                "Whit Friday"
+            ],
+            "laws": [
+                "Scored for the standardized British brass band of cornets, tenor horns, baritones, euphoniums, trombones and tubas, with nearly all parts in treble clef",
+                "March form follows the British military pattern of introduction, strains, trio and break strain",
+                "Writing tests contest adjudication points such as precision, balance and solo cornet display",
+                "A large named repertoire circulates through graded contest sections from fourth section to championship"
+            ],
+            "legacy": true,
+            "name": "British Brass Band Contest March",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A very fast march written to excite circus audiences during animal and daredevil acts, flourishing roughly from 1895 to 1955. Karl King's Barnum and Bailey's Favorite and the marches of Fred Jewell and Henry Fillmore define the type.",
+            "id": "circus-march",
+            "keywords": [
+                "screamer",
+                "Karl King",
+                "Fillmore",
+                "circus band"
+            ],
+            "laws": [
+                "Tempo far above the standard march, commonly 130 to 200 beats per minute",
+                "Abbreviated march form, often with quick fanfare introductions to new strains",
+                "Two prominent melodies may sound at once, with virtuoso low brass writing and heavy tonguing",
+                "Dynamics stay near forte throughout, matching the noise of the ring"
+            ],
+            "legacy": true,
+            "name": "Circus March (Screamer)",
+            "parents": [
+                "american-concert-march"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The short, single mood piano piece known in German as the Charakterst\u00fcck, a governing category of Romantic piano music. Mendelssohn's Songs Without Words, and cycles by Schumann, Chopin and Grieg, form its core repertoire.",
+            "id": "character-piece",
+            "keywords": [
+                "Charakterst\u00fcck",
+                "piano miniature",
+                "Songs Without Words",
+                "Romantic"
+            ],
+            "laws": [
+                "Short single movement span built around one poetic idea or mood",
+                "Evocative titles name a scene, feeling or figure rather than a formal type",
+                "Usually for solo piano, in simple binary, ternary or rondo shapes",
+                "Pieces are often grouped into cycles or albums rather than published singly"
+            ],
+            "legacy": true,
+            "name": "Character Piece",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The German art song for voice and piano that became a central classical genre in the nineteenth century. Schubert's more than 600 songs, and the cycles of Schumann, Brahms, Wolf and Mahler, form a repertoire with its own performance tradition.",
+            "id": "lied",
+            "keywords": [
+                "art song",
+                "Schubert",
+                "voice and piano",
+                "song cycle"
+            ],
+            "laws": [
+                "Sets a lyric poem, usually German, for solo voice and piano",
+                "Piano is an equal expressive partner that can depict scene and subtext, not mere accompaniment",
+                "Strophic, modified strophic and through composed settings are options within the one tradition",
+                "Song cycles group individual Lieder into a unified poetic and musical whole"
+            ],
+            "legacy": true,
+            "name": "Lied",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The French art song that grew from the lighter romance into a distinct national tradition in the later nineteenth century. Faur\u00e9, Duparc, Debussy and Ravel made it the main laboratory of French prosody and vocal color.",
+            "id": "french-melodie",
+            "keywords": [
+                "French art song",
+                "Faur\u00e9",
+                "Duparc",
+                "prosody"
+            ],
+            "laws": [
+                "Sets serious French poetry, with exact attention to French prosody, liaison and mute e",
+                "Restraint and suggestion are prized over overt dramatic statement",
+                "Piano writing is coloristic and atmospheric, extending the poem rather than illustrating it literally",
+                "Vocal lines favor a narrow, floated tessitura and precise diction"
+            ],
+            "legacy": true,
+            "name": "M\u00e9lodie",
+            "parents": [
+                "lied"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The narrative piano genre created by Chopin's four Ballades, which transfer the storytelling arc of the literary ballad into large scale instrumental form. Brahms, Liszt, Faur\u00e9 and Grieg extended the type into a recognized concert repertoire.",
+            "id": "piano-ballade",
+            "keywords": [
+                "Chopin",
+                "narrative",
+                "single movement",
+                "virtuoso piano"
+            ],
+            "laws": [
+                "Single movement large scale form driven by a narrative or dramatic arc",
+                "Two contrasting themes are developed and transformed rather than simply repeated",
+                "Epic and lyrical gestures alternate, often ending in a turbulent coda",
+                "Virtuoso piano writing carries the storytelling without words or program notes"
+            ],
+            "legacy": true,
+            "name": "Piano Ballade",
+            "parents": [
+                "character-piece"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A single movement orchestral work that depicts an extramusical subject, created as a genre by Liszt and brought to its peak by Richard Strauss. Sibelius, Rachmaninoff and Respighi kept the form central into the twentieth century.",
+            "id": "tone-poem",
+            "keywords": [
+                "symphonic poem",
+                "Liszt",
+                "Strauss",
+                "programmatic"
+            ],
+            "laws": [
+                "One continuous movement rather than the four movement symphony plan",
+                "Form is shaped by the poetic or pictorial subject, using thematic transformation",
+                "Large orchestra used for depiction, including unusual instruments for specific images",
+                "A stated program, from a general mood to a detailed narrative sequence, guides the structure"
+            ],
+            "legacy": true,
+            "name": "Tone Poem (Symphonic Poem)",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A current in late twentieth century European art music associated with Brian Ferneyhough, Michael Finnissy, James Dillon and Richard Barrett. It pushes notation, rhythm and instrumental technique to extremes of density as a deliberate aesthetic.",
+            "id": "new-complexity",
+            "keywords": [
+                "Ferneyhough",
+                "complex notation",
+                "avant garde",
+                "irrational rhythms"
+            ],
+            "laws": [
+                "Highly layered rhythmic notation, including nested irrational tuplets",
+                "Extreme demands on performers, with results that partly escape full control",
+                "Dense, rapidly changing textures and wide use of extended instrumental techniques",
+                "Defined partly in reaction against the New Simplicity of the same period"
+            ],
+            "legacy": true,
+            "name": "New Complexity",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A sacred strain of minimalism associated with Arvo P\u00e4rt, John Tavener and Henryk G\u00f3recki, emerging in the 1970s. It redirects minimalist reduction toward prayer, chant and contemplation rather than process and pattern.",
+            "id": "holy-minimalism",
+            "keywords": [
+                "sacred minimalism",
+                "P\u00e4rt",
+                "Tavener",
+                "G\u00f3recki",
+                "contemplative"
+            ],
+            "laws": [
+                "Radically simplified tonal or modal material with slow harmonic movement",
+                "Sacred texts, chant influence and liturgical or quasi liturgical function",
+                "Stasis, silence and gentle repetition create a meditative sense of suspended time",
+                "Early music and Orthodox or Catholic traditions supply models of sound and devotion"
+            ],
+            "legacy": true,
+            "name": "Holy Minimalism",
+            "parents": [
+                "minimalism"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A twentieth century return to Romantic emotional directness, tonal harmony and traditional forms, pursued in reaction against serialism and high modernism. George Rochberg, David Del Tredici and John Corigliano are leading American examples.",
+            "id": "neo-romanticism",
+            "keywords": [
+                "tonal return",
+                "Rochberg",
+                "reaction to modernism",
+                "expressive"
+            ],
+            "laws": [
+                "Restores tonal or freely tonal harmony after modernist atonality",
+                "Uses inherited forms such as the symphony, concerto and string quartet",
+                "Emotional expression and communication with the audience are stated aims",
+                "Quotation of or direct allusion to Romantic models is common"
+            ],
+            "legacy": true,
+            "name": "Neo-Romanticism",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The deliberate mixing of historically distinct styles within one work, named and practiced above all by Alfred Schnittke. His concerti grossi and symphonies place Baroque, Classical, Romantic and modernist idioms in direct collision.",
+            "id": "polystylism",
+            "keywords": [
+                "Schnittke",
+                "collage",
+                "quotation",
+                "style mixing"
+            ],
+            "laws": [
+                "Quotations and style copies from multiple eras appear side by side",
+                "Style contrasts are structural, not decorative, and often carry ironic or memorial meaning",
+                "Techniques include collage, allusion and the distortion of borrowed material",
+                "Developed in the Soviet context partly as commentary on official musical culture"
+            ],
+            "legacy": true,
+            "name": "Polystylism",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A tendency among younger German composers of the late 1970s, named by Aribert Reimann and associated with Wolfgang Rihm, Hans-J\u00fcrgen von Bose and Manfred Trojahn. It rejected the precompositional systems of the postwar avant garde in favor of direct expression.",
+            "id": "new-simplicity",
+            "keywords": [
+                "Neue Einfachheit",
+                "Rihm",
+                "German",
+                "reaction to avant garde"
+            ],
+            "laws": [
+                "Immediacy between creative impulse and result, against elaborate precompositional planning",
+                "Return in many works to tonal gestures and to traditional forms and ensembles",
+                "Subjective, emotionally volatile expression modeled partly on late Romanticism and Expressionism",
+                "Aimed to communicate readily with audiences after avant garde academicism"
+            ],
+            "legacy": true,
+            "name": "New Simplicity (Neue Einfachheit)",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A New York style of the 1980s and 1990s that kept minimalist clarity and pulse while adding extreme rhythmic complexity and rock energy. Michael Gordon, Rhys Chatham, Glenn Branca and Mikel Rouse are its central figures, and Kyle Gann named and documented it.",
+            "id": "totalism",
+            "keywords": [
+                "postminimal",
+                "simultaneous tempos",
+                "Bang on a Can",
+                "downtown New York"
+            ],
+            "laws": [
+                "Two or more simultaneous tempos or implied tempos remain audible against a steady beat",
+                "Harmony stays restricted to a small set of sonorities within a piece, consonant or dissonant",
+                "Amplified and rock derived instrumentation is common, including massed electric guitars",
+                "Surface rhythmic energy is paired with complex background rhythmic structure"
+            ],
+            "legacy": true,
+            "name": "Totalism",
+            "parents": [
+                "post-minimalism"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The practice of the Wandelweiser Group, a composers collective founded in 1992 by Antoine Beuger and Burkhard Schlothauer. Its music treats silence as a primary material in the line of John Cage and Morton Feldman.",
+            "id": "wandelweiser",
+            "keywords": [
+                "silence",
+                "quiet music",
+                "Beuger",
+                "post Cagean"
+            ],
+            "laws": [
+                "Extended silences are structural material, framing sparse and very quiet sounds",
+                "Works often run to long durations with few, fragile events",
+                "Scores are frequently open in instrumentation or in the timing of events",
+                "Ambient sound of the performance space becomes part of the perceived work"
+            ],
+            "legacy": true,
+            "name": "Wandelweiser",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The experimental circle of John Cage, Morton Feldman, Earle Brown and Christian Wolff in 1950s New York. Their shared methods of indeterminacy and open form reshaped composed music, even though each composer kept a distinct sound.",
+            "id": "new-york-school",
+            "keywords": [
+                "Cage",
+                "Feldman",
+                "indeterminacy",
+                "graphic score"
+            ],
+            "laws": [
+                "Indeterminacy leaves some elements of a work to chance or to the performer",
+                "Graphic and text scores replace conventional notation in many works",
+                "Open and mobile forms allow sections to be reordered or realized flexibly",
+                "Sound is valued for its own qualities rather than for thematic development"
+            ],
+            "legacy": true,
+            "name": "New York School",
+            "parents": [
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Composed music built from recorded or electronically generated sound and presented through loudspeakers. It grew inside classical institutions and studios after 1948 and remains a taught composition tradition with its own repertoire and theory.",
+            "id": "electroacoustic-music",
+            "keywords": [
+                "fixed media",
+                "loudspeaker",
+                "studio composition",
+                "sound material"
+            ],
+            "laws": [
+                "Sound itself, including timbre and spectrum, is the primary compositional material",
+                "Works are commonly fixed on a recording medium rather than fully specified in a score",
+                "Melody, harmony and meter are optional rather than governing rules",
+                "Studio techniques such as splicing, processing and spatialization shape the form"
+            ],
+            "legacy": true,
+            "name": "Electroacoustic Music",
+            "parents": [
+                "classical",
+                "electronic"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Fixed media music composed for listening through loudspeakers without visible sound sources, developed from musique concr\u00e8te in France from the late 1960s. Fran\u00e7ois Bayle and the Groupe de Recherches Musicales shaped its theory and its concert practice.",
+            "id": "acousmatic-music",
+            "keywords": [
+                "Bayle",
+                "sound diffusion",
+                "acousmonium",
+                "fixed media"
+            ],
+            "laws": [
+                "Sounds are heard without sight of their causes, which focuses attention on sonic qualities",
+                "Any recorded, synthesized or processed sound may serve as material",
+                "Concerts present the work through many loudspeakers, sometimes an acousmonium, with live sound diffusion as interpretation",
+                "Form follows gestures, textures and spatial movement rather than themes and harmony"
+            ],
+            "legacy": true,
+            "name": "Acousmatic Music",
+            "parents": [
+                "musique-concrete",
+                "electroacoustic-music"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Thrashcore, also called fastcore, is a fast tempo subgenre of hardcore punk that emerged in the early 1980s in the United States. It is essentially sped up hardcore punk and is a less metallic forerunner of grindcore and a direct ancestor of powerviolence.",
+            "id": "thrashcore",
+            "keywords": [
+                "fastcore",
+                "hardcore punk",
+                "blast beats",
+                "Siege",
+                "Cryptic Slaughter",
+                "Septic Death",
+                "Deep Wound"
+            ],
+            "laws": [
+                "Songs are usually very brief and played at breakneck tempos",
+                "Vocals are shouted and often dissonant, with occasional use of blast beats",
+                "Riffing stays rooted in hardcore punk with minimal metal influence",
+                "Distinct from crossover thrash, which adds thrash metal riffing, longer structures and solos"
+            ],
+            "legacy": true,
+            "name": "Thrashcore",
+            "parents": [
+                "hardcore-punk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Powerviolence is a chaotic and fast subgenre of hardcore punk that emerged in the late 1980s in the United States and solidified in the early 1990s. It descends from hardcore punk and thrashcore, is closely related to grindcore, and was shaped in part by noise, crust punk and anarcho-punk.",
+            "id": "powerviolence",
+            "keywords": [
+                "hardcore punk",
+                "thrashcore",
+                "grindcore",
+                "blast beats",
+                "Infest",
+                "Man Is the Bastard",
+                "Spazz",
+                "Crossed Out"
+            ],
+            "laws": [
+                "Songs focus on speed and brevity, with some lasting under twenty seconds",
+                "Constant tempo changes alternate blast beat sections with slow, heavy breakdowns",
+                "Production and packaging are raw, underproduced and DIY in practice",
+                "Lyrics are usually socio-politically charged and iconoclastic, rooted in punk rather than metal"
+            ],
+            "legacy": true,
+            "name": "Powerviolence",
+            "parents": [
+                "hardcore-punk",
+                "thrashcore"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Noisegrind, also called grindnoise, is a microgenre documented in the grindcore literature and on Wikipedia as a combination of grindcore and harsh noise. It emerged in the late 1980s alongside noisecore, with acts including Fear of God, Sore Throat and Anal Cunt, and remained more closely rooted in grindcore than noisecore.",
+            "id": "noisegrind",
+            "keywords": [
+                "grindcore",
+                "harsh noise",
+                "noisecore",
+                "blast beats",
+                "Fear of God",
+                "Anal Cunt",
+                "Sete Star Sept",
+                "Full of Hell"
+            ],
+            "laws": [
+                "Tracks are ultra short, often built as brief blasts rather than conventional songs",
+                "Relentless blast beats are buried under walls of feedback and harsh noise",
+                "Conventional riffing, melody and song structure are reduced or abandoned in favor of texture and abrasion",
+                "Vocals are mangled, screamed or growled and often function as noise rather than intelligible lyrics"
+            ],
+            "legacy": true,
+            "name": "Noisegrind",
+            "parents": [
+                "grindcore"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Cybergrind, also known as electrogrind, is a 21st century offshoot of grindcore that incorporates electronic music elements such as sampling and programmed drums. Early and notable acts include Agoraphobic Nosebleed, Gigantic Brain, The Berzerker and Genghis Tron, building on The Locust, Enemy Soil and industrial metal.",
+            "id": "cybergrind",
+            "keywords": [
+                "electrogrind",
+                "grindcore",
+                "electronic",
+                "drum machine",
+                "sampling",
+                "Agoraphobic Nosebleed",
+                "The Berzerker",
+                "Genghis Tron"
+            ],
+            "laws": [
+                "Drums are programmed with drum machines, often at speeds beyond live drumming",
+                "Synthesizers, samples and electronic production are structural, not decorative",
+                "Songs retain grindcore brevity, blast beat intensity and harsh vocals",
+                "Some acts use distorted gabber style kick drums and other electronic dance music elements"
+            ],
+            "legacy": true,
+            "name": "Cybergrind",
+            "parents": [
+                "grindcore"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Rap rock is a fusion genre that developed in the early to mid 1980s in the United States when hip hop DJs used rock records and rappers incorporated sampled and original rock instrumentation. AllMusic describes it as rock songs in which the vocals are rapped rather than sung, and it is the broader fusion of which rap metal is the heavier, metal leaning branch.",
+            "id": "rap-rock",
+            "keywords": [
+                "hip hop",
+                "rock",
+                "rap metal",
+                "rapcore",
+                "Run-DMC",
+                "Beastie Boys",
+                "Rage Against the Machine",
+                "turntablism"
+            ],
+            "laws": [
+                "Rapped vocals are delivered over live or sampled rock instrumentation",
+                "Rhythms are rooted in hip hop, with more funk influence than typical hard rock",
+                "Turntablism, sampling and beat based production sit alongside guitar, bass and drums",
+                "Hip hop elements are integrated and organic, unlike rap metal with its big lurching beats and heavy metal riffs"
+            ],
+            "legacy": true,
+            "name": "Rap Rock",
+            "parents": [
+                "hip-hop",
+                "rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Moombahton is an electronic dance genre created by Dave Nada in Washington, D.C. in 2009, when he slowed a Dutch house record from 128 BPM to 108 BPM for a reggaeton crowd. It fuses house and electro house production with the dembow rhythm and tempo of reggaeton.",
+            "id": "moombahton",
+            "keywords": [
+                "dave nada",
+                "dembow",
+                "dutch house",
+                "108 bpm",
+                "washington dc",
+                "global bass",
+                "moombahcore"
+            ],
+            "laws": [
+                "Tempo typically 100 to 110 BPM, slower than house and faster than most reggaeton",
+                "Dembow rhythm underpins the drums, with a two step pulse and quick drum fills",
+                "Thick, spread out basslines with dramatic builds and drops borrowed from electro house",
+                "Dutch house style synth leads, sirens and rave stabs over Latin percussion"
+            ],
+            "legacy": true,
+            "name": "Moombahton",
+            "parents": [
+                "house",
+                "reggaeton"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Kuduro is a fast electronic dance music and dance style from Luanda, Angola, formed in the late 1980s and early 1990s in the musseques during the civil war. It combines African percussion and Angolan semba with house, techno, soca and zouk influences.",
+            "id": "kuduro",
+            "keywords": [
+                "angola",
+                "luanda",
+                "tony amado",
+                "buraka som sistema",
+                "batida",
+                "portuguese",
+                "animador"
+            ],
+            "laws": [
+                "Fast four on the floor beat, early tracks around 128 to 135 BPM and later productions near 140 BPM",
+                "Loop based, raw and often lo fi production built on drum machines and samplers",
+                "Vocals are shouted, chanted or rapped, usually in Portuguese and Luanda slang, led by an animador MC",
+                "Syncopated percussion layers drawn from semba and Caribbean carnival rhythms"
+            ],
+            "legacy": true,
+            "name": "Kuduro",
+            "parents": [
+                "electronic"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Baile funk, also called funk carioca, is a Brazilian dance genre from Rio de Janeiro that grew out of the baile parties of the favelas in the 1980s. Local DJs and MCs adapted imported Miami bass and freestyle records into a Portuguese language style, crystallized by DJ Marlboro's 1989 album Funk Brasil.",
+            "id": "baile-funk",
+            "keywords": [
+                "funk carioca",
+                "brazilian funk",
+                "rio de janeiro",
+                "tamborzao",
+                "dj marlboro",
+                "favela",
+                "volt mix",
+                "150 bpm"
+            ],
+            "laws": [
+                "Classic tempo around 126 to 136 BPM, with a later 150 BPM variant",
+                "The tamborzao beat, a syncopated pattern of sampled atabaque hand drums and dry snares, replaced Miami bass loops from the late 1990s",
+                "Booming Roland TR 808 sub bass inherited from Miami bass",
+                "Sample collage production (montagem) with chopped vocals, brass and whistle stabs, and rapped or chanted Portuguese MC vocals"
+            ],
+            "legacy": true,
+            "name": "Baile Funk",
+            "parents": [
+                "miami-bass"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Afro house is a house subgenre that developed in South Africa from the late 1990s and 2000s, fusing imported deep and soulful house with kwaito rhythms and African percussion and vocal traditions. It later spread through the African diaspora and European club scenes, with Black Coffee among its best known artists.",
+            "id": "afro-house",
+            "keywords": [
+                "south africa",
+                "black coffee",
+                "kwaito",
+                "polyrhythm",
+                "zulu vocals",
+                "percussion led"
+            ],
+            "laws": [
+                "Steady four on the floor kick at roughly 115 to 125 BPM",
+                "Layered polyrhythmic African percussion, including congas, shakers, djembes and log drums, acts as the lead element",
+                "Vocals and chants often in African languages such as Zulu and Xhosa, frequently in call and response form",
+                "Long, slowly evolving arrangements with deep rolling basslines and few abrupt drops"
+            ],
+            "legacy": true,
+            "name": "Afro House",
+            "parents": [
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Gqom is a South African electronic dance genre and house subgenre that emerged from Durban in the early 2010s, pioneered by producers including Rudeboyz, DJ Lag and Distruction Boyz. Its name is an isiZulu onomatopoeia for the sound of a drum hit.",
+            "id": "gqom",
+            "keywords": [
+                "durban",
+                "dj lag",
+                "rudeboyz",
+                "distruction boyz",
+                "broken beat",
+                "3 step",
+                "sgubhu",
+                "south africa"
+            ],
+            "laws": [
+                "Broken beat kick patterns, often grouped in threes (3 step), instead of house four on the floor",
+                "Minimal, raw and repetitive arrangements with heavy bass and long stretches of space",
+                "Dark, hypnotic atmosphere built from droning synths, tom rolls and cavernous reverbed drums around 120 to 130 BPM",
+                "Sampled Zulu chants and vocal fragments used as hooks in place of melody"
+            ],
+            "legacy": true,
+            "name": "Gqom",
+            "parents": [
+                "house",
+                "kwaito"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Baltimore club is a dance genre from Baltimore, Maryland, formed in the early 1990s as a fusion of house and breakbeat, with hip hop and Miami bass influences. It later spawned the Jersey club and Philly club styles.",
+            "id": "baltimore-club",
+            "keywords": [
+                "bmore club",
+                "baltimore",
+                "unruly records",
+                "think break",
+                "130 bpm",
+                "call and response"
+            ],
+            "laws": [
+                "Tempo around 130 BPM with an 8/4 beat structure",
+                "Built on chopped funk breakbeats, above all the Think break from Lyn Collins and the Sing Sing break",
+                "Repetitive looped and stuttering vocal snippets, often shouted call and response chants",
+                "Heavy 808 kick patterns with minimal melody and raw, sample heavy production"
+            ],
+            "legacy": true,
+            "name": "Baltimore Club",
+            "parents": [
+                "house",
+                "breakbeat"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Jersey club, originally called Brick City club, is a club music style from Newark, New Jersey, developed in the late 1990s and early 2000s by DJ Tameil, Tim Dolla and the Brick Bandits crew. It grew directly out of Baltimore club records brought north by New Jersey DJs.",
+            "id": "jersey-club",
+            "keywords": [
+                "brick city club",
+                "newark",
+                "dj tameil",
+                "brick bandits",
+                "bed squeak",
+                "triplet kick"
+            ],
+            "laws": [
+                "Fast, bouncy groove at roughly 130 to 140 BPM",
+                "Shuffled triplet kick patterns, including the signature five kick pattern, over sampled breakbeats such as the Think break",
+                "Staccato chopped samples, often remixing rap and R and B tracks, plus signature sounds such as the bed squeak sample",
+                "Harder kicks and more extensively chopped vocals than its Baltimore parent"
+            ],
+            "legacy": true,
+            "name": "Jersey Club",
+            "parents": [
+                "baltimore-club",
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Ghetto house, also called booty house, is a raw Chicago house style released mainly on the Dance Mania label in the 1990s by producers from the South and West sides, including DJ Funk, DJ Deeon and DJ Milton. It is the direct ancestor of Chicago juke and footwork.",
+            "id": "ghetto-house",
+            "keywords": [
+                "booty house",
+                "dance mania",
+                "dj deeon",
+                "dj funk",
+                "chicago",
+                "140 bpm"
+            ],
+            "laws": [
+                "Stripped down four on the floor tracks built on Roland 808 and 909 drum machines",
+                "Tempos pushed to around 140 BPM and beyond, faster than other Chicago house of the period",
+                "Explicit, repetitive chanted vocal loops and call and response hooks with minimal instrumentation",
+                "Cheap, raw production issued largely through one label, Dance Mania"
+            ],
+            "legacy": true,
+            "name": "Ghetto House",
+            "parents": [
+                "chicago-house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Footwork, also called juke or Chicago juke, is a Chicago electronic dance genre derived from ghetto house in the late 1990s, pioneered by RP Boo, DJ Rashad and DJ Clent. It was made for the fast footwork battle dance of the same name and spread internationally through labels such as Planet Mu and Teklife.",
+            "id": "chicago-footwork",
+            "keywords": [
+                "juke",
+                "chicago juke",
+                "rp boo",
+                "dj rashad",
+                "teklife",
+                "160 bpm",
+                "battle dance"
+            ],
+            "laws": [
+                "Tracks run around 160 BPM, roughly double time against halftime feeling bass",
+                "Heavily syncopated, offbeat drum machine patterns with stuttering kicks and claps",
+                "Cut up and repeated samples from rap, pop and soul records twisted into rhythmic shapes",
+                "Pumping sub bass lines with sparse, abstract arrangements built for dance battles"
+            ],
+            "legacy": true,
+            "name": "Chicago Footwork",
+            "parents": [
+                "ghetto-house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Tribal guarachero, also called tribal or 3ball, is a Mexican electronic dance genre that developed in Mexico City in the early 2000s and broke through from Monterrey with the group 3Ball MTY. It fuses club music with cumbia and regional Mexican rhythms, and is associated with the Mexican pointy boots dance scene.",
+            "id": "tribal-guarachero",
+            "keywords": [
+                "3ball",
+                "tribal",
+                "3ballmty",
+                "monterrey",
+                "mexico",
+                "pointy boots",
+                "cumbia"
+            ],
+            "laws": [
+                "Cascading triplet percussion patterns over a 4/4 club beat, commonly around 125 to 135 BPM",
+                "Afro Cuban and Latin percussion, congas, cowbells and guacharaca, layered with Latin synths",
+                "Prehispanic coded samples such as flutes, ocarinas and chanted vocal loops",
+                "Cumbia basslines and regional Mexican elements mixed with techno and electro house production"
+            ],
+            "legacy": true,
+            "name": "Tribal Guarachero",
+            "parents": [
+                "tribal-house",
+                "latin"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Raptor house, also known as changa tuki, is a dance music genre from the barrios of Caracas, Venezuela, created in the late 1990s and early 2000s by DJ Babatr and the Raptor Crew. It is widely considered the first electronic music genre to come out of Venezuela, built for daytime matinee parties powered by miniteca sound systems.",
+            "id": "raptor-house",
+            "keywords": [
+                "changa tuki",
+                "dj babatr",
+                "caracas",
+                "venezuela",
+                "miniteca",
+                "matinee",
+                "tuki"
+            ],
+            "laws": [
+                "Fast tempos, roughly 130 to 150 BPM, on a four on the floor kick",
+                "A tropical Latin reinterpretation of European house and techno, with tribal house speed and percussion",
+                "Chopped samples from 1990s radio, sirens, vocal stabs and simple hard synth riffs",
+                "Afro Caribbean rhythmic flow with salsa and merengue traces over raw, CD R era production"
+            ],
+            "legacy": true,
+            "name": "Raptor House",
+            "parents": [
+                "house",
+                "tribal-house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Bubbling is a Dutch Caribbean club genre created in the Netherlands in 1988, when Curacao born DJ Moortje accidentally played a dancehall record at 45 RPM instead of 33 RPM. Its produced descendant, bubbling house, was built by teenage producers in The Hague and Rotterdam in the 2000s and fed directly into Dutch house.",
+            "id": "bubbling",
+            "keywords": [
+                "dj moortje",
+                "bubbling house",
+                "netherlands",
+                "de schuurman",
+                "shaun d",
+                "dutch caribbean",
+                "sped up dancehall"
+            ],
+            "laws": [
+                "Dancehall riddims sped up well beyond their original tempo, reaching roughly 140 to 150 BPM",
+                "Pitch shifted, chipmunked vocal chatter and sped up breakbeats in the original 1990s form",
+                "Bubbling house form mixes dancehall riddims with house kicks, crudely chopped samples and large drum fills building to drops",
+                "Rooted in the Surinamese and Antillean diaspora communities of Rotterdam, Amsterdam and The Hague"
+            ],
+            "legacy": true,
+            "name": "Bubbling",
+            "parents": [
+                "dancehall",
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Ghettotech is Detroit's own club genre, formed in the mid 1990s by DJ Assault, Mr. De', DJ Godfather and Disco D out of fast radio mix show culture. It fuses Detroit techno and electro with Miami bass and Chicago ghetto house, and soundtracks the Detroit jit dance.",
+            "id": "ghettotech",
+            "keywords": [
+                "detroit",
+                "dj assault",
+                "dj godfather",
+                "electrofunk records",
+                "databass",
+                "jit",
+                "booty music"
+            ],
+            "laws": [
+                "Fast four on the floor tempos around 145 to 160 BPM",
+                "Electro basslines and Miami bass 808 low end under dry kicks, hard claps and keyboard stabs",
+                "Chopped rap phrases and explicit call and response chants used as percussion",
+                "Lean arrangements built for fast DJ cutting and jit dance cues"
+            ],
+            "legacy": true,
+            "name": "Ghettotech",
+            "parents": [
+                "electro",
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Hardbass is a Russian subgenre of pumping house that originated in Saint Petersburg in the late 1990s, when local DJs sped up pumping house toward and beyond 150 BPM. It spread across Eastern Europe and became internationally known through viral street dancing videos by acts such as Hard Bass School and XS Project.",
+            "id": "hardbass",
+            "keywords": [
+                "russia",
+                "saint petersburg",
+                "pumping house",
+                "donk",
+                "hard bass school",
+                "xs project",
+                "kolbasa"
+            ],
+            "laws": [
+                "Fast tempo, usually 150 to 175 BPM, on a four on the floor beat",
+                "Signature offbeat metallic bassline known as the donk or bamboo bass, first synthesized by Klubbheads in 1997",
+                "Distorted sounds, heavy kicks and simple rave synth leads and whistles",
+                "Occasional shouted chants or rapping, often in Russian"
+            ],
+            "legacy": true,
+            "name": "Hardbass",
+            "parents": [
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Donk, also known as Scouse house or UK bounce, is a style of UK hard house from North West England, associated with Liverpool, Wigan, Bolton, Blackburn and Burnley. It is named after its signature offbeat bass sound and was popularized nationally by the Blackout Crew's 2008 track Put a Donk on It.",
+            "id": "donk",
+            "keywords": [
+                "scouse house",
+                "uk bounce",
+                "hard bounce",
+                "blackout crew",
+                "wigan pier",
+                "north west england",
+                "offbeat bass"
+            ],
+            "laws": [
+                "Defining offbeat bassline built from a short, hollow pipe sample known as the donk",
+                "Fast, upbeat tempos around 150 BPM",
+                "Energetic hard house structure with trance style chords, euphoric breakdowns and sped up vocal hooks",
+                "Rapid fire MC performances are central to the North West scene form"
+            ],
+            "legacy": true,
+            "name": "Donk",
+            "parents": [
+                "house"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Azonto is a Ghanaian dance music genre and dance from Accra that emerged around 2010 out of the hiplife scene and became a global viral phenomenon in 2011 and 2012. Artists including Sarkodie, Fuse ODG and Gasmilla carried it into UK and international club culture, and it is documented as a subgenre within the Afrobeats umbrella.",
+            "id": "azonto",
+            "keywords": [
+                "ghana",
+                "accra",
+                "hiplife",
+                "sarkodie",
+                "fuse odg",
+                "afrobeats",
+                "dance craze"
+            ],
+            "laws": [
+                "Bright, syncopated 4/4 grooves around 105 to 130 BPM with crisp handclaps and bouncing kick patterns",
+                "Pulsing synthesizer basslines and short melodic synth or bell riffs with minimal chord movement",
+                "Vocals blending Twi, Ga and Ghanaian Pidgin with English, using call and response hooks",
+                "Music built for a mimetic dance that acts out everyday activities, with tracks and choreography designed together"
+            ],
+            "legacy": true,
+            "name": "Azonto",
+            "parents": [
+                "pop",
+                "hip-hop"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Shatta is a Martinican dancehall subgenre born in the Volga Plage district of Fort de France in the early 2010s, pioneered by PSK Shatta and Danthology. It crossed into French and international club culture in the 2020s through artists such as Maureen and Kalash, and its faster fusion with Dominican bouyon is called shatta bouyon.",
+            "id": "shatta",
+            "keywords": [
+                "martinique",
+                "fort de france",
+                "creole",
+                "maureen",
+                "kalash",
+                "shatta bouyon",
+                "french antilles",
+                "riddim"
+            ],
+            "laws": [
+                "Slow, heavy tempo around 90 to 110 BPM, in line with Jamaican dancehall",
+                "Minimal production with deep bass and dry percussion and, characteristically, little or no kick drum",
+                "Short, hard riddims built for sound systems, clubs and social media dance clips",
+                "Vocals mainly in Martinican Creole, with English, Jamaican patois and some French"
+            ],
+            "legacy": true,
+            "name": "Shatta",
+            "parents": [
+                "dancehall"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Benga is a Kenyan popular guitar style that emerged among Luo musicians in western Kenya and Nairobi from the late 1940s to the 1960s. It became the defining sound of Kenya from the 1960s to the 1980s and spread across ethnic communities.",
+            "id": "benga",
+            "keywords": [
+                "kenya",
+                "luo",
+                "nyatiti",
+                "guitar",
+                "nairobi",
+                "dance"
+            ],
+            "laws": [
+                "Fast fingerpicked electric guitar lines imitate the Luo nyatiti lyre and orutu fiddle",
+                "Interlocking lead and rhythm guitars over an active, melodic bass line",
+                "Brisk dance tempo with a steady percussion and hi-hat pulse",
+                "Verses sung in Dholuo, Swahili or other Kenyan languages, often carrying social commentary and praise"
+            ],
+            "legacy": true,
+            "name": "Benga",
+            "parents": [
+                "folk",
+                "congolese-rumba"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Taarab is a sung poetry genre of the Swahili coast, centred on Zanzibar and extending along the Tanzanian and Kenyan coasts. It blends African, Arab, Persian and Indian musical elements and is performed mainly at weddings and community celebrations.",
+            "id": "taarab",
+            "keywords": [
+                "swahili",
+                "zanzibar",
+                "coast",
+                "oud",
+                "qanun",
+                "poetry",
+                "wedding"
+            ],
+            "laws": [
+                "Swahili poetic lyrics, often metaphorical, on love and social life",
+                "Ensembles ranging from small groups to orchestras with oud, qanun, violin and accordion",
+                "Darbuka, frame drum and other percussion carrying coastal rhythmic patterns",
+                "Lead singer with chorus call and response as a standard performance device"
+            ],
+            "legacy": true,
+            "name": "Taarab",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Muziki wa dansi, also called dansi, Swahili jazz or Tanzanian rumba, is a Tanzanian dance band genre that developed in Dar es Salaam from the 1930s. Derived from Congolese soukous and rumba, it dominated Tanzanian clubs and radio through the 1960s to the 1980s, often through state sponsored bands.",
+            "id": "muziki-wa-dansi",
+            "keywords": [
+                "tanzania",
+                "dansi",
+                "dar-es-salaam",
+                "swahili-jazz",
+                "mtindo",
+                "orchestra"
+            ],
+            "laws": [
+                "Large dance orchestras with interlocking electric guitars, bass, drums and often brass",
+                "Harmonised vocals sung mainly in Swahili",
+                "Each band cultivates a signature mtindo, a distinctive style tied to a specific dance",
+                "Long form guitar based arrangements built for dancing audiences"
+            ],
+            "legacy": true,
+            "name": "Muziki wa Dansi",
+            "parents": [
+                "soukous"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Bongo Flava is a Tanzanian popular genre developed in Dar es Salaam in the 1990s from American hip hop and Tanzanian styles including taarab and dansi. It became the best selling musical genre in East Africa and the dominant Tanzanian youth music.",
+            "id": "bongo-flava",
+            "keywords": [
+                "tanzania",
+                "dar-es-salaam",
+                "swahili",
+                "hip-hop",
+                "pop"
+            ],
+            "laws": [
+                "Swahili or English lyrics over hip hop, R&B and dancehall derived beats",
+                "Heavy synth riffs and melodic sung choruses alongside rap verses",
+                "Local source material from taarab, dansi and Tanzanian pop woven into production",
+                "Lyrics commonly address poverty, corruption, love and everyday urban life"
+            ],
+            "legacy": true,
+            "name": "Bongo Flava",
+            "parents": [
+                "hip-hop",
+                "pop"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Singeli is a Tanzanian electronic dance genre that originated in the Tandale area of Dar es Salaam in the mid 2000s and spread across Tanzania and the Great Lakes region from the late 2010s. It grew out of all night vigodoro parties where MCs performed over sped up taarab and related local styles.",
+            "id": "singeli",
+            "keywords": [
+                "tanzania",
+                "dar-es-salaam",
+                "electronic",
+                "mc",
+                "fast-tempo",
+                "tandale"
+            ],
+            "laws": [
+                "Extreme tempos, commonly documented at 200 to 300 beats per minute",
+                "Looped and sped up rhythms and melodies sampled from taarab, mchiriku and dansi",
+                "Fast paced Swahili MC delivery, often satirical commentary on city life",
+                "Raw low cost digital production built on synthesizer and drum machine patterns"
+            ],
+            "legacy": true,
+            "name": "Singeli",
+            "parents": [
+                "electronic",
+                "taarab"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Tizita is an Ethiopian and Eritrean song genre named after the tizita qenet, one of the pentatonic modes of Amhara secular music. Tizita songs are widely documented as a popular genre centred on memory, longing and nostalgia, and were introduced as a ballad form by azmari performers.",
+            "id": "tizita",
+            "keywords": [
+                "ethiopia",
+                "eritrea",
+                "amhara",
+                "qenet",
+                "pentatonic",
+                "nostalgia",
+                "ballad"
+            ],
+            "laws": [
+                "Built on the tizita pentatonic mode in its major and minor forms",
+                "Slow, emotionally direct songs of memory, longing and lost love",
+                "Traditionally performed with krar lyre or masenqo fiddle accompaniment",
+                "A core repertoire source for later Ethiopian popular music and Ethio-jazz"
+            ],
+            "legacy": true,
+            "name": "Tizita",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Shashmaqam is the classical cyclic genre of Uzbek and Tajik musical heritage, formed in 18th century Bukhara from the older twelve maqom system. It comprises six maqoms, Buzruk, Rost, Navo, Dugoh, Segoh and Iroq, totalling more than 250 instrumental and vocal compositions, and was inscribed by UNESCO in 2008.",
+            "id": "shashmaqam",
+            "keywords": [
+                "uzbekistan",
+                "tajikistan",
+                "bukhara",
+                "maqom",
+                "classical",
+                "tanbur",
+                "unesco"
+            ],
+            "laws": [
+                "Each maqom is a suite with an instrumental Mushkilot section and a vocal Nasr section",
+                "Vocal texts drawn from classical Persian and Turkic poetry on love, philosophy and religion",
+                "Tanbur lute tuning provides the tonal basis, with doira frame drum marking rhythmic cycles called usul",
+                "Transmission is master to student through oral teaching, now also through conservatories and ensembles"
+            ],
+            "legacy": true,
+            "name": "Shashmaqam",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Mugham is the classical modal art of Azerbaijan, wedding classical poetry with musical improvisation in specific local modes. UNESCO proclaimed it a Masterpiece of the Oral and Intangible Heritage of Humanity in 2003 and inscribed it on the Representative List in 2008.",
+            "id": "azerbaijani-mugham",
+            "keywords": [
+                "azerbaijan",
+                "mugham",
+                "modal",
+                "improvisation",
+                "dastgah",
+                "tar",
+                "unesco"
+            ],
+            "laws": [
+                "Improvisation within named modal systems including Rast, Shur, Segah and Chahargah",
+                "Large form dastgah performances unfold through rising intensity and pitch toward a climax",
+                "Classic trio format of khananda singer with gaval, tar lute and kamancha fiddle",
+                "Sung texts drawn mainly from ghazals and other classical Azerbaijani poetry"
+            ],
+            "legacy": true,
+            "name": "Azerbaijani Mugham",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Kuy, also spelled kui, is a Kazakh instrumental composition tradition performed most often on the two stringed dombra lute, and also on qobyz, syrnai and other traditional instruments. The Kazakh traditional art of Dombra Kuy was inscribed by UNESCO in 2014, with named folk and authored compositions transmitted by memory across generations.",
+            "id": "kazakh-kuy",
+            "keywords": [
+                "kazakhstan",
+                "dombra",
+                "instrumental",
+                "tokpe",
+                "shertpe",
+                "unesco"
+            ],
+            "laws": [
+                "Short solo instrumental compositions that evoke a person, event, animal, landscape or state of mind",
+                "Performers traditionally introduce a kuy with the story or legend behind it",
+                "Two main regional schools, vigorous western tokpe and lyrical eastern and southern shertpe",
+                "Repertoire learned by heart and passed from master performers without written notation"
+            ],
+            "legacy": true,
+            "name": "Kazakh Kuy",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Joik, also spelled yoik, is a traditional song form of the Sami people of Sapmi across northern Norway, Sweden, Finland and Russia. Music researchers describe it as one of the oldest continuous musical traditions in Europe, and each joik is meant to evoke a specific person, animal or place rather than describe it.",
+            "id": "joik",
+            "keywords": [
+                "sami",
+                "sapmi",
+                "norway",
+                "sweden",
+                "finland",
+                "vocal",
+                "pentatonic"
+            ],
+            "laws": [
+                "Traditionally sung a cappella with short lyrics or no lyrics, using vocables",
+                "Mostly pentatonic or narrow range melodies with freedom to use any tones",
+                "Circular structure with no definite beginning, end or fixed form",
+                "Personal joiks function as a musical signature for their subject and are not sung by that person"
+            ],
+            "legacy": true,
+            "name": "Joik",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Bygdedans is the oldest and most distinctive family of Norwegian regional dance music, with tune types including gangar, springar and halling. Its accompanying music is regarded as among the oldest living musical traditions in Norway and correlates closely with the regions of the Hardanger fiddle.",
+            "id": "bygdedans",
+            "keywords": [
+                "norway",
+                "hardanger-fiddle",
+                "gangar",
+                "springar",
+                "halling",
+                "dance"
+            ],
+            "laws": [
+                "Dance tune families defined by meter, gangar and halling in duple time and springar in triple time",
+                "Asymmetric beat lengths within triple time tunes vary by valley and local dialect",
+                "Solo fiddle or Hardanger fiddle with sympathetic strings as the core accompaniment",
+                "Tunes follow a three part dance sequence of figuring, free dancing and closed hold sections"
+            ],
+            "legacy": true,
+            "name": "Bygdedans",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Polska is a family of music and dance forms shared across the Nordic countries and central to Swedish folk music since the 17th century. In Sweden the polska music tradition is continuous, passed down through families and neighbourhoods with hundreds of regional variants.",
+            "id": "polska",
+            "keywords": [
+                "sweden",
+                "nordic",
+                "fiddle",
+                "triple-time",
+                "dance",
+                "dalarna"
+            ],
+            "laws": [
+                "Partner dance music almost always in 3/4 time, distinct from the later 2/4 polka",
+                "Uneven beat placement gives the characteristic lilt, varying by region such as Dalarna",
+                "Three documented tune styles, sixteenth note, eighth note and triplet polskas",
+                "Typical tunes built from two repeated eight measure phrases led by fiddle or nyckelharpa"
+            ],
+            "legacy": true,
+            "name": "Polska",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Wangga is a genre of public dance song from the Daly region of northwest Australia, documented in a dedicated scholarly monograph and a corpus of some 150 song texts. Songs are received by songmen in dreams from ancestral ghosts and are performed at mortuary rag burning and circumcision ceremonies.",
+            "id": "wangga",
+            "keywords": [
+                "aboriginal",
+                "australia",
+                "daly-region",
+                "northern-territory",
+                "didjeridu",
+                "ceremony"
+            ],
+            "laws": [
+                "Performed by two or more male singers with clapsticks and a single didjeridu player",
+                "Vocal sections typically begin on an extremely high note and descend stepwise",
+                "Repertories are owned by specific songmen and patrilineal groups and tied to their country",
+                "Defined rhythmic modes link musical form directly to the accompanying dance"
+            ],
+            "legacy": true,
+            "name": "Wangga",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Kun-borrk, also called manyardi in Mawng and Iwaidja, is the main public dance song genre of western Arnhem Land in northern Australia. It is documented as a named genre in reference accounts of Arnhem Land music, with songs named after animals, plants and spirits of the singer's country.",
+            "id": "kun-borrk",
+            "keywords": [
+                "aboriginal",
+                "australia",
+                "arnhem-land",
+                "manyardi",
+                "didjeridu",
+                "dance-song"
+            ],
+            "laws": [
+                "Individually owned songs accompanied by didjeridu and clapsticks with public ceremonial dance",
+                "Lyrics use actual words, unlike neighbouring styles built on vocables alone",
+                "Songs follow fixed entry and exit conventions for didjeridu, clapsticks and voice",
+                "Sparse, haiku like poetic texts, often on human emotion and everyday life as well as ancestral spirits"
+            ],
+            "legacy": true,
+            "name": "Kun-borrk",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Manikay are the clan songs of the Yolngu people of northeast Arnhem Land, documented by ethnomusicologists since the 1950s as a sacred song tradition for public ceremonies. Each manikay series records relationships between people, country and ancestors, and its formal structure sets the order of actions in a ceremony.",
+            "id": "manikay",
+            "keywords": [
+                "aboriginal",
+                "australia",
+                "yolngu",
+                "arnhem-land",
+                "clan-song",
+                "ceremony"
+            ],
+            "laws": [
+                "Song series performed with bilma clapsticks and yidaki didjeridu",
+                "Texts encode clan history, ancestral lineages and ownership of hereditary homelands",
+                "Repertoire is continually updated, absorbing contemporary events and popular culture",
+                "Manikay names the song component of ceremony, with bunggul naming the paired dance"
+            ],
+            "legacy": true,
+            "name": "Manikay",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Kapa haka is the Maori performing art genre of group action songs and dances, documented in Te Ara, the Encyclopedia of New Zealand, and performed competitively at the national Te Matatini festival. Its modern form developed from the 1860s concert groups and combines Maori and European musical principles.",
+            "id": "kapa-haka",
+            "keywords": [
+                "maori",
+                "new-zealand",
+                "aotearoa",
+                "haka",
+                "waiata",
+                "te-matatini"
+            ],
+            "laws": [
+                "A performance is a suite of set item types including whakaeke entrance, waiata a-ringa action songs, haka, poi and whakawatea closing",
+                "Music is primarily vocal, with most items in European style harmony and guitar accompaniment",
+                "All song poetry is in te reo Maori and new material is continually composed",
+                "Body percussion, foot stamping, poi sounds and putatara conch are the only traditional accompaniment beyond guitar"
+            ],
+            "legacy": true,
+            "name": "Kapa Haka",
+            "parents": [
+                "folk"
+            ],
+            "status": "established"
         }
     ],
     "roots": [
