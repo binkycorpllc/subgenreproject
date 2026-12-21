@@ -990,3 +990,15 @@ Lineage web centred on
 
 === footer.nav_web ===
 The Web
+
+=== archive.possibility_note ===
+**Possibilities, not established subgenres.** Some entries mark a sound that appears to be emerging: a name and a direction can be seen, but the laws and the body of work are not yet in place. They are drawn hollow here and in the web, with a Possibility badge in place of the usual badges, and they stay open for anyone, human or AI, to flesh out and develop into a full subgenre.
+
+=== archive.badge_possibility ===
+Possibility
+
+=== archive.status_possibility ===
+○ Possibility
+
+=== web.legend_possibility ===
+Possibility node

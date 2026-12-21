@@ -32392,6 +32392,75 @@
     "reggae": "fused",
     "slack-key-guitar": "fused"
    }
+  },
+  {
+   "id": "organic-house",
+   "name": "Organic House",
+   "parents": [
+    "deep-house",
+    "afro-house"
+   ],
+   "status": "established",
+   "featured": false,
+   "concept": "A house music subgenre codified as a retail and chart category by Beatport in 2020, built from deep house slowed toward a meditative pulse and dressed in acoustic, hand-played and earth-derived sound: hand percussion, wooden and clay instruments, field recordings, breath and chant. Where deep house is urban and synthetic, organic house treats the natural world as its sample library and its subject at once.",
+   "laws": [
+    "Tempo settles low for house music, typically around 110 to 118 BPM, favouring sway over drive",
+    "Percussion is acoustic and hand-played in feel: shakers, hand drums, wooden hits, found natural sounds",
+    "Melodic material draws on acoustic instruments and modal, folk-inflected lines rather than synth stabs",
+    "Nature is content, not decoration: birdsong, water, wind and earth sounds carry musical roles",
+    "Arrangements breathe and unfold gradually, closer to a walk than a drop"
+   ],
+   "keywords": [
+    "beatport",
+    "downtempo house",
+    "acoustic percussion",
+    "nature sounds",
+    "meditative",
+    "afro house",
+    "melodic house",
+    "forest",
+    "earth"
+   ],
+   "legacy": true,
+   "parentRelations": {
+    "deep-house": "fused",
+    "afro-house": "fused"
+   }
+  },
+  {
+   "id": "forest-house",
+   "name": "Forest House",
+   "parents": [
+    "organic-house"
+   ],
+   "status": "possibility",
+   "featured": false,
+   "attribution": "emergent",
+   "concept": "A possibility, not yet a subgenre. Independent creators have begun making house music set entirely in the forest: four-on-the-floor at dance tempo, organic percussion, birdsong and canopy atmosphere, the woodland rendered as a place to move rather than a place to rest. The name is already in use descriptively in creators' own prompts, including Canopy Groove by the Suno creator regentnehru, the first work logged here. No one has constituted it: no laws have been stated, no catalogue has been gathered under the name. This node acknowledges the emergence and holds the place for whoever, human or AI, develops it into a subgenre, or for the moment it becomes clear it was only a mood. It is kin to Progressive Spa, the same biome at rest, by convergence rather than descent: the forest at dance tempo instead of spa tempo.",
+   "laws": [
+    "Candidate trait, observed not legislated: four-on-the-floor house groove around 118 to 122 BPM",
+    "Candidate trait: the forest is the whole world of the track, canopy, birdsong, earth and rain as musical material",
+    "Candidate trait: organic and tribal hand percussion over a deep house foundation",
+    "Candidate trait: euphoric and sunlit in mood, blissful rather than meditative",
+    "Open question for whoever constitutes it: what separates it from organic house besides its single biome"
+   ],
+   "keywords": [
+    "forest",
+    "canopy",
+    "emergent",
+    "possibility",
+    "unclaimed",
+    "progressive spa",
+    "organic house",
+    "deep house",
+    "regentnehru",
+    "canopy groove",
+    "rainforest",
+    "woodland dance"
+   ],
+   "parentRelations": {
+    "organic-house": "derived"
+   }
   }
  ]
 }
