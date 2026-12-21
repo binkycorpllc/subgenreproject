@@ -72,6 +72,10 @@
                 "You never stop being able to dance to it: However brutal it gets, the pulse stays findable. The breakdown grooves, the growls land on the beat, and when the strings come back the floor refills instantly. If a passage only works standing still with your arms crossed, it is metal wearing a disco costume. Out."
             ],
             "name": "Deathmetal Disco",
+            "parentRelations": {
+                "death-metal": "fused",
+                "disco": "fused"
+            },
             "parents": [
                 "disco",
                 "death-metal"
@@ -209,6 +213,10 @@
                 "Specificity scales with cheese: The bigger the trope, the more specific the cheese. A generic lyric with a cheese name pasted in is not the genre; a fondue-consistency metaphor carried through three verses is."
             ],
             "name": "Cheesy Cheese",
+            "parentRelations": {
+                "novelty": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "novelty"
@@ -730,6 +738,11 @@
             ],
             "legacy": true,
             "name": "Acid Jazz",
+            "parentRelations": {
+                "funk": "fused",
+                "jazz": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "jazz",
                 "funk",
@@ -755,6 +768,10 @@
             ],
             "legacy": true,
             "name": "Acid Techno",
+            "parentRelations": {
+                "acid-house": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "techno",
                 "acid-house"
@@ -779,6 +796,10 @@
             ],
             "legacy": true,
             "name": "Afro-Cuban Jazz",
+            "parentRelations": {
+                "jazz": "fused",
+                "son-cubano": "fused"
+            },
             "parents": [
                 "son-cubano",
                 "jazz"
@@ -803,6 +824,12 @@
             ],
             "legacy": true,
             "name": "Afrobeat",
+            "parentRelations": {
+                "funk": "fused",
+                "highlife": "fused",
+                "jazz": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "highlife",
                 "funk",
@@ -830,6 +857,11 @@
             ],
             "legacy": true,
             "name": "Afrobeats",
+            "parentRelations": {
+                "afrobeat": "fused",
+                "highlife": "fused",
+                "hip-hop": "fused"
+            },
             "parents": [
                 "afrobeat",
                 "highlife",
@@ -855,6 +887,11 @@
             ],
             "legacy": true,
             "name": "Alt-Country",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "country": "fused",
+                "country-rock": "fused"
+            },
             "parents": [
                 "country",
                 "alternative-rock",
@@ -878,6 +915,9 @@
             ],
             "legacy": true,
             "name": "Alternative Hip Hop",
+            "parentRelations": {
+                "hip-hop": "reaction"
+            },
             "parents": [
                 "hip-hop"
             ],
@@ -901,6 +941,10 @@
             ],
             "legacy": true,
             "name": "Alternative Metal",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "metal",
                 "alternative-rock"
@@ -924,6 +968,10 @@
             ],
             "legacy": true,
             "name": "Alternative Pop",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "alternative-rock"
@@ -994,6 +1042,12 @@
             ],
             "legacy": true,
             "name": "Amapiano",
+            "parentRelations": {
+                "deep-house": "fused",
+                "gqom": "fused",
+                "jazz": "fused",
+                "kwaito": "fused"
+            },
             "parents": [
                 "kwaito",
                 "deep-house",
@@ -1020,6 +1074,10 @@
             ],
             "legacy": true,
             "name": "Ambient House",
+            "parentRelations": {
+                "ambient": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "ambient",
                 "house"
@@ -1044,6 +1102,10 @@
             ],
             "legacy": true,
             "name": "Ambient Techno",
+            "parentRelations": {
+                "ambient": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "ambient",
                 "techno"
@@ -1068,6 +1130,10 @@
             ],
             "legacy": true,
             "name": "American Folk Music Revival",
+            "parentRelations": {
+                "folk": "fused",
+                "traditional-folk": "fused"
+            },
             "parents": [
                 "traditional-folk",
                 "folk"
@@ -1091,6 +1157,11 @@
             ],
             "legacy": true,
             "name": "American Primitive Guitar",
+            "parentRelations": {
+                "contemporary-folk": "fused",
+                "country-blues": "fused",
+                "old-time-music": "fused"
+            },
             "parents": [
                 "contemporary-folk",
                 "old-time-music",
@@ -1115,6 +1186,11 @@
             ],
             "legacy": true,
             "name": "Americana",
+            "parentRelations": {
+                "country": "fused",
+                "folk": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "country",
                 "folk",
@@ -1141,6 +1217,9 @@
             ],
             "legacy": true,
             "name": "Anarcho-Punk",
+            "parentRelations": {
+                "punk-rock": "reaction"
+            },
             "parents": [
                 "punk-rock"
             ],
@@ -1164,6 +1243,11 @@
             ],
             "legacy": true,
             "name": "Anatolian Rock",
+            "parentRelations": {
+                "folk-rock": "fused",
+                "progressive-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "psychedelic-rock",
                 "progressive-rock",
@@ -1188,6 +1272,10 @@
             ],
             "legacy": true,
             "name": "Anti-Folk",
+            "parentRelations": {
+                "contemporary-folk": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "contemporary-folk",
                 "punk-rock"
@@ -1305,6 +1393,10 @@
             ],
             "legacy": true,
             "name": "Atmospheric Black Metal",
+            "parentRelations": {
+                "ambient": "fused",
+                "black-metal": "fused"
+            },
             "parents": [
                 "black-metal",
                 "ambient"
@@ -1352,6 +1444,11 @@
             ],
             "legacy": true,
             "name": "Avant-Garde Metal",
+            "parentRelations": {
+                "experimental": "fused",
+                "metal": "fused",
+                "progressive-rock": "fused"
+            },
             "parents": [
                 "metal",
                 "experimental",
@@ -1377,6 +1474,10 @@
             ],
             "legacy": true,
             "name": "Bachata",
+            "parentRelations": {
+                "bolero": "fused",
+                "son-cubano": "fused"
+            },
             "parents": [
                 "bolero",
                 "son-cubano"
@@ -1400,6 +1501,12 @@
             ],
             "legacy": true,
             "name": "Bakersfield Sound",
+            "parentRelations": {
+                "country": "fused",
+                "honky-tonk": "fused",
+                "rock-and-roll": "fused",
+                "rockabilly": "fused"
+            },
             "parents": [
                 "country",
                 "rock-and-roll",
@@ -1450,6 +1557,10 @@
             ],
             "legacy": true,
             "name": "Balkan Pop Folk",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "folk",
                 "pop"
@@ -1497,6 +1608,10 @@
             ],
             "legacy": true,
             "name": "Baroque Pop",
+            "parentRelations": {
+                "classical": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "classical"
@@ -1521,6 +1636,10 @@
             ],
             "legacy": true,
             "name": "Bassline",
+            "parentRelations": {
+                "house": "fused",
+                "uk-garage": "fused"
+            },
             "parents": [
                 "uk-garage",
                 "house"
@@ -1545,6 +1664,10 @@
             ],
             "legacy": true,
             "name": "Bebop",
+            "parentRelations": {
+                "kansas-city-jazz": "fused",
+                "swing": "fused"
+            },
             "parents": [
                 "swing",
                 "kansas-city-jazz"
@@ -1592,6 +1715,10 @@
             ],
             "legacy": true,
             "name": "Bhangra",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "folk",
                 "pop"
@@ -1661,6 +1788,10 @@
             ],
             "legacy": true,
             "name": "Black Metal",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "thrash-metal": "fused"
+            },
             "parents": [
                 "thrash-metal",
                 "hardcore-punk"
@@ -1684,6 +1815,10 @@
             ],
             "legacy": true,
             "name": "Blackened Death Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "death-metal": "fused"
+            },
             "parents": [
                 "black-metal",
                 "death-metal"
@@ -1707,6 +1842,10 @@
             ],
             "legacy": true,
             "name": "Blackened Thrash Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "thrash-metal": "fused"
+            },
             "parents": [
                 "thrash-metal",
                 "black-metal"
@@ -1730,6 +1869,11 @@
             ],
             "legacy": true,
             "name": "Blackgaze",
+            "parentRelations": {
+                "atmospheric-black-metal": "fused",
+                "post-metal": "fused",
+                "shoegaze": "fused"
+            },
             "parents": [
                 "atmospheric-black-metal",
                 "shoegaze",
@@ -1755,6 +1899,11 @@
             ],
             "legacy": true,
             "name": "Bluegrass",
+            "parentRelations": {
+                "country": "fused",
+                "folk": "fused",
+                "old-time-music": "fused"
+            },
             "parents": [
                 "country",
                 "folk",
@@ -1781,6 +1930,10 @@
             ],
             "legacy": true,
             "name": "Blues Rock",
+            "parentRelations": {
+                "blues": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "rock",
                 "blues"
@@ -1828,6 +1981,10 @@
             ],
             "legacy": true,
             "name": "Boogaloo",
+            "parentRelations": {
+                "latin": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "latin",
                 "soul"
@@ -1851,6 +2008,10 @@
             ],
             "legacy": true,
             "name": "Boogie",
+            "parentRelations": {
+                "funk": "fused",
+                "post-disco": "fused"
+            },
             "parents": [
                 "post-disco",
                 "funk"
@@ -1919,6 +2080,10 @@
             ],
             "legacy": true,
             "name": "Bossa Nova",
+            "parentRelations": {
+                "jazz": "fused",
+                "samba": "fused"
+            },
             "parents": [
                 "samba",
                 "jazz"
@@ -1987,6 +2152,11 @@
             ],
             "legacy": true,
             "name": "Breakbeat Hardcore",
+            "parentRelations": {
+                "acid-house": "fused",
+                "breakbeat": "fused",
+                "new-beat": "fused"
+            },
             "parents": [
                 "breakbeat",
                 "acid-house",
@@ -2012,6 +2182,11 @@
             ],
             "legacy": true,
             "name": "Breakcore",
+            "parentRelations": {
+                "drum-and-bass": "fused",
+                "hardcore-techno": "fused",
+                "jungle": "fused"
+            },
             "parents": [
                 "jungle",
                 "drum-and-bass",
@@ -2037,6 +2212,10 @@
             ],
             "legacy": true,
             "name": "British Folk Revival",
+            "parentRelations": {
+                "folk": "fused",
+                "traditional-folk": "fused"
+            },
             "parents": [
                 "traditional-folk",
                 "folk"
@@ -2084,6 +2263,12 @@
             ],
             "legacy": true,
             "name": "Bro-Country",
+            "parentRelations": {
+                "country-pop": "fused",
+                "electronic": "fused",
+                "hard-rock": "fused",
+                "hip-hop": "fused"
+            },
             "parents": [
                 "country-pop",
                 "hip-hop",
@@ -2110,6 +2295,11 @@
             ],
             "legacy": true,
             "name": "Broken Beat",
+            "parentRelations": {
+                "drum-and-bass": "fused",
+                "house": "fused",
+                "jazz-funk": "fused"
+            },
             "parents": [
                 "house",
                 "drum-and-bass",
@@ -2134,6 +2324,10 @@
             ],
             "legacy": true,
             "name": "Brooklyn Drill",
+            "parentRelations": {
+                "drill": "fused",
+                "uk-drill": "fused"
+            },
             "parents": [
                 "drill",
                 "uk-drill"
@@ -2203,6 +2397,12 @@
             ],
             "legacy": true,
             "name": "Bubblegum Pop",
+            "parentRelations": {
+                "garage-rock": "fused",
+                "novelty": "fused",
+                "pop": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "pop",
                 "rock",
@@ -2252,6 +2452,10 @@
             ],
             "legacy": true,
             "name": "Celtic Punk",
+            "parentRelations": {
+                "folk": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "folk"
@@ -2276,6 +2480,10 @@
             ],
             "legacy": true,
             "name": "Celtic Rock",
+            "parentRelations": {
+                "folk": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "folk",
                 "rock"
@@ -2344,6 +2552,10 @@
             ],
             "legacy": true,
             "name": "Chamber Jazz",
+            "parentRelations": {
+                "classical": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "jazz",
                 "classical"
@@ -2368,6 +2580,11 @@
             ],
             "legacy": true,
             "name": "Chamber Pop",
+            "parentRelations": {
+                "classical": "fused",
+                "indie-rock": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "classical",
@@ -2459,6 +2676,11 @@
             ],
             "legacy": true,
             "name": "Chicago Soul",
+            "parentRelations": {
+                "doo-wop": "fused",
+                "gospel": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "gospel",
@@ -2484,6 +2706,10 @@
             ],
             "legacy": true,
             "name": "Chillwave",
+            "parentRelations": {
+                "electronic": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic"
@@ -2552,6 +2778,10 @@
             ],
             "legacy": true,
             "name": "Christian Country Music",
+            "parentRelations": {
+                "country": "fused",
+                "gospel": "fused"
+            },
             "parents": [
                 "gospel",
                 "country"
@@ -2575,6 +2805,10 @@
             ],
             "legacy": true,
             "name": "Christian Pop",
+            "parentRelations": {
+                "gospel": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "gospel",
                 "pop"
@@ -2597,6 +2831,10 @@
             ],
             "legacy": true,
             "name": "Christian Rock",
+            "parentRelations": {
+                "gospel": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "gospel",
                 "rock"
@@ -2621,6 +2859,11 @@
             ],
             "legacy": true,
             "name": "City Pop",
+            "parentRelations": {
+                "funk": "fused",
+                "pop": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "pop",
                 "funk",
@@ -2668,6 +2911,10 @@
             ],
             "legacy": true,
             "name": "Classical Crossover",
+            "parentRelations": {
+                "classical": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "classical",
                 "pop"
@@ -2690,6 +2937,10 @@
             ],
             "legacy": true,
             "name": "Cloud Rap",
+            "parentRelations": {
+                "southern-hip-hop": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "southern-hip-hop",
                 "trap"
@@ -2714,6 +2965,10 @@
             ],
             "legacy": true,
             "name": "Congolese Rumba",
+            "parentRelations": {
+                "folk": "fused",
+                "son-cubano": "fused"
+            },
             "parents": [
                 "son-cubano",
                 "folk"
@@ -2758,6 +3013,10 @@
             ],
             "legacy": true,
             "name": "Contemporary Christian Music",
+            "parentRelations": {
+                "gospel": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "gospel",
                 "pop"
@@ -2847,6 +3106,9 @@
             ],
             "legacy": true,
             "name": "Cool Jazz",
+            "parentRelations": {
+                "bebop": "reaction"
+            },
             "parents": [
                 "bebop"
             ],
@@ -2869,6 +3131,10 @@
             ],
             "legacy": true,
             "name": "Cosmic Country",
+            "parentRelations": {
+                "country-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "country-rock",
                 "psychedelic-rock"
@@ -2913,6 +3179,10 @@
             ],
             "legacy": true,
             "name": "Country Folk",
+            "parentRelations": {
+                "country": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "country",
                 "folk"
@@ -2936,6 +3206,10 @@
             ],
             "legacy": true,
             "name": "Country Gospel",
+            "parentRelations": {
+                "country": "fused",
+                "gospel": "fused"
+            },
             "parents": [
                 "country",
                 "gospel"
@@ -2959,6 +3233,10 @@
             ],
             "legacy": true,
             "name": "Country Pop",
+            "parentRelations": {
+                "country": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "country",
                 "pop"
@@ -2983,6 +3261,11 @@
             ],
             "legacy": true,
             "name": "Country Rap",
+            "parentRelations": {
+                "country": "fused",
+                "hip-hop": "fused",
+                "southern-hip-hop": "fused"
+            },
             "parents": [
                 "country",
                 "hip-hop",
@@ -3007,6 +3290,10 @@
             ],
             "legacy": true,
             "name": "Country Rock",
+            "parentRelations": {
+                "country": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "country",
                 "rock"
@@ -3031,6 +3318,10 @@
             ],
             "legacy": true,
             "name": "Countrypolitan",
+            "parentRelations": {
+                "nashville-sound": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "nashville-sound",
                 "pop"
@@ -3054,6 +3345,10 @@
             ],
             "legacy": true,
             "name": "Cowpunk",
+            "parentRelations": {
+                "country": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "country"
@@ -3077,6 +3372,10 @@
             ],
             "legacy": true,
             "name": "Crossover Thrash",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "thrash-metal": "fused"
+            },
             "parents": [
                 "thrash-metal",
                 "hardcore-punk"
@@ -3123,6 +3422,11 @@
             ],
             "legacy": true,
             "name": "Crust Punk",
+            "parentRelations": {
+                "anarcho-punk": "fused",
+                "d-beat": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "anarcho-punk",
                 "d-beat",
@@ -3218,6 +3522,10 @@
             ],
             "legacy": true,
             "name": "Dance-pop",
+            "parentRelations": {
+                "electronic": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic"
@@ -3243,6 +3551,10 @@
             ],
             "legacy": true,
             "name": "Dance-Punk",
+            "parentRelations": {
+                "disco": "fused",
+                "post-punk": "fused"
+            },
             "parents": [
                 "post-punk",
                 "disco"
@@ -3267,6 +3579,10 @@
             ],
             "legacy": true,
             "name": "Dancehall",
+            "parentRelations": {
+                "dub": "fused",
+                "reggae": "fused"
+            },
             "parents": [
                 "reggae",
                 "dub"
@@ -3291,6 +3607,10 @@
             ],
             "legacy": true,
             "name": "Dangdut",
+            "parentRelations": {
+                "filmi": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "filmi"
@@ -3337,6 +3657,10 @@
             ],
             "legacy": true,
             "name": "Death-Doom",
+            "parentRelations": {
+                "death-metal": "fused",
+                "doom-metal": "fused"
+            },
             "parents": [
                 "death-metal",
                 "doom-metal"
@@ -3360,6 +3684,10 @@
             ],
             "legacy": true,
             "name": "Death Industrial",
+            "parentRelations": {
+                "industrial": "fused",
+                "power-electronics": "fused"
+            },
             "parents": [
                 "power-electronics",
                 "industrial"
@@ -3383,6 +3711,10 @@
             ],
             "legacy": true,
             "name": "Deathcore",
+            "parentRelations": {
+                "death-metal": "fused",
+                "metalcore": "fused"
+            },
             "parents": [
                 "death-metal",
                 "metalcore"
@@ -3406,6 +3738,10 @@
             ],
             "legacy": true,
             "name": "Deathgrind",
+            "parentRelations": {
+                "death-metal": "fused",
+                "grindcore": "fused"
+            },
             "parents": [
                 "death-metal",
                 "grindcore"
@@ -3520,6 +3856,10 @@
             ],
             "legacy": true,
             "name": "Desert Blues",
+            "parentRelations": {
+                "blues": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "blues",
                 "rock"
@@ -3610,6 +3950,10 @@
             ],
             "legacy": true,
             "name": "Doo-Wop",
+            "parentRelations": {
+                "gospel": "fused",
+                "rhythm-and-blues": "fused"
+            },
             "parents": [
                 "rhythm-and-blues",
                 "gospel"
@@ -3633,6 +3977,10 @@
             ],
             "legacy": true,
             "name": "Doom Metal",
+            "parentRelations": {
+                "blues": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "metal",
                 "blues"
@@ -3657,6 +4005,10 @@
             ],
             "legacy": true,
             "name": "Downtempo",
+            "parentRelations": {
+                "ambient": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "electronic",
                 "ambient"
@@ -3702,6 +4054,10 @@
             ],
             "legacy": true,
             "name": "Drill",
+            "parentRelations": {
+                "gangsta-rap": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "trap",
                 "gangsta-rap"
@@ -3726,6 +4082,10 @@
             ],
             "legacy": true,
             "name": "Drill and Bass",
+            "parentRelations": {
+                "drum-and-bass": "fused",
+                "idm": "fused"
+            },
             "parents": [
                 "idm",
                 "drum-and-bass"
@@ -3749,6 +4109,10 @@
             ],
             "legacy": true,
             "name": "Drone Metal",
+            "parentRelations": {
+                "doom-metal": "fused",
+                "drone": "fused"
+            },
             "parents": [
                 "doom-metal",
                 "drone"
@@ -3773,6 +4137,10 @@
             ],
             "legacy": true,
             "name": "Drum and Bass",
+            "parentRelations": {
+                "breakbeat": "fused",
+                "jungle": "fused"
+            },
             "parents": [
                 "jungle",
                 "breakbeat"
@@ -3843,6 +4211,11 @@
             ],
             "legacy": true,
             "name": "Dub Techno",
+            "parentRelations": {
+                "ambient": "fused",
+                "dub": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "techno",
                 "dub",
@@ -3869,6 +4242,10 @@
             ],
             "legacy": true,
             "name": "Dubstep",
+            "parentRelations": {
+                "dub": "fused",
+                "uk-garage": "fused"
+            },
             "parents": [
                 "uk-garage",
                 "dub"
@@ -3893,6 +4270,10 @@
             ],
             "legacy": true,
             "name": "Dungeon Synth",
+            "parentRelations": {
+                "black-metal": "fused",
+                "dark-ambient": "fused"
+            },
             "parents": [
                 "dark-ambient",
                 "black-metal"
@@ -3938,6 +4319,11 @@
             ],
             "legacy": true,
             "name": "Electronic Body Music",
+            "parentRelations": {
+                "industrial": "fused",
+                "post-punk": "fused",
+                "synth-pop": "fused"
+            },
             "parents": [
                 "industrial",
                 "post-punk",
@@ -3985,6 +4371,10 @@
             ],
             "legacy": true,
             "name": "Electro",
+            "parentRelations": {
+                "funk": "fused",
+                "hip-hop": "fused"
+            },
             "parents": [
                 "funk",
                 "hip-hop"
@@ -4008,6 +4398,10 @@
             ],
             "legacy": true,
             "name": "Electro-Funk",
+            "parentRelations": {
+                "electronic": "fused",
+                "funk": "fused"
+            },
             "parents": [
                 "funk",
                 "electronic"
@@ -4032,6 +4426,10 @@
             ],
             "legacy": true,
             "name": "Electro House",
+            "parentRelations": {
+                "electro": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "electro"
@@ -4055,6 +4453,10 @@
             ],
             "legacy": true,
             "name": "Electroacoustic",
+            "parentRelations": {
+                "electronic": "fused",
+                "experimental": "fused"
+            },
             "parents": [
                 "experimental",
                 "electronic"
@@ -4101,6 +4503,10 @@
             ],
             "legacy": true,
             "name": "Electronicore",
+            "parentRelations": {
+                "electronic": "fused",
+                "metalcore": "fused"
+            },
             "parents": [
                 "metalcore",
                 "electronic"
@@ -4125,6 +4531,10 @@
             ],
             "legacy": true,
             "name": "Electropop",
+            "parentRelations": {
+                "pop": "fused",
+                "synth-pop": "fused"
+            },
             "parents": [
                 "synth-pop",
                 "pop"
@@ -4150,6 +4560,10 @@
             ],
             "legacy": true,
             "name": "Emo",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "post-hardcore": "fused"
+            },
             "parents": [
                 "post-hardcore",
                 "hardcore-punk"
@@ -4172,6 +4586,11 @@
             ],
             "legacy": true,
             "name": "Emo Rap",
+            "parentRelations": {
+                "cloud-rap": "fused",
+                "emo": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "trap",
                 "cloud-rap",
@@ -4240,6 +4659,13 @@
             ],
             "legacy": true,
             "name": "Ethio-Jazz",
+            "parentRelations": {
+                "funk": "fused",
+                "jazz": "fused",
+                "latin": "fused",
+                "soul": "fused",
+                "tizita": "fused"
+            },
             "parents": [
                 "tizita",
                 "jazz",
@@ -4267,6 +4693,11 @@
             ],
             "legacy": true,
             "name": "Eurodance",
+            "parentRelations": {
+                "eurodisco": "fused",
+                "hi-nrg": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "eurodisco",
@@ -4291,6 +4722,11 @@
             ],
             "legacy": true,
             "name": "Eurodisco",
+            "parentRelations": {
+                "disco": "fused",
+                "electronic": "fused",
+                "europop": "fused"
+            },
             "parents": [
                 "disco",
                 "europop",
@@ -4316,6 +4752,10 @@
             ],
             "legacy": true,
             "name": "Europop",
+            "parentRelations": {
+                "disco": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "disco"
@@ -4408,6 +4848,10 @@
             ],
             "legacy": true,
             "name": "Filmi",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "folk"
@@ -4455,6 +4899,10 @@
             ],
             "legacy": true,
             "name": "Folk Metal",
+            "parentRelations": {
+                "folk": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "metal",
                 "folk"
@@ -4478,6 +4926,10 @@
             ],
             "legacy": true,
             "name": "Folk Pop",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "folk",
                 "pop"
@@ -4503,6 +4955,10 @@
             ],
             "legacy": true,
             "name": "Folk Punk",
+            "parentRelations": {
+                "folk": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "folk"
@@ -4528,6 +4984,10 @@
             ],
             "legacy": true,
             "name": "Folk Rock",
+            "parentRelations": {
+                "folk": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "rock",
                 "folk"
@@ -4573,6 +5033,12 @@
             ],
             "legacy": true,
             "name": "Free Improvisation",
+            "parentRelations": {
+                "avant-garde-jazz": "fused",
+                "experimental": "fused",
+                "free-jazz": "fused",
+                "serialism": "fused"
+            },
             "parents": [
                 "free-jazz",
                 "avant-garde-jazz",
@@ -4598,6 +5064,9 @@
             ],
             "legacy": true,
             "name": "Free Jazz",
+            "parentRelations": {
+                "jazz": "reaction"
+            },
             "parents": [
                 "jazz"
             ],
@@ -4621,6 +5090,10 @@
             ],
             "legacy": true,
             "name": "French House",
+            "parentRelations": {
+                "disco": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "disco"
@@ -4644,6 +5117,10 @@
             ],
             "legacy": true,
             "name": "Funeral Doom",
+            "parentRelations": {
+                "dark-ambient": "fused",
+                "death-doom": "fused"
+            },
             "parents": [
                 "death-doom",
                 "dark-ambient"
@@ -4667,6 +5144,10 @@
             ],
             "legacy": true,
             "name": "Funk Metal",
+            "parentRelations": {
+                "funk": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "funk",
                 "metal"
@@ -4689,6 +5170,10 @@
             ],
             "legacy": true,
             "name": "Funk Rock",
+            "parentRelations": {
+                "funk": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "funk",
                 "rock"
@@ -4713,6 +5198,10 @@
             ],
             "legacy": true,
             "name": "Future Bass",
+            "parentRelations": {
+                "dubstep": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "dubstep",
                 "trap"
@@ -4737,6 +5226,10 @@
             ],
             "legacy": true,
             "name": "Future Garage",
+            "parentRelations": {
+                "dubstep": "fused",
+                "uk-garage": "fused"
+            },
             "parents": [
                 "uk-garage",
                 "dubstep"
@@ -4759,6 +5252,11 @@
             ],
             "legacy": true,
             "name": "G Funk",
+            "parentRelations": {
+                "funk": "fused",
+                "gangsta-rap": "fused",
+                "west-coast-hip-hop": "fused"
+            },
             "parents": [
                 "west-coast-hip-hop",
                 "gangsta-rap",
@@ -4828,6 +5326,10 @@
             ],
             "legacy": true,
             "name": "Garage House",
+            "parentRelations": {
+                "disco": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "disco"
@@ -4853,6 +5355,10 @@
             ],
             "legacy": true,
             "name": "Garage Punk",
+            "parentRelations": {
+                "garage-rock": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "garage-rock",
                 "punk-rock"
@@ -4923,6 +5429,11 @@
             ],
             "legacy": true,
             "name": "Glam Metal",
+            "parentRelations": {
+                "glam-rock": "fused",
+                "hard-rock": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "metal",
                 "glam-rock",
@@ -4972,6 +5483,10 @@
             ],
             "legacy": true,
             "name": "Glitch",
+            "parentRelations": {
+                "electronic": "fused",
+                "idm": "fused"
+            },
             "parents": [
                 "idm",
                 "electronic"
@@ -4997,6 +5512,10 @@
             ],
             "legacy": true,
             "name": "Gnawa Music",
+            "parentRelations": {
+                "folk": "fused",
+                "gospel": "fused"
+            },
             "parents": [
                 "folk",
                 "gospel"
@@ -5020,6 +5539,11 @@
             ],
             "legacy": true,
             "name": "Go-Go",
+            "parentRelations": {
+                "funk": "fused",
+                "latin": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "funk",
                 "latin",
@@ -5087,6 +5611,10 @@
             ],
             "legacy": true,
             "name": "Gospel Blues",
+            "parentRelations": {
+                "blues": "fused",
+                "gospel": "fused"
+            },
             "parents": [
                 "blues",
                 "gospel"
@@ -5111,6 +5639,11 @@
             ],
             "legacy": true,
             "name": "Gothic Country",
+            "parentRelations": {
+                "country": "fused",
+                "gospel": "fused",
+                "gothic-rock": "fused"
+            },
             "parents": [
                 "country",
                 "gothic-rock",
@@ -5135,6 +5668,10 @@
             ],
             "legacy": true,
             "name": "Gothic Metal",
+            "parentRelations": {
+                "death-doom": "fused",
+                "gothic-rock": "fused"
+            },
             "parents": [
                 "death-doom",
                 "gothic-rock"
@@ -5182,6 +5719,10 @@
             ],
             "legacy": true,
             "name": "Grime",
+            "parentRelations": {
+                "jungle": "fused",
+                "uk-garage": "fused"
+            },
             "parents": [
                 "uk-garage",
                 "jungle"
@@ -5205,6 +5746,12 @@
             ],
             "legacy": true,
             "name": "Grindcore",
+            "parentRelations": {
+                "crust-punk": "fused",
+                "hardcore-punk": "fused",
+                "thrash-metal": "fused",
+                "thrashcore": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "crust-punk",
@@ -5254,6 +5801,11 @@
             ],
             "legacy": true,
             "name": "Grunge",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "metal": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "alternative-rock",
                 "punk-rock",
@@ -5302,6 +5854,10 @@
             ],
             "legacy": true,
             "name": "Happy Hardcore",
+            "parentRelations": {
+                "breakbeat-hardcore": "fused",
+                "hardcore-techno": "fused"
+            },
             "parents": [
                 "hardcore-techno",
                 "breakbeat-hardcore"
@@ -5325,6 +5881,12 @@
             ],
             "legacy": true,
             "name": "Hard Bop",
+            "parentRelations": {
+                "bebop": "fused",
+                "blues": "fused",
+                "gospel": "fused",
+                "rhythm-and-blues": "fused"
+            },
             "parents": [
                 "bebop",
                 "blues",
@@ -5351,6 +5913,10 @@
             ],
             "legacy": true,
             "name": "Hard House",
+            "parentRelations": {
+                "hardcore-techno": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "hardcore-techno"
@@ -5376,6 +5942,11 @@
             ],
             "legacy": true,
             "name": "Hard Rock",
+            "parentRelations": {
+                "blues-rock": "fused",
+                "garage-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "blues-rock",
                 "psychedelic-rock",
@@ -5401,6 +5972,10 @@
             ],
             "legacy": true,
             "name": "Hard Trance",
+            "parentRelations": {
+                "hardcore-techno": "fused",
+                "trance": "fused"
+            },
             "parents": [
                 "trance",
                 "hardcore-techno"
@@ -5447,6 +6022,9 @@
             ],
             "legacy": true,
             "name": "Hardcore Punk",
+            "parentRelations": {
+                "punk-rock": "reaction"
+            },
             "parents": [
                 "punk-rock"
             ],
@@ -5470,6 +6048,12 @@
             ],
             "legacy": true,
             "name": "Hardcore Techno",
+            "parentRelations": {
+                "acid-house": "fused",
+                "ebm": "fused",
+                "new-beat": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "techno",
                 "new-beat",
@@ -5496,6 +6080,11 @@
             ],
             "legacy": true,
             "name": "Hardstyle",
+            "parentRelations": {
+                "hard-house": "fused",
+                "hard-trance": "fused",
+                "hardcore-techno": "fused"
+            },
             "parents": [
                 "hardcore-techno",
                 "hard-trance",
@@ -5520,6 +6109,12 @@
             ],
             "legacy": true,
             "name": "Harsh Noise",
+            "parentRelations": {
+                "industrial": "fused",
+                "no-wave": "fused",
+                "noise": "fused",
+                "power-electronics": "fused"
+            },
             "parents": [
                 "noise",
                 "no-wave",
@@ -5545,6 +6140,10 @@
             ],
             "legacy": true,
             "name": "Hi-NRG",
+            "parentRelations": {
+                "disco": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "disco",
                 "electronic"
@@ -5569,6 +6168,10 @@
             ],
             "legacy": true,
             "name": "Highlife",
+            "parentRelations": {
+                "folk": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "folk",
                 "jazz"
@@ -5591,6 +6194,11 @@
             ],
             "legacy": true,
             "name": "Hip-Hop Soul",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "new-jack-swing": "fused",
+                "rnb": "fused"
+            },
             "parents": [
                 "rnb",
                 "hip-hop",
@@ -5616,6 +6224,10 @@
             ],
             "legacy": true,
             "name": "Hip House",
+            "parentRelations": {
+                "house": "fused",
+                "rap": "fused"
+            },
             "parents": [
                 "house",
                 "rap"
@@ -5685,6 +6297,10 @@
             ],
             "legacy": true,
             "name": "Horrorcore",
+            "parentRelations": {
+                "gangsta-rap": "fused",
+                "hardcore-hip-hop": "fused"
+            },
             "parents": [
                 "hardcore-hip-hop",
                 "gangsta-rap"
@@ -5709,6 +6325,10 @@
             ],
             "legacy": true,
             "name": "House",
+            "parentRelations": {
+                "disco": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "electronic",
                 "disco"
@@ -5733,6 +6353,11 @@
             ],
             "legacy": true,
             "name": "Hyperpop",
+            "parentRelations": {
+                "electronic": "fused",
+                "hip-hop": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic",
@@ -5779,6 +6404,10 @@
             ],
             "legacy": true,
             "name": "Hypnagogic Pop",
+            "parentRelations": {
+                "electronic": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic"
@@ -5803,6 +6432,12 @@
             ],
             "legacy": true,
             "name": "Intelligent Dance Music",
+            "parentRelations": {
+                "acid-house": "fused",
+                "ambient-techno": "fused",
+                "breakbeat": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "ambient-techno",
                 "techno",
@@ -5829,6 +6464,9 @@
             ],
             "legacy": true,
             "name": "Impressionism",
+            "parentRelations": {
+                "classical": "reaction"
+            },
             "parents": [
                 "classical"
             ],
@@ -5852,6 +6490,10 @@
             ],
             "legacy": true,
             "name": "Indie Folk",
+            "parentRelations": {
+                "contemporary-folk": "fused",
+                "indie-rock": "fused"
+            },
             "parents": [
                 "contemporary-folk",
                 "indie-rock"
@@ -5876,6 +6518,10 @@
             ],
             "legacy": true,
             "name": "Indie Pop",
+            "parentRelations": {
+                "indie-rock": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "indie-rock"
@@ -5924,6 +6570,10 @@
             ],
             "legacy": true,
             "name": "Industrial",
+            "parentRelations": {
+                "electronic": "fused",
+                "experimental": "fused"
+            },
             "parents": [
                 "experimental",
                 "electronic"
@@ -5947,6 +6597,10 @@
             ],
             "legacy": true,
             "name": "Industrial Metal",
+            "parentRelations": {
+                "industrial": "fused",
+                "metal": "fused"
+            },
             "parents": [
                 "metal",
                 "industrial"
@@ -5970,6 +6624,10 @@
             ],
             "legacy": true,
             "name": "Industrial Rock",
+            "parentRelations": {
+                "industrial": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "industrial",
                 "rock"
@@ -5994,6 +6652,10 @@
             ],
             "legacy": true,
             "name": "Industrial Techno",
+            "parentRelations": {
+                "industrial": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "techno",
                 "industrial"
@@ -6039,6 +6701,11 @@
             ],
             "legacy": true,
             "name": "Italo Disco",
+            "parentRelations": {
+                "eurodisco": "fused",
+                "hi-nrg": "fused",
+                "post-disco": "fused"
+            },
             "parents": [
                 "eurodisco",
                 "post-disco",
@@ -6064,6 +6731,11 @@
             ],
             "legacy": true,
             "name": "J-pop",
+            "parentRelations": {
+                "kayokyoku": "fused",
+                "pop": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "kayokyoku",
                 "pop",
@@ -6088,6 +6760,10 @@
             ],
             "legacy": true,
             "name": "Jamgrass",
+            "parentRelations": {
+                "progressive-bluegrass": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "progressive-bluegrass",
                 "rock"
@@ -6112,6 +6788,11 @@
             ],
             "legacy": true,
             "name": "Jangle Pop",
+            "parentRelations": {
+                "folk-rock": "fused",
+                "pop": "fused",
+                "post-punk": "fused"
+            },
             "parents": [
                 "pop",
                 "folk-rock",
@@ -6137,6 +6818,10 @@
             ],
             "legacy": true,
             "name": "Jazz-Funk",
+            "parentRelations": {
+                "funk": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "jazz",
                 "funk"
@@ -6161,6 +6846,10 @@
             ],
             "legacy": true,
             "name": "Jazz Fusion",
+            "parentRelations": {
+                "jazz": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "jazz",
                 "rock"
@@ -6183,6 +6872,10 @@
             ],
             "legacy": true,
             "name": "Jazz Rap",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "jazz"
@@ -6229,6 +6922,11 @@
             ],
             "legacy": true,
             "name": "Jump Blues",
+            "parentRelations": {
+                "blues": "fused",
+                "boogie-woogie": "fused",
+                "swing": "fused"
+            },
             "parents": [
                 "blues",
                 "swing",
@@ -6277,6 +6975,11 @@
             ],
             "legacy": true,
             "name": "Jungle",
+            "parentRelations": {
+                "breakbeat-hardcore": "fused",
+                "dancehall": "fused",
+                "dub": "fused"
+            },
             "parents": [
                 "breakbeat-hardcore",
                 "dancehall",
@@ -6302,6 +7005,11 @@
             ],
             "legacy": true,
             "name": "K-pop",
+            "parentRelations": {
+                "electronic": "fused",
+                "hip-hop": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic",
@@ -6326,6 +7034,12 @@
             ],
             "legacy": true,
             "name": "Kansas City Jazz",
+            "parentRelations": {
+                "blues": "fused",
+                "dixieland": "fused",
+                "ragtime": "fused",
+                "stride": "fused"
+            },
             "parents": [
                 "ragtime",
                 "blues",
@@ -6352,6 +7066,10 @@
             ],
             "legacy": true,
             "name": "Kayokyoku",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "folk"
@@ -6376,6 +7094,10 @@
             ],
             "legacy": true,
             "name": "Klezmer",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -6402,6 +7124,10 @@
             ],
             "legacy": true,
             "name": "Krautrock",
+            "parentRelations": {
+                "electronic": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "rock",
                 "electronic"
@@ -6426,6 +7152,12 @@
             ],
             "legacy": true,
             "name": "Kwaito",
+            "parentRelations": {
+                "disco": "fused",
+                "hip-hop": "fused",
+                "house": "fused",
+                "mbaqanga": "fused"
+            },
             "parents": [
                 "house",
                 "mbaqanga",
@@ -6474,6 +7206,10 @@
             ],
             "legacy": true,
             "name": "Latin Pop",
+            "parentRelations": {
+                "latin": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "latin",
                 "pop"
@@ -6498,6 +7234,10 @@
             ],
             "legacy": true,
             "name": "Latin Rock",
+            "parentRelations": {
+                "latin": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "latin",
                 "rock"
@@ -6522,6 +7262,10 @@
             ],
             "legacy": true,
             "name": "Latin Trap",
+            "parentRelations": {
+                "reggaeton": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "trap",
                 "reggaeton"
@@ -6546,6 +7290,9 @@
             ],
             "legacy": true,
             "name": "Liquid Funk",
+            "parentRelations": {
+                "drum-and-bass": "reaction"
+            },
             "parents": [
                 "drum-and-bass"
             ],
@@ -6590,6 +7337,11 @@
             ],
             "legacy": true,
             "name": "Lovers Rock",
+            "parentRelations": {
+                "reggae": "fused",
+                "rocksteady": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "rocksteady",
                 "reggae",
@@ -6615,6 +7367,11 @@
             ],
             "legacy": true,
             "name": "Lowercase",
+            "parentRelations": {
+                "ambient": "fused",
+                "minimalism": "fused",
+                "noise": "fused"
+            },
             "parents": [
                 "ambient",
                 "minimalism",
@@ -6640,6 +7397,10 @@
             ],
             "legacy": true,
             "name": "Luk Thung",
+            "parentRelations": {
+                "folk": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "folk",
                 "pop"
@@ -6665,6 +7426,11 @@
             ],
             "legacy": true,
             "name": "Madchester",
+            "parentRelations": {
+                "acid-house": "fused",
+                "alternative-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "alternative-rock",
                 "acid-house",
@@ -6688,6 +7454,10 @@
             ],
             "legacy": true,
             "name": "Mafioso Rap",
+            "parentRelations": {
+                "gangsta-rap": "fused",
+                "hardcore-hip-hop": "fused"
+            },
             "parents": [
                 "hardcore-hip-hop",
                 "gangsta-rap"
@@ -6712,6 +7482,11 @@
             ],
             "legacy": true,
             "name": "Makossa",
+            "parentRelations": {
+                "congolese-rumba": "fused",
+                "folk": "fused",
+                "highlife": "fused"
+            },
             "parents": [
                 "folk",
                 "highlife",
@@ -6759,6 +7534,10 @@
             ],
             "legacy": true,
             "name": "Manele",
+            "parentRelations": {
+                "arabesque": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "arabesque"
@@ -6807,6 +7586,11 @@
             ],
             "legacy": true,
             "name": "Math Rock",
+            "parentRelations": {
+                "indie-rock": "fused",
+                "post-hardcore": "fused",
+                "progressive-rock": "fused"
+            },
             "parents": [
                 "progressive-rock",
                 "indie-rock",
@@ -6831,6 +7615,11 @@
             ],
             "legacy": true,
             "name": "Mathcore",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "math-rock": "fused",
+                "metalcore": "fused"
+            },
             "parents": [
                 "metalcore",
                 "hardcore-punk",
@@ -6856,6 +7645,10 @@
             ],
             "legacy": true,
             "name": "Mbalax",
+            "parentRelations": {
+                "folk": "fused",
+                "latin": "fused"
+            },
             "parents": [
                 "folk",
                 "latin"
@@ -6880,6 +7673,10 @@
             ],
             "legacy": true,
             "name": "Mbaqanga",
+            "parentRelations": {
+                "folk": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "folk",
                 "jazz"
@@ -6925,6 +7722,10 @@
             ],
             "legacy": true,
             "name": "Melodic Death Metal",
+            "parentRelations": {
+                "death-metal": "fused",
+                "nwobhm": "fused"
+            },
             "parents": [
                 "death-metal",
                 "nwobhm"
@@ -6972,6 +7773,10 @@
             ],
             "legacy": true,
             "name": "Melodic Metalcore",
+            "parentRelations": {
+                "melodic-death-metal": "fused",
+                "metalcore": "fused"
+            },
             "parents": [
                 "metalcore",
                 "melodic-death-metal"
@@ -7016,6 +7821,11 @@
             ],
             "legacy": true,
             "name": "Memphis Soul",
+            "parentRelations": {
+                "gospel": "fused",
+                "rnb": "fused",
+                "southern-soul": "fused"
+            },
             "parents": [
                 "southern-soul",
                 "gospel",
@@ -7085,6 +7895,11 @@
             ],
             "legacy": true,
             "name": "Metalcore",
+            "parentRelations": {
+                "crossover-thrash": "fused",
+                "groove-metal": "fused",
+                "hardcore-punk": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "crossover-thrash",
@@ -7109,6 +7924,10 @@
             ],
             "legacy": true,
             "name": "Miami Bass",
+            "parentRelations": {
+                "electro": "fused",
+                "hip-hop": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "electro"
@@ -7133,6 +7952,11 @@
             ],
             "legacy": true,
             "name": "Microhouse",
+            "parentRelations": {
+                "glitch": "fused",
+                "house": "fused",
+                "minimal-techno": "fused"
+            },
             "parents": [
                 "house",
                 "minimal-techno",
@@ -7157,6 +7981,10 @@
             ],
             "legacy": true,
             "name": "Microsound",
+            "parentRelations": {
+                "electronic": "fused",
+                "experimental": "fused"
+            },
             "parents": [
                 "electronic",
                 "experimental"
@@ -7182,6 +8010,11 @@
             ],
             "legacy": true,
             "name": "Midwest Emo",
+            "parentRelations": {
+                "emo": "fused",
+                "indie-rock": "fused",
+                "math-rock": "fused"
+            },
             "parents": [
                 "emo",
                 "indie-rock",
@@ -7207,6 +8040,9 @@
             ],
             "legacy": true,
             "name": "Minimal Techno",
+            "parentRelations": {
+                "techno": "reaction"
+            },
             "parents": [
                 "techno"
             ],
@@ -7252,6 +8088,12 @@
             ],
             "legacy": true,
             "name": "Minneapolis Sound",
+            "parentRelations": {
+                "funk-rock": "fused",
+                "new-wave": "fused",
+                "rnb": "fused",
+                "synth-pop": "fused"
+            },
             "parents": [
                 "funk-rock",
                 "new-wave",
@@ -7278,6 +8120,9 @@
             ],
             "legacy": true,
             "name": "Modal Jazz",
+            "parentRelations": {
+                "bebop": "reaction"
+            },
             "parents": [
                 "bebop"
             ],
@@ -7301,6 +8146,10 @@
             ],
             "legacy": true,
             "name": "Modern Classical",
+            "parentRelations": {
+                "ambient": "fused",
+                "classical": "fused"
+            },
             "parents": [
                 "classical",
                 "ambient"
@@ -7348,6 +8197,10 @@
             ],
             "legacy": true,
             "name": "Motown",
+            "parentRelations": {
+                "pop": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "pop"
@@ -7394,6 +8247,10 @@
             ],
             "legacy": true,
             "name": "Nashville Sound",
+            "parentRelations": {
+                "country": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "country",
                 "pop"
@@ -7440,6 +8297,11 @@
             ],
             "legacy": true,
             "name": "Neo-Bop",
+            "parentRelations": {
+                "bebop": "fused",
+                "hard-bop": "fused",
+                "post-bop": "fused"
+            },
             "parents": [
                 "bebop",
                 "hard-bop",
@@ -7464,6 +8326,12 @@
             ],
             "legacy": true,
             "name": "Neo Soul",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "quiet-storm": "fused",
+                "rnb": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "rnb",
@@ -7488,6 +8356,11 @@
             ],
             "legacy": true,
             "name": "Neoclassical Metal",
+            "parentRelations": {
+                "classical": "fused",
+                "metal": "fused",
+                "speed-metal": "fused"
+            },
             "parents": [
                 "metal",
                 "classical",
@@ -7513,6 +8386,9 @@
             ],
             "legacy": true,
             "name": "Neoclassicism",
+            "parentRelations": {
+                "classical": "reaction"
+            },
             "parents": [
                 "classical"
             ],
@@ -7536,6 +8412,9 @@
             ],
             "legacy": true,
             "name": "Neotraditional Country",
+            "parentRelations": {
+                "country": "reaction"
+            },
             "parents": [
                 "country"
             ],
@@ -7603,6 +8482,11 @@
             ],
             "legacy": true,
             "name": "New Beat",
+            "parentRelations": {
+                "acid-house": "fused",
+                "ebm": "fused",
+                "hi-nrg": "fused"
+            },
             "parents": [
                 "ebm",
                 "acid-house",
@@ -7627,6 +8511,10 @@
             ],
             "legacy": true,
             "name": "New Jack Swing",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "rnb": "fused"
+            },
             "parents": [
                 "rnb",
                 "hip-hop"
@@ -7652,6 +8540,10 @@
             ],
             "legacy": true,
             "name": "New Wave",
+            "parentRelations": {
+                "pop": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "pop"
@@ -7677,6 +8569,9 @@
             ],
             "legacy": true,
             "name": "No Wave",
+            "parentRelations": {
+                "punk-rock": "reaction"
+            },
             "parents": [
                 "punk-rock"
             ],
@@ -7724,6 +8619,11 @@
             ],
             "legacy": true,
             "name": "Noise Pop",
+            "parentRelations": {
+                "indie-rock": "fused",
+                "noise-rock": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "noise-rock",
                 "indie-rock",
@@ -7750,6 +8650,10 @@
             ],
             "legacy": true,
             "name": "Noise Rock",
+            "parentRelations": {
+                "experimental-rock": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "experimental-rock",
                 "punk-rock"
@@ -7819,6 +8723,10 @@
             ],
             "legacy": true,
             "name": "Nu-Disco",
+            "parentRelations": {
+                "disco": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "disco",
                 "house"
@@ -7843,6 +8751,10 @@
             ],
             "legacy": true,
             "name": "Nu Jazz",
+            "parentRelations": {
+                "electronic": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "jazz",
                 "electronic"
@@ -7867,6 +8779,14 @@
             ],
             "legacy": true,
             "name": "Nu Metal",
+            "parentRelations": {
+                "alternative-metal": "fused",
+                "funk-metal": "fused",
+                "groove-metal": "fused",
+                "grunge": "fused",
+                "industrial-metal": "fused",
+                "rap-metal": "fused"
+            },
             "parents": [
                 "alternative-metal",
                 "rap-metal",
@@ -7918,6 +8838,11 @@
             ],
             "legacy": true,
             "name": "Nuevo Flamenco",
+            "parentRelations": {
+                "flamenco": "fused",
+                "jazz": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "flamenco",
                 "pop",
@@ -7942,6 +8867,10 @@
             ],
             "legacy": true,
             "name": "Nuevo Tango",
+            "parentRelations": {
+                "electronic": "fused",
+                "tango": "fused"
+            },
             "parents": [
                 "tango",
                 "electronic"
@@ -7965,6 +8894,10 @@
             ],
             "legacy": true,
             "name": "New Wave of British Heavy Metal",
+            "parentRelations": {
+                "metal": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "metal",
                 "punk-rock"
@@ -7990,6 +8923,9 @@
             ],
             "legacy": true,
             "name": "Oi!",
+            "parentRelations": {
+                "punk-rock": "reaction"
+            },
             "parents": [
                 "punk-rock"
             ],
@@ -8057,6 +8993,9 @@
             ],
             "legacy": true,
             "name": "Outlaw Country",
+            "parentRelations": {
+                "country": "reaction"
+            },
             "parents": [
                 "country"
             ],
@@ -8101,6 +9040,10 @@
             ],
             "legacy": true,
             "name": "Pagan Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "folk-metal": "fused"
+            },
             "parents": [
                 "folk-metal",
                 "black-metal"
@@ -8146,6 +9089,11 @@
             ],
             "legacy": true,
             "name": "Philadelphia Soul",
+            "parentRelations": {
+                "funk": "fused",
+                "rnb": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "funk",
@@ -8170,6 +9118,10 @@
             ],
             "legacy": true,
             "name": "Phonk",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "memphis-rap": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "memphis-rap"
@@ -8193,6 +9145,10 @@
             ],
             "legacy": true,
             "name": "Piedmont Blues",
+            "parentRelations": {
+                "blues": "fused",
+                "ragtime": "fused"
+            },
             "parents": [
                 "blues",
                 "ragtime"
@@ -8282,6 +9238,10 @@
             ],
             "legacy": true,
             "name": "Pop Punk",
+            "parentRelations": {
+                "pop": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "pop"
@@ -8304,6 +9264,10 @@
             ],
             "legacy": true,
             "name": "Pop Rap",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "pop"
@@ -8329,6 +9293,10 @@
             ],
             "legacy": true,
             "name": "Pop Rock",
+            "parentRelations": {
+                "pop": "fused",
+                "rock-and-roll": "fused"
+            },
             "parents": [
                 "pop",
                 "rock-and-roll"
@@ -8352,6 +9320,11 @@
             ],
             "legacy": true,
             "name": "Post-Black Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "post-rock": "fused",
+                "shoegaze": "fused"
+            },
             "parents": [
                 "black-metal",
                 "post-rock",
@@ -8376,6 +9349,10 @@
             ],
             "legacy": true,
             "name": "Post-Bop",
+            "parentRelations": {
+                "hard-bop": "fused",
+                "modal-jazz": "fused"
+            },
             "parents": [
                 "hard-bop",
                 "modal-jazz"
@@ -8399,6 +9376,11 @@
             ],
             "legacy": true,
             "name": "Post-Disco",
+            "parentRelations": {
+                "disco": "fused",
+                "electronic": "fused",
+                "funk": "fused"
+            },
             "parents": [
                 "disco",
                 "funk",
@@ -8425,6 +9407,10 @@
             ],
             "legacy": true,
             "name": "Post-Grunge",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "grunge": "fused"
+            },
             "parents": [
                 "grunge",
                 "alternative-rock"
@@ -8450,6 +9436,11 @@
             ],
             "legacy": true,
             "name": "Post-Hardcore",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "noise-rock": "fused",
+                "post-punk": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "post-punk",
@@ -8475,6 +9466,11 @@
             ],
             "legacy": true,
             "name": "Post-Metal",
+            "parentRelations": {
+                "ambient": "fused",
+                "post-rock": "fused",
+                "sludge-metal": "fused"
+            },
             "parents": [
                 "post-rock",
                 "sludge-metal",
@@ -8523,6 +9519,9 @@
             ],
             "legacy": true,
             "name": "Post-Punk",
+            "parentRelations": {
+                "punk-rock": "reaction"
+            },
             "parents": [
                 "punk-rock"
             ],
@@ -8547,6 +9546,10 @@
             ],
             "legacy": true,
             "name": "Post-Punk Revival",
+            "parentRelations": {
+                "indie-rock": "fused",
+                "post-punk": "fused"
+            },
             "parents": [
                 "post-punk",
                 "indie-rock"
@@ -8572,6 +9575,11 @@
             ],
             "legacy": true,
             "name": "Post-Rock",
+            "parentRelations": {
+                "ambient": "fused",
+                "experimental-rock": "fused",
+                "krautrock": "fused"
+            },
             "parents": [
                 "experimental-rock",
                 "krautrock",
@@ -8596,6 +9604,10 @@
             ],
             "legacy": true,
             "name": "Power Electronics",
+            "parentRelations": {
+                "industrial": "fused",
+                "noise": "fused"
+            },
             "parents": [
                 "industrial",
                 "noise"
@@ -8619,6 +9631,11 @@
             ],
             "legacy": true,
             "name": "Power Metal",
+            "parentRelations": {
+                "neoclassical-metal": "fused",
+                "nwobhm": "fused",
+                "speed-metal": "fused"
+            },
             "parents": [
                 "speed-metal",
                 "nwobhm",
@@ -8711,6 +9728,11 @@
             ],
             "legacy": true,
             "name": "Progressive Country",
+            "parentRelations": {
+                "bakersfield-sound": "fused",
+                "country": "fused",
+                "rock-and-roll": "fused"
+            },
             "parents": [
                 "country",
                 "bakersfield-sound",
@@ -8736,6 +9758,10 @@
             ],
             "legacy": true,
             "name": "Progressive Folk",
+            "parentRelations": {
+                "contemporary-folk": "fused",
+                "traditional-folk": "fused"
+            },
             "parents": [
                 "traditional-folk",
                 "contemporary-folk"
@@ -8782,6 +9808,10 @@
             ],
             "legacy": true,
             "name": "Progressive Metal",
+            "parentRelations": {
+                "metal": "fused",
+                "progressive-rock": "fused"
+            },
             "parents": [
                 "metal",
                 "progressive-rock"
@@ -8829,6 +9859,12 @@
             ],
             "legacy": true,
             "name": "Progressive Soul",
+            "parentRelations": {
+                "funk": "fused",
+                "progressive-rock": "fused",
+                "psychedelic-soul": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "funk",
@@ -8854,6 +9890,10 @@
             ],
             "legacy": true,
             "name": "Progressive Trance",
+            "parentRelations": {
+                "progressive-house": "fused",
+                "trance": "fused"
+            },
             "parents": [
                 "trance",
                 "progressive-house"
@@ -8878,6 +9918,10 @@
             ],
             "legacy": true,
             "name": "Protest Folk",
+            "parentRelations": {
+                "folk": "fused",
+                "traditional-folk": "fused"
+            },
             "parents": [
                 "folk",
                 "traditional-folk"
@@ -8925,6 +9969,10 @@
             ],
             "legacy": true,
             "name": "Psychedelic Folk",
+            "parentRelations": {
+                "folk": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "folk",
                 "psychedelic-rock"
@@ -8947,6 +9995,11 @@
             ],
             "legacy": true,
             "name": "Psychedelic Funk",
+            "parentRelations": {
+                "funk": "fused",
+                "psychedelic-rock": "fused",
+                "psychedelic-soul": "fused"
+            },
             "parents": [
                 "funk",
                 "psychedelic-rock",
@@ -8995,6 +10048,11 @@
             ],
             "legacy": true,
             "name": "Psychedelic Soul",
+            "parentRelations": {
+                "psychedelic-rock": "fused",
+                "rnb": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "psychedelic-rock",
@@ -9044,6 +10102,10 @@
             ],
             "legacy": true,
             "name": "Psychobilly",
+            "parentRelations": {
+                "punk-rock": "fused",
+                "rockabilly": "fused"
+            },
             "parents": [
                 "rockabilly",
                 "punk-rock"
@@ -9069,6 +10131,11 @@
             ],
             "legacy": true,
             "name": "Punk Rock",
+            "parentRelations": {
+                "garage-rock": "fused",
+                "proto-punk": "fused",
+                "rock-and-roll": "fused"
+            },
             "parents": [
                 "garage-rock",
                 "proto-punk",
@@ -9117,6 +10184,10 @@
             ],
             "legacy": true,
             "name": "Quiet Storm",
+            "parentRelations": {
+                "rnb": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "rnb"
@@ -9162,6 +10233,11 @@
             ],
             "legacy": true,
             "name": "Ragga",
+            "parentRelations": {
+                "dancehall": "fused",
+                "electronic": "fused",
+                "reggae": "fused"
+            },
             "parents": [
                 "dancehall",
                 "reggae",
@@ -9187,6 +10263,10 @@
             ],
             "legacy": true,
             "name": "Ragga Jungle",
+            "parentRelations": {
+                "jungle": "fused",
+                "ragga": "fused"
+            },
             "parents": [
                 "jungle",
                 "ragga"
@@ -9211,6 +10291,10 @@
             ],
             "legacy": true,
             "name": "Ragtime",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -9257,6 +10341,11 @@
             ],
             "legacy": true,
             "name": "Rap Metal",
+            "parentRelations": {
+                "alternative-metal": "fused",
+                "funk-metal": "fused",
+                "rap-rock": "fused"
+            },
             "parents": [
                 "rap-rock",
                 "alternative-metal",
@@ -9305,6 +10394,10 @@
             ],
             "legacy": true,
             "name": "Red Dirt",
+            "parentRelations": {
+                "americana": "fused",
+                "texas-country": "fused"
+            },
             "parents": [
                 "texas-country",
                 "americana"
@@ -9329,6 +10422,10 @@
             ],
             "legacy": true,
             "name": "Reggae-Pop",
+            "parentRelations": {
+                "pop": "fused",
+                "reggae": "fused"
+            },
             "parents": [
                 "reggae",
                 "pop"
@@ -9353,6 +10450,11 @@
             ],
             "legacy": true,
             "name": "Reggaeton",
+            "parentRelations": {
+                "dancehall": "fused",
+                "hip-hop": "fused",
+                "latin": "fused"
+            },
             "parents": [
                 "dancehall",
                 "latin",
@@ -9377,6 +10479,12 @@
             ],
             "legacy": true,
             "name": "Rhythm and Blues",
+            "parentRelations": {
+                "blues": "fused",
+                "gospel": "fused",
+                "jazz": "fused",
+                "jump-blues": "fused"
+            },
             "parents": [
                 "jump-blues",
                 "blues",
@@ -9404,6 +10512,10 @@
             ],
             "legacy": true,
             "name": "Riot Grrrl",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "punk-rock"
@@ -9450,6 +10562,11 @@
             ],
             "legacy": true,
             "name": "Rock and Roll",
+            "parentRelations": {
+                "country": "fused",
+                "gospel": "fused",
+                "rhythm-and-blues": "fused"
+            },
             "parents": [
                 "rhythm-and-blues",
                 "country",
@@ -9476,6 +10593,11 @@
             ],
             "legacy": true,
             "name": "Rockabilly",
+            "parentRelations": {
+                "country": "fused",
+                "rhythm-and-blues": "fused",
+                "western-swing": "fused"
+            },
             "parents": [
                 "country",
                 "western-swing",
@@ -9501,6 +10623,10 @@
             ],
             "legacy": true,
             "name": "Rocksteady",
+            "parentRelations": {
+                "ska": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "ska",
                 "soul"
@@ -9548,6 +10674,10 @@
             ],
             "legacy": true,
             "name": "Salsa",
+            "parentRelations": {
+                "mambo": "fused",
+                "son-cubano": "fused"
+            },
             "parents": [
                 "son-cubano",
                 "mambo"
@@ -9664,6 +10794,10 @@
             ],
             "legacy": true,
             "name": "Screamo",
+            "parentRelations": {
+                "emo": "fused",
+                "post-hardcore": "fused"
+            },
             "parents": [
                 "emo",
                 "post-hardcore"
@@ -9711,6 +10845,10 @@
             ],
             "legacy": true,
             "name": "Shibuya-kei",
+            "parentRelations": {
+                "j-pop": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "j-pop",
                 "jazz"
@@ -9736,6 +10874,10 @@
             ],
             "legacy": true,
             "name": "Shoegaze",
+            "parentRelations": {
+                "alternative-rock": "fused",
+                "noise-pop": "fused"
+            },
             "parents": [
                 "alternative-rock",
                 "noise-pop"
@@ -9782,6 +10924,11 @@
             ],
             "legacy": true,
             "name": "Ska",
+            "parentRelations": {
+                "jazz": "fused",
+                "mento": "fused",
+                "rnb": "fused"
+            },
             "parents": [
                 "mento",
                 "jazz",
@@ -9806,6 +10953,10 @@
             ],
             "legacy": true,
             "name": "Ska Jazz",
+            "parentRelations": {
+                "jazz": "fused",
+                "ska": "fused"
+            },
             "parents": [
                 "ska",
                 "jazz"
@@ -9831,6 +10982,10 @@
             ],
             "legacy": true,
             "name": "Ska Punk",
+            "parentRelations": {
+                "punk-rock": "fused",
+                "ska": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "ska"
@@ -9856,6 +11011,10 @@
             ],
             "legacy": true,
             "name": "Skate Punk",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "melodic-hardcore": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "melodic-hardcore"
@@ -9879,6 +11038,11 @@
             ],
             "legacy": true,
             "name": "Skiffle",
+            "parentRelations": {
+                "blues": "fused",
+                "folk": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "jazz",
                 "blues",
@@ -9925,6 +11089,10 @@
             ],
             "legacy": true,
             "name": "Slam Death Metal",
+            "parentRelations": {
+                "brutal-death-metal": "fused",
+                "hardcore-punk": "fused"
+            },
             "parents": [
                 "brutal-death-metal",
                 "hardcore-punk"
@@ -9972,6 +11140,10 @@
             ],
             "legacy": true,
             "name": "Sludge Metal",
+            "parentRelations": {
+                "doom-metal": "fused",
+                "hardcore-punk": "fused"
+            },
             "parents": [
                 "doom-metal",
                 "hardcore-punk"
@@ -10065,6 +11237,11 @@
             ],
             "legacy": true,
             "name": "Sophisti-Pop",
+            "parentRelations": {
+                "jazz": "fused",
+                "pop": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "pop",
                 "soul",
@@ -10111,6 +11288,11 @@
             ],
             "legacy": true,
             "name": "Soul Blues",
+            "parentRelations": {
+                "electric-blues": "fused",
+                "rnb": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "electric-blues",
                 "soul",
@@ -10135,6 +11317,11 @@
             ],
             "legacy": true,
             "name": "Soul Jazz",
+            "parentRelations": {
+                "blues": "fused",
+                "gospel": "fused",
+                "hard-bop": "fused"
+            },
             "parents": [
                 "hard-bop",
                 "blues",
@@ -10224,6 +11411,11 @@
             ],
             "legacy": true,
             "name": "Southern Metal",
+            "parentRelations": {
+                "groove-metal": "fused",
+                "sludge-metal": "fused",
+                "southern-rock": "fused"
+            },
             "parents": [
                 "southern-rock",
                 "sludge-metal",
@@ -10250,6 +11442,10 @@
             ],
             "legacy": true,
             "name": "Southern Rock",
+            "parentRelations": {
+                "blues-rock": "fused",
+                "country-rock": "fused"
+            },
             "parents": [
                 "blues-rock",
                 "country-rock"
@@ -10273,6 +11469,12 @@
             ],
             "legacy": true,
             "name": "Southern Soul",
+            "parentRelations": {
+                "blues": "fused",
+                "country": "fused",
+                "gospel": "fused",
+                "soul": "fused"
+            },
             "parents": [
                 "soul",
                 "blues",
@@ -10298,6 +11500,10 @@
             ],
             "legacy": true,
             "name": "Space Disco",
+            "parentRelations": {
+                "disco": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "disco",
                 "electronic"
@@ -10323,6 +11529,10 @@
             ],
             "legacy": true,
             "name": "Space Rock",
+            "parentRelations": {
+                "progressive-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "psychedelic-rock",
                 "progressive-rock"
@@ -10369,6 +11579,10 @@
             ],
             "legacy": true,
             "name": "Speed Garage",
+            "parentRelations": {
+                "garage-house": "fused",
+                "jungle": "fused"
+            },
             "parents": [
                 "garage-house",
                 "jungle"
@@ -10415,6 +11629,10 @@
             ],
             "legacy": true,
             "name": "Speedcore",
+            "parentRelations": {
+                "gabber": "fused",
+                "hardcore-techno": "fused"
+            },
             "parents": [
                 "hardcore-techno",
                 "gabber"
@@ -10438,6 +11656,11 @@
             ],
             "legacy": true,
             "name": "Spiritual Jazz",
+            "parentRelations": {
+                "free-jazz": "fused",
+                "modal-jazz": "fused",
+                "post-bop": "fused"
+            },
             "parents": [
                 "modal-jazz",
                 "free-jazz",
@@ -10463,6 +11686,10 @@
             ],
             "legacy": true,
             "name": "Stoner Metal",
+            "parentRelations": {
+                "doom-metal": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "doom-metal",
                 "psychedelic-rock"
@@ -10488,6 +11715,10 @@
             ],
             "legacy": true,
             "name": "Stoner Rock",
+            "parentRelations": {
+                "doom-metal": "fused",
+                "psychedelic-rock": "fused"
+            },
             "parents": [
                 "psychedelic-rock",
                 "doom-metal"
@@ -10513,6 +11744,10 @@
             ],
             "legacy": true,
             "name": "Street Punk",
+            "parentRelations": {
+                "oi": "fused",
+                "punk-rock": "fused"
+            },
             "parents": [
                 "punk-rock",
                 "oi"
@@ -10537,6 +11772,10 @@
             ],
             "legacy": true,
             "name": "Stride Jazz",
+            "parentRelations": {
+                "jazz": "fused",
+                "ragtime": "fused"
+            },
             "parents": [
                 "ragtime",
                 "jazz"
@@ -10561,6 +11800,10 @@
             ],
             "legacy": true,
             "name": "Sunshine Pop",
+            "parentRelations": {
+                "folk-rock": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "folk-rock"
@@ -10609,6 +11852,11 @@
             ],
             "legacy": true,
             "name": "Swing",
+            "parentRelations": {
+                "blues": "fused",
+                "dixieland": "fused",
+                "ragtime": "fused"
+            },
             "parents": [
                 "dixieland",
                 "ragtime",
@@ -10633,6 +11881,10 @@
             ],
             "legacy": true,
             "name": "Symphonic Black Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "symphonic-metal": "fused"
+            },
             "parents": [
                 "black-metal",
                 "symphonic-metal"
@@ -10656,6 +11908,11 @@
             ],
             "legacy": true,
             "name": "Symphonic Metal",
+            "parentRelations": {
+                "classical": "fused",
+                "metal": "fused",
+                "neoclassical-metal": "fused"
+            },
             "parents": [
                 "metal",
                 "classical",
@@ -10681,6 +11938,10 @@
             ],
             "legacy": true,
             "name": "Synth-pop",
+            "parentRelations": {
+                "electronic": "fused",
+                "pop": "fused"
+            },
             "parents": [
                 "pop",
                 "electronic"
@@ -10728,6 +11989,10 @@
             ],
             "legacy": true,
             "name": "Tech House",
+            "parentRelations": {
+                "house": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "house",
                 "techno"
@@ -10820,6 +12085,10 @@
             ],
             "legacy": true,
             "name": "Techstep",
+            "parentRelations": {
+                "drum-and-bass": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "drum-and-bass",
                 "techno"
@@ -10843,6 +12112,10 @@
             ],
             "legacy": true,
             "name": "Tecnocumbia",
+            "parentRelations": {
+                "cumbia": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "cumbia",
                 "electronic"
@@ -10890,6 +12163,10 @@
             ],
             "legacy": true,
             "name": "Tejano",
+            "parentRelations": {
+                "country": "fused",
+                "norteno": "fused"
+            },
             "parents": [
                 "norteno",
                 "country"
@@ -10913,6 +12190,11 @@
             ],
             "legacy": true,
             "name": "Texas Blues",
+            "parentRelations": {
+                "country-blues": "fused",
+                "jazz": "fused",
+                "swing": "fused"
+            },
             "parents": [
                 "country-blues",
                 "swing",
@@ -10937,6 +12219,10 @@
             ],
             "legacy": true,
             "name": "Texas Country",
+            "parentRelations": {
+                "country": "fused",
+                "outlaw-country": "fused"
+            },
             "parents": [
                 "country",
                 "outlaw-country"
@@ -10960,6 +12246,10 @@
             ],
             "legacy": true,
             "name": "Third Stream",
+            "parentRelations": {
+                "classical": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "jazz",
                 "classical"
@@ -10984,6 +12274,10 @@
             ],
             "legacy": true,
             "name": "Thrash Metal",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "speed-metal": "fused"
+            },
             "parents": [
                 "speed-metal",
                 "hardcore-punk"
@@ -11008,6 +12302,10 @@
             ],
             "legacy": true,
             "name": "Timba",
+            "parentRelations": {
+                "salsa": "fused",
+                "son-cubano": "fused"
+            },
             "parents": [
                 "son-cubano",
                 "salsa"
@@ -11031,6 +12329,10 @@
             ],
             "legacy": true,
             "name": "Traditional Black Gospel",
+            "parentRelations": {
+                "black-gospel": "fused",
+                "blues": "fused"
+            },
             "parents": [
                 "black-gospel",
                 "blues"
@@ -11122,6 +12424,10 @@
             ],
             "legacy": true,
             "name": "Trance",
+            "parentRelations": {
+                "electronic": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "electronic",
                 "techno"
@@ -11167,6 +12473,10 @@
             ],
             "legacy": true,
             "name": "Trap Soul",
+            "parentRelations": {
+                "rnb": "fused",
+                "trap": "fused"
+            },
             "parents": [
                 "rnb",
                 "trap"
@@ -11212,6 +12522,10 @@
             ],
             "legacy": true,
             "name": "Trip Hop",
+            "parentRelations": {
+                "electronic": "fused",
+                "hip-hop": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "electronic"
@@ -11258,6 +12572,11 @@
             ],
             "legacy": true,
             "name": "Turbo Folk",
+            "parentRelations": {
+                "eurodance": "fused",
+                "pop": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "pop",
                 "eurodance",
@@ -11329,6 +12648,11 @@
             ],
             "legacy": true,
             "name": "2 Tone",
+            "parentRelations": {
+                "new-wave": "fused",
+                "punk-rock": "fused",
+                "ska": "fused"
+            },
             "parents": [
                 "ska",
                 "punk-rock",
@@ -11351,6 +12675,10 @@
             ],
             "legacy": true,
             "name": "UK Drill",
+            "parentRelations": {
+                "drill": "fused",
+                "road-rap": "fused"
+            },
             "parents": [
                 "drill",
                 "road-rap"
@@ -11375,6 +12703,10 @@
             ],
             "legacy": true,
             "name": "UK Funky",
+            "parentRelations": {
+                "house": "fused",
+                "uk-garage": "fused"
+            },
             "parents": [
                 "uk-garage",
                 "house"
@@ -11399,6 +12731,10 @@
             ],
             "legacy": true,
             "name": "UK Garage",
+            "parentRelations": {
+                "garage-house": "fused",
+                "jungle": "fused"
+            },
             "parents": [
                 "garage-house",
                 "jungle"
@@ -11445,6 +12781,10 @@
             ],
             "legacy": true,
             "name": "Urban Contemporary Gospel",
+            "parentRelations": {
+                "contemporary-christian-music": "fused",
+                "traditional-black-gospel": "fused"
+            },
             "parents": [
                 "traditional-black-gospel",
                 "contemporary-christian-music"
@@ -11491,6 +12831,10 @@
             ],
             "legacy": true,
             "name": "Viking Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "black-metal",
                 "folk"
@@ -11537,6 +12881,11 @@
             ],
             "legacy": true,
             "name": "War Metal",
+            "parentRelations": {
+                "black-metal": "fused",
+                "death-metal": "fused",
+                "grindcore": "fused"
+            },
             "parents": [
                 "black-metal",
                 "death-metal",
@@ -11561,6 +12910,11 @@
             ],
             "legacy": true,
             "name": "West Coast Blues",
+            "parentRelations": {
+                "jazz": "fused",
+                "jump-blues": "fused",
+                "texas-blues": "fused"
+            },
             "parents": [
                 "texas-blues",
                 "jump-blues",
@@ -11628,6 +12982,10 @@
             ],
             "legacy": true,
             "name": "Western Swing",
+            "parentRelations": {
+                "country": "fused",
+                "jazz": "fused"
+            },
             "parents": [
                 "country",
                 "jazz"
@@ -11652,6 +13010,11 @@
             ],
             "legacy": true,
             "name": "Wonky Pop",
+            "parentRelations": {
+                "dance-punk": "fused",
+                "post-punk-revival": "fused",
+                "synth-pop": "fused"
+            },
             "parents": [
                 "synth-pop",
                 "dance-punk",
@@ -11677,6 +13040,11 @@
             ],
             "legacy": true,
             "name": "Zydeco",
+            "parentRelations": {
+                "blues": "fused",
+                "cajun-music": "fused",
+                "rhythm-and-blues": "fused"
+            },
             "parents": [
                 "cajun-music",
                 "blues",
@@ -11955,6 +13323,9 @@
             ],
             "legacy": true,
             "name": "Galant",
+            "parentRelations": {
+                "classical": "reaction"
+            },
             "parents": [
                 "classical"
             ],
@@ -12231,6 +13602,10 @@
             ],
             "legacy": true,
             "name": "Singspiel",
+            "parentRelations": {
+                "ballad-opera": "fused",
+                "opera-comique": "fused"
+            },
             "parents": [
                 "ballad-opera",
                 "opera-comique"
@@ -12481,6 +13856,10 @@
             ],
             "legacy": true,
             "name": "Polonaise",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12504,6 +13883,10 @@
             ],
             "legacy": true,
             "name": "Mazurka",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12550,6 +13933,10 @@
             ],
             "legacy": true,
             "name": "Tarantella",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12573,6 +13960,10 @@
             ],
             "legacy": true,
             "name": "Habanera",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12618,6 +14009,10 @@
             ],
             "legacy": true,
             "name": "Cs\u00e1rd\u00e1s",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12641,6 +14036,10 @@
             ],
             "legacy": true,
             "name": "Bolero (Spanish Dance)",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -12664,6 +14063,10 @@
             ],
             "legacy": true,
             "name": "Fandango",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"
@@ -13040,6 +14443,10 @@
             ],
             "legacy": true,
             "name": "Electroacoustic Music",
+            "parentRelations": {
+                "classical": "fused",
+                "electronic": "fused"
+            },
             "parents": [
                 "classical",
                 "electronic"
@@ -13063,6 +14470,10 @@
             ],
             "legacy": true,
             "name": "Acousmatic Music",
+            "parentRelations": {
+                "electroacoustic-music": "fused",
+                "musique-concrete": "fused"
+            },
             "parents": [
                 "musique-concrete",
                 "electroacoustic-music"
@@ -13115,6 +14526,10 @@
             ],
             "legacy": true,
             "name": "Powerviolence",
+            "parentRelations": {
+                "hardcore-punk": "fused",
+                "thrashcore": "fused"
+            },
             "parents": [
                 "hardcore-punk",
                 "thrashcore"
@@ -13168,6 +14583,10 @@
             ],
             "legacy": true,
             "name": "Cybergrind",
+            "parentRelations": {
+                "electronic": "fused",
+                "grindcore": "fused"
+            },
             "parents": [
                 "grindcore",
                 "electronic"
@@ -13195,6 +14614,10 @@
             ],
             "legacy": true,
             "name": "Rap Rock",
+            "parentRelations": {
+                "hip-hop": "fused",
+                "rock": "fused"
+            },
             "parents": [
                 "hip-hop",
                 "rock"
@@ -13221,6 +14644,10 @@
             ],
             "legacy": true,
             "name": "Moombahton",
+            "parentRelations": {
+                "house": "fused",
+                "reggaeton": "fused"
+            },
             "parents": [
                 "house",
                 "reggaeton"
@@ -13247,6 +14674,10 @@
             ],
             "legacy": true,
             "name": "Kuduro",
+            "parentRelations": {
+                "house": "fused",
+                "techno": "fused"
+            },
             "parents": [
                 "house",
                 "techno"
@@ -13324,6 +14755,10 @@
             ],
             "legacy": true,
             "name": "Gqom",
+            "parentRelations": {
+                "house": "fused",
+                "kwaito": "fused"
+            },
             "parents": [
                 "house",
                 "kwaito"
@@ -13349,6 +14784,10 @@
             ],
             "legacy": true,
             "name": "Baltimore Club",
+            "parentRelations": {
+                "breakbeat": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "house",
                 "breakbeat"
@@ -13374,6 +14813,10 @@
             ],
             "legacy": true,
             "name": "Jersey Club",
+            "parentRelations": {
+                "baltimore-club": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "baltimore-club",
                 "house"
@@ -13449,6 +14892,12 @@
             ],
             "legacy": true,
             "name": "Tribal Guarachero",
+            "parentRelations": {
+                "cumbia": "fused",
+                "electro-house": "fused",
+                "techno": "fused",
+                "tribal-house": "fused"
+            },
             "parents": [
                 "cumbia",
                 "techno",
@@ -13477,6 +14926,11 @@
             ],
             "legacy": true,
             "name": "Raptor House",
+            "parentRelations": {
+                "house": "fused",
+                "techno": "fused",
+                "tribal-house": "fused"
+            },
             "parents": [
                 "house",
                 "tribal-house",
@@ -13504,6 +14958,10 @@
             ],
             "legacy": true,
             "name": "Bubbling",
+            "parentRelations": {
+                "dancehall": "fused",
+                "house": "fused"
+            },
             "parents": [
                 "dancehall",
                 "house"
@@ -13530,6 +14988,12 @@
             ],
             "legacy": true,
             "name": "Ghettotech",
+            "parentRelations": {
+                "detroit-techno": "fused",
+                "electro": "fused",
+                "ghetto-house": "fused",
+                "miami-bass": "fused"
+            },
             "parents": [
                 "ghetto-house",
                 "electro",
@@ -13658,6 +15122,10 @@
             ],
             "legacy": true,
             "name": "Benga",
+            "parentRelations": {
+                "congolese-rumba": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "congolese-rumba"
@@ -13755,6 +15223,11 @@
             ],
             "legacy": true,
             "name": "Singeli",
+            "parentRelations": {
+                "bongo-flava": "fused",
+                "muziki-wa-dansi": "fused",
+                "taarab": "fused"
+            },
             "parents": [
                 "taarab",
                 "muziki-wa-dansi",
@@ -13807,6 +15280,10 @@
             ],
             "legacy": true,
             "name": "Shashmaqam",
+            "parentRelations": {
+                "classical": "fused",
+                "folk": "fused"
+            },
             "parents": [
                 "folk",
                 "classical"

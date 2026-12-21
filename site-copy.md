@@ -880,3 +880,35 @@ Method
 
 === footer.closing ===
 subgenreproject.com · Started December 2026 · An open archive of new subgenres
+
+=== primer.heading ===
+
+A Primer: How This Archive Works
+
+=== primer.what_counts ===
+
+**What counts as a subgenre.** A subgenre is three things: a name, a set of sonic laws, and a body of work that proves the laws hold. A name without laws is a nickname. Laws without music are a manifesto. Music without laws is just music. This archive admits nothing that is missing a leg. No name, no laws, no catalogue. No subgenre.
+
+=== primer.laws_not_resemblance ===
+
+**Laws, not resemblance.** Most ways of sorting music group songs that sound alike. This archive defines a subgenre by its laws: the rules a piece of music must obey to belong. Two songs can sound nothing alike and be the same subgenre, if both keep the same laws. Two songs can sound nearly identical and belong to different subgenres, if their laws differ. Resemblance fades as styles drift. A constitution holds.
+
+=== primer.lineage_and_order ===
+
+**Lineage and order.** Every subgenre descends from earlier music. Follow the parent links upward and you reach a root genre: rap, disco, metal, classical. A subgenre one step below a root is first order. Two steps down, second order. The order is not assigned by anyone. It is counted from the lineage, and it has no ceiling. This archive holds a subgenre of the twenty-fifth order, a genre called Padfall, whose whole lineage you can read on its card. It is there to prove the counting works.
+
+=== primer.branches_and_fusions ===
+
+**Branches and fusions.** A lineage grows two ways. Sometimes a subgenre splits, and each branch keeps the parent laws and adds its own. Sometimes two genres fuse, and the child has two parents, or more, and its laws blend theirs in stated proportions. Both kinds of birth are recorded on every card, in the breadcrumb line that traces the genre back to its roots.
+
+=== primer.kinds_of_descent ===
+
+**Kinds of descent.** Not every child honors its parent. Some subgenres are derived: the parent's rules, modified in continuity. Some are fusions. And some are reactions: genres born inside a parent's scene by repudiating its central law, keeping the technique and inverting the soul. Where that is the documented story, the card says so. Lineage records where a genre came from. It never promises what the genre obeyed.
+
+=== primer.legacy_and_new ===
+
+**Legacy and new.** Subgenres existed for a century before this project began. Entries that predate the project wear a bronze card and a Legacy badge, and they are held to the same bar as everything else. The rest of the archive is the project's own era: original creations, collaborations, submissions from other creators, and works created by AI itself. Every card states which it is.
+
+=== primer.how_to_search ===
+
+**How to search.** Search does not only match names. It matches the text of the laws and the traits of each genre, so you can search for an instrument, a technique, a subject, or a place, and find the subgenres whose laws demand it. Filters narrow by origin, by order, and by ancestor. If you can describe the music, the archive can usually find the genre that requires it.
