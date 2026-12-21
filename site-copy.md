@@ -912,3 +912,6 @@ A Primer: How This Archive Works
 === primer.how_to_search ===
 
 **How to search.** Search does not only match names. It matches the text of the laws and the traits of each genre, so you can search for an instrument, a technique, a subject, or a place, and find the subgenres whose laws demand it. Filters narrow by origin, by order, and by ancestor. If you can describe the music, the archive can usually find the genre that requires it.
+
+=== archive.eras_label ===
+Eras
