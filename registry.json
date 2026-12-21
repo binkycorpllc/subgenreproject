@@ -1,4 +1,98 @@
 {
+ "roots": [
+  {
+   "id": "rap",
+   "name": "Rap"
+  },
+  {
+   "id": "disco",
+   "name": "Disco"
+  },
+  {
+   "id": "spa-music",
+   "name": "Spa Music"
+  },
+  {
+   "id": "pop",
+   "name": "Pop"
+  },
+  {
+   "id": "novelty",
+   "name": "Novelty"
+  },
+  {
+   "id": "electronic",
+   "name": "Electronic"
+  },
+  {
+   "id": "blues",
+   "name": "Blues"
+  },
+  {
+   "id": "classical",
+   "name": "Classical"
+  },
+  {
+   "id": "country",
+   "name": "Country"
+  },
+  {
+   "id": "experimental",
+   "name": "Experimental"
+  },
+  {
+   "id": "folk",
+   "name": "Folk"
+  },
+  {
+   "id": "funk",
+   "name": "Funk"
+  },
+  {
+   "id": "gospel",
+   "name": "Gospel"
+  },
+  {
+   "id": "hip-hop",
+   "name": "Hip Hop"
+  },
+  {
+   "id": "jamaican",
+   "name": "Jamaican Music"
+  },
+  {
+   "id": "jazz",
+   "name": "Jazz"
+  },
+  {
+   "id": "latin",
+   "name": "Latin"
+  },
+  {
+   "id": "metal",
+   "name": "Metal"
+  },
+  {
+   "id": "punk",
+   "name": "Punk"
+  },
+  {
+   "id": "reggae",
+   "name": "Reggae"
+  },
+  {
+   "id": "rnb",
+   "name": "R&B"
+  },
+  {
+   "id": "rock",
+   "name": "Rock"
+  },
+  {
+   "id": "soul",
+   "name": "Soul"
+  }
+ ],
  "entries": [
   {
    "concept": "Acid house emerged in Chicago in the mid 1980s around the squelching resonance of the Roland TB 303 bass synthesizer. Phuture's Acid Tracks is widely cited as its founding record, and it powered the UK rave explosion.",
@@ -23869,100 +23963,1781 @@
     "turkish-folk": "fused",
     "folk-rock": "fused"
    }
-  }
- ],
- "roots": [
-  {
-   "id": "rap",
-   "name": "Rap"
   },
   {
-   "id": "disco",
-   "name": "Disco"
+   "concept": "A less serious branch of Western classical music built from short, tuneful orchestral pieces, rooted in British seaside and theatre orchestras and reaching its heyday on mid 20th century radio. Eric Coates, Albert Ketèlbey, Robert Farnon and Leroy Anderson wrote much of its standard repertoire, and many pieces survive as radio and television signature themes.",
+   "id": "light-music",
+   "keywords": [
+    "light music",
+    "Eric Coates",
+    "BBC Light Programme",
+    "mood music",
+    "signature tune",
+    "orchestral miniature"
+   ],
+   "laws": [
+    "Short through composed orchestral pieces or suites, usually a few minutes long, written for wide appeal",
+    "Melody is the main event: an arresting main theme, a contrasting middle section, then the theme returns",
+    "Conventional orchestra led by strings, with woodwind countermelodies and harp colour, and no vocals or popular music instruments as the usual boundary",
+    "Descriptive or pictorial titles are common, and pieces were often written to order as signature tunes and programme themes"
+   ],
+   "legacy": true,
+   "name": "Light Music",
+   "parents": [
+    "classical"
+   ],
+   "status": "established"
   },
   {
-   "id": "spa-music",
-   "name": "Spa Music"
+   "concept": "The dominant adult popular style of the 1950s to the 1970s, built on lush string arrangements of standards, film themes and softened current hits, with a minority share of non rock vocals. It began as a named radio format in the 1940s United States, carried its own Billboard chart, and fed later styles from space age pop to chill out.",
+   "id": "easy-listening",
+   "keywords": [
+    "easy listening",
+    "middle of the road",
+    "MOR",
+    "orchestral pop",
+    "Percy Faith",
+    "Mantovani",
+    "with strings"
+   ],
+   "laws": [
+    "Strings lead: sweeping orchestral arrangements are the signature sound, summed up in the period tag with strings",
+    "Repertoire centres on standards, show and film themes, and instrumental covers of popular songs, mostly from before the rock and roll era",
+    "Vocals are present but rationed, favouring crooners and close harmony groups over rock singers",
+    "Tempos and arrangements are varied across the broadcast day rather than held at one background level, which separated it from the beautiful music format"
+   ],
+   "legacy": true,
+   "name": "Easy Listening",
+   "parentRelations": {
+    "light-music": "fused",
+    "swing": "fused"
+   },
+   "parents": [
+    "light-music",
+    "swing"
+   ],
+   "status": "established"
   },
   {
-   "id": "pop",
-   "name": "Pop"
+   "concept": "A 1950s American genre of imagined travel: lush jazz and pop arrangements dressed with the instruments and rhythms of Oceania, Southeast Asia, Latin America and Africa, made for hi-fi living rooms rather than for accuracy about any real tradition. Les Baxter set the orchestral template with Ritual of the Savage in 1951, and Martin Denny's 1957 album Exotica gave the genre its name.",
+   "id": "exotica",
+   "keywords": [
+    "exotica",
+    "Martin Denny",
+    "Les Baxter",
+    "Arthur Lyman",
+    "Quiet Village",
+    "tiki",
+    "bird calls"
+   ],
+   "laws": [
+    "The subject is an imagined faraway place: music evokes jungles, islands and ports the listener has never visited",
+    "Exotic percussion is structural: congas, bongos, gongs, boobams, log drums, bell trees and kotos carry the arrangements",
+    "Imitated nature sounds, above all bird calls and frog croaks, are part of the instrumentation",
+    "Two documented formats: Baxter's full orchestra and Denny's small vibraphone led combo",
+    "Fidelity to source traditions is explicitly not the goal: the borrowings are American fantasy, arranged for stereo demonstration as much as for listening"
+   ],
+   "legacy": true,
+   "name": "Exotica",
+   "parentRelations": {
+    "jazz": "fused",
+    "space-age-pop": "fused"
+   },
+   "parents": [
+    "space-age-pop",
+    "jazz"
+   ],
+   "status": "established"
   },
   {
-   "id": "novelty",
-   "name": "Novelty"
+   "concept": "Psychedelic music made after psychedelia's first era, developed in the late 1970s as an outgrowth of the British post-punk scene and taken up by the American Paisley Underground and later indie generations. Its acts either emulate the sounds and production of 1960s psychedelia or apply its ethos to newer styles, and its 1980s British wave spawned dream pop and shoegaze.",
+   "id": "neo-psychedelia",
+   "keywords": [
+    "neo-psychedelia",
+    "neo-psych",
+    "acid punk",
+    "Paisley Underground",
+    "Teardrop Explodes",
+    "Echo and the Bunnymen",
+    "Elephant 6"
+   ],
+   "laws": [
+    "1960s psychedelia is the explicit source book: its production tricks, songwriting and imagery are quoted on purpose",
+    "Two documented modes: faithful emulation of the era, or its ethos applied to post-punk and indie styles",
+    "Effects heavy guitars, layered studio production, reverb and delay treatments recur across acts",
+    "Surreal, whimsical or literary lyrics in the 1960s manner",
+    "It lives inside alternative and underground music rather than the charts, with only occasional mainstream crossover"
+   ],
+   "legacy": true,
+   "name": "Neo-Psychedelia",
+   "parentRelations": {
+    "new-wave": "fused",
+    "post-punk": "fused",
+    "psychedelic-rock": "fused"
+   },
+   "parents": [
+    "psychedelic-rock",
+    "post-punk",
+    "new-wave"
+   ],
+   "status": "established"
   },
   {
-   "id": "electronic",
-   "name": "Electronic"
+   "concept": "A European post-punk genre of the late 1970s and early 1980s, centred on France, Belgium and Poland, where bands swapped punk's heat for icy minimalism. Acts such as Marquis de Sade, KaS Product, Asylum Party and Trisomie 21 built the style on affordable portable synthesizers, militant rhythm sections and detached vocals, often in their native languages.",
+   "id": "coldwave",
+   "keywords": [
+    "coldwave",
+    "cold wave",
+    "la vague froide",
+    "Marquis de Sade",
+    "KaS Product",
+    "French post-punk",
+    "minimal synth"
+   ],
+   "laws": [
+    "Minimalist arrangements with less guitar and more analogue synthesizer experimentation than punk",
+    "Detached, depressive vocal delivery and a deliberately cold emotional tone",
+    "Rigid, militant rhythm sections under sparse melodic lines",
+    "Do it yourself production and cassette culture distribution, modelled on Kraftwerk and Factory Records practice",
+    "Note: the American use of coldwave for an industrial metal style is a separate, unrelated usage"
+   ],
+   "legacy": true,
+   "name": "Coldwave",
+   "parentRelations": {
+    "electronic": "fused",
+    "post-punk": "fused"
+   },
+   "parents": [
+    "post-punk",
+    "electronic"
+   ],
+   "status": "established"
   },
   {
-   "id": "blues",
-   "name": "Blues"
+   "concept": "Dance music practised by rock musicians, formed in the late 1970s and early 1980s as punk and disco both declined, fusing Philly soul, disco and funk practice with rock and pop rock forms. New Order, Blondie, Talking Heads' Tom Tom Club offshoot and the Human League were its first wave, and it later fed alternative dance and the 2000s alternative mainstream.",
+   "id": "dance-rock",
+   "keywords": [
+    "dance-rock",
+    "disco-rock",
+    "DOR",
+    "New Order",
+    "Blondie",
+    "Human League",
+    "post-disco"
+   ],
+   "laws": [
+    "Rock band format aimed at the dancefloor: simple, repetitive dance rhythms and heavy basslines under rock song structures",
+    "Disco and funk rhythm practice with fewer rhythm and blues influences than the disco it succeeded",
+    "Keyboards, drum machines and sequencers sit alongside guitars as core instruments",
+    "Hooks stay pop: the genre kept new wave's commercial songcraft while restoring the groove punk had dropped"
+   ],
+   "legacy": true,
+   "name": "Dance-Rock",
+   "parentRelations": {
+    "pop-rock": "fused",
+    "post-disco": "fused",
+    "post-punk": "fused"
+   },
+   "parents": [
+    "post-disco",
+    "pop-rock",
+    "post-punk"
+   ],
+   "status": "established"
   },
   {
-   "id": "classical",
-   "name": "Classical"
+   "concept": "A genre mixing the melodic song structure of alternative and indie rock with electronic beats, synths, samples and the club orientation of post-disco dance music. AllMusic cites New Order's 1982 and 1983 recordings, which fused post-punk with Kraftwerk style synth-pop, as the genre's starting point, and it shaped the Madchester, trip hop and rave scenes that followed.",
+   "id": "alternative-dance",
+   "keywords": [
+    "alternative dance",
+    "indie dance",
+    "underground dance",
+    "New Order",
+    "Hacienda",
+    "club orientation",
+    "post-disco"
+   ],
+   "laws": [
+    "Alternative rock songwriting carried by electronic beats, synths and samples rather than a live rhythm section alone",
+    "Club culture is a working ingredient, not a remix afterthought: tracks are built to function in clubs",
+    "Each act is identified by a signature fusion of specific elements, so the genre is a method more than one fixed sound",
+    "Artists were usually on small independent labels even when the records crossed over, as with the Prodigy and the Chemical Brothers in the 1990s"
+   ],
+   "legacy": true,
+   "name": "Alternative Dance",
+   "parentRelations": {
+    "alternative-rock": "fused",
+    "post-disco": "fused",
+    "post-punk": "fused",
+    "synth-pop": "fused"
+   },
+   "parents": [
+    "alternative-rock",
+    "post-disco",
+    "synth-pop",
+    "post-punk"
+   ],
+   "status": "established"
   },
   {
-   "id": "country",
-   "name": "Country"
+   "concept": "A British dance oriented rock genre of the late 1980s and early 1990s, named for the loose clothing of its scene and characterised by psychedelic, acid house influenced guitar music with a prominent funk groove. It grew out of the Madchester scene but was not confined to Manchester, and reference works divide the era's acts into baggy acts and the more techno leaning alternative dance acts.",
+   "id": "baggy",
+   "keywords": [
+    "baggy",
+    "Stone Roses",
+    "Happy Mondays",
+    "Flowered Up",
+    "funk groove",
+    "indie dance era",
+    "Joe Bloggs"
+   ],
+   "laws": [
+    "Looping basslines and hypnotic four bar drum patterns drawn from acid house under guitar band songs",
+    "Funk grooves and wah guitar set against the looser psychedelic atmosphere, or jangling indie pop guitars over bouncing rhythms",
+    "Spacious production in the Martin Hannett lineage is a recognised trademark of the sound",
+    "The mood aims at the sunny optimism of 1960s psychedelic pop, modernised by contemporary dance practice",
+    "The name comes from the fashion: baggy flared jeans, bright or tie dye tops and the fishing hat associated with the Stone Roses' Reni"
+   ],
+   "legacy": true,
+   "name": "Baggy",
+   "parentRelations": {
+    "acid-house": "fused",
+    "madchester": "fused",
+    "neo-psychedelia": "fused"
+   },
+   "parents": [
+    "madchester",
+    "neo-psychedelia",
+    "acid-house"
+   ],
+   "status": "established"
   },
   {
-   "id": "experimental",
-   "name": "Experimental"
+   "concept": "An American indie rock subgenre of the late 1980s and early 1990s, first known simply as lo-fi, that turned low fidelity recording and minimal proficiency from limitations into a deliberate aesthetic. Pavement, Guided by Voices, Sebadoh and Beck defined it in the 1990s, and a 2010s generation including Mac DeMarco and Courtney Barnett revived it.",
+   "id": "slacker-rock",
+   "keywords": [
+    "slacker rock",
+    "lo-fi indie",
+    "Pavement",
+    "Guided by Voices",
+    "Sebadoh",
+    "deadpan",
+    "Generation X"
+   ],
+   "laws": [
+    "Lo-fi is a choice, not a budget accident: home and four track recording imperfections are kept and prized",
+    "Technical proficiency and production polish are deliberately minimised or rejected",
+    "Apathetic, deadpan singing and slouched delivery are the vocal signature",
+    "Catchy, melodic guitar songs sit inside the rough presentation, which is what separated it from pure noise practice"
+   ],
+   "legacy": true,
+   "name": "Slacker Rock",
+   "parentRelations": {
+    "indie-rock": "fused",
+    "noise-pop": "fused"
+   },
+   "parents": [
+    "indie-rock",
+    "noise-pop"
+   ],
+   "status": "established"
   },
   {
-   "id": "folk",
-   "name": "Folk"
+   "concept": "The British alternative rock that followed Britpop from about 1997, when emerging bands avoided the Britpop label while still producing music derived from it. Travis, Coldplay, Keane and Snow Patrol led it commercially, mixing British traditional rock with American indie influences, less parochial lyrics and more introspective songwriting than Britpop at its height.",
+   "id": "post-britpop",
+   "keywords": [
+    "post-britpop",
+    "Coldplay",
+    "Travis",
+    "Keane",
+    "Snow Patrol",
+    "introspective",
+    "post 1997"
+   ],
+   "laws": [
+    "Guitar based songs mixing 1960s and 1970s British pop and traditional rock with American indie rock influences",
+    "Lyrics turn inward: introspection and melancholy replace Britpop's parochial celebration of British and London life",
+    "Experimental and art rock elements are admitted more freely than Britpop allowed, following Radiohead and the Verve",
+    "Acts came from across the United Kingdom, not only London, and aimed at international rather than purely British success"
+   ],
+   "legacy": true,
+   "name": "Post-Britpop",
+   "parentRelations": {
+    "britpop": "fused",
+    "alternative-rock": "fused"
+   },
+   "parents": [
+    "britpop",
+    "alternative-rock"
+   ],
+   "status": "established"
   },
   {
-   "id": "funk",
-   "name": "Funk"
+   "concept": "A genre that emerged in 1980s England when musicians from the post-punk and industrial underground, above all Death in June, Current 93 and Sol Invictus, turned to acoustic folk instrumentation and traditional European material. First called apocalyptic folk, it can be purely acoustic or blend folk playing with piano, strings and industrial or experimental sound.",
+   "id": "neofolk",
+   "keywords": [
+    "neofolk",
+    "apocalyptic folk",
+    "Death in June",
+    "Current 93",
+    "Sol Invictus",
+    "dark folk",
+    "heathen"
+   ],
+   "laws": [
+    "Acoustic folk instrumentation leads, with the strummed guitar as the central instrument",
+    "Industrial method survives the change of sound: tape collage, ritual framing and limited edition, artefact style releases",
+    "Lyrics draw on European history and mythology, heathenry, romanticism, occultism and nature",
+    "Archaic and literary references, runes and historical imagery are standard parts of the presentation",
+    "Personnel and labels overlap heavily with martial industrial and the wider post-industrial scene"
+   ],
+   "legacy": true,
+   "name": "Neofolk",
+   "parentRelations": {
+    "dark-ambient": "fused",
+    "folk": "fused",
+    "industrial": "fused",
+    "post-punk": "fused"
+   },
+   "parents": [
+    "folk",
+    "post-punk",
+    "industrial",
+    "dark-ambient"
+   ],
+   "status": "established"
   },
   {
-   "id": "gospel",
-   "name": "Gospel"
+   "concept": "Martial industrial is an offshoot of industrial music that developed in 1980s Europe, pioneered by Laibach's incorporation of military marches into industrial music and developed by acts such as Les Joyaux de la Princesse, Der Blutharsch and Arditi. Wikipedia maintains a dedicated article with infobox origins in industrial, neoclassical dark wave, neofolk, marches and dark ambient.",
+   "id": "martial-industrial",
+   "keywords": [
+    "martial industrial",
+    "military pop",
+    "Laibach",
+    "Der Blutharsch",
+    "Arditi",
+    "Les Joyaux de la Princesse",
+    "marches"
+   ],
+   "laws": [
+    "Military march rhythms, above all snare and timpani patterns, as the rhythmic spine",
+    "Samples of historical speeches, marches and wartime recordings",
+    "Neoclassical orchestration and dark ambient atmospheres over industrial noise",
+    "Neofolk melodies admitted alongside the orchestral and noise elements",
+    "Ominous, dramatic atmosphere and thematology of war, history and mass politics"
+   ],
+   "legacy": true,
+   "name": "Martial Industrial",
+   "parentRelations": {
+    "dark-ambient": "fused",
+    "industrial": "fused",
+    "neoclassical-darkwave": "fused",
+    "neofolk": "fused"
+   },
+   "parents": [
+    "industrial",
+    "neofolk",
+    "neoclassical-darkwave",
+    "dark-ambient"
+   ],
+   "status": "established"
   },
   {
-   "id": "hip-hop",
-   "name": "Hip Hop"
+   "concept": "Darkwave emerged in the late 1970s as the dark counterpart of new wave and post-punk, built on minor key tonality, introspective lyrics and an undertone of sorrow. Wikipedia maintains it as a genre in its own right with a documented subgenre family that includes coldwave, ethereal wave, gothic rock, neoclassical dark wave, neofolk and Neue Deutsche Todeskunst, and MusicBrainz maintains a matching genre page.",
+   "id": "darkwave",
+   "keywords": [
+    "darkwave",
+    "dark wave",
+    "Clan of Xymox",
+    "wavers",
+    "minor key",
+    "Projekt Records"
+   ],
+   "laws": [
+    "Minor key tonality and melancholy, romantic or bleak mood as the centre of the style",
+    "Introspective lyrics with an undertone of sorrow rather than pop optimism",
+    "Chordophones such as guitar, violin and piano alongside synthesizer, sampler and drum machine",
+    "Slower tempos and lower pitches than mainstream new wave"
+   ],
+   "legacy": true,
+   "name": "Darkwave",
+   "parentRelations": {
+    "new-wave": "fused",
+    "post-punk": "fused"
+   },
+   "parents": [
+    "new-wave",
+    "post-punk"
+   ],
+   "status": "established"
   },
   {
-   "id": "jamaican",
-   "name": "Jamaican Music"
+   "concept": "Ethereal wave is a subgenre of dark wave that developed in the early 1980s in the United Kingdom as an outgrowth of gothic rock, represented mainly by 4AD bands such as Cocteau Twins, This Mortal Coil and early Dead Can Dance. Wikipedia maintains a dedicated article with infobox origins in dark wave, gothic rock, post-punk and new wave, and MusicBrainz lists it as a subgenre of dark wave.",
+   "id": "ethereal-wave",
+   "keywords": [
+    "ethereal wave",
+    "ethereal darkwave",
+    "ethereal goth",
+    "4AD",
+    "Cocteau Twins",
+    "This Mortal Coil",
+    "Projekt Records"
+   ],
+   "laws": [
+    "Effects laden guitar soundscapes in minor keys creating a dark, wistful atmosphere",
+    "Post-punk oriented bass lines at restrained downtempo to midtempo pace",
+    "High register female vocals, sometimes operatic and hard to decipher",
+    "Extensive drum machine use, established by Cocteau Twins and early Dead Can Dance",
+    "Romantic and pre-Raphaelite imagery in presentation"
+   ],
+   "legacy": true,
+   "name": "Ethereal Wave",
+   "parentRelations": {
+    "darkwave": "fused",
+    "gothic-rock": "fused"
+   },
+   "parents": [
+    "darkwave",
+    "gothic-rock"
+   ],
+   "status": "established"
   },
   {
-   "id": "jazz",
-   "name": "Jazz"
+   "concept": "Neoclassical darkwave is a subgenre of dark wave characterised by elements of classical music used to create an ethereal, dramatic or melancholy atmosphere, initiated by acts such as Dead Can Dance and In the Nursery. It has no dedicated Wikipedia article, but MusicBrainz maintains it as a genre and a subgenre of dark wave, RYM maintains a genre page for it, and Wikipedia's dark wave article documents it as a named subgenre.",
+   "id": "neoclassical-darkwave",
+   "keywords": [
+    "neoclassical darkwave",
+    "neoclassical dark wave",
+    "Dead Can Dance",
+    "In the Nursery",
+    "Arcana",
+    "orchestral darkwave"
+   ],
+   "laws": [
+    "Orchestral components are structural, from real chamber instrumentation or orchestra derived synthesizer samples",
+    "Classical harmony and compositional forms replace rock song development",
+    "Ethereal, dramatic or melancholy atmosphere governs arrangement",
+    "Soprano or operatic vocals recur across the repertoire"
+   ],
+   "legacy": true,
+   "name": "Neoclassical Darkwave",
+   "parentRelations": {
+    "classical": "fused",
+    "darkwave": "fused"
+   },
+   "parents": [
+    "darkwave",
+    "classical"
+   ],
+   "status": "established"
   },
   {
-   "id": "latin",
-   "name": "Latin"
+   "concept": "Neue Deutsche Todeskunst, literally New German Death Art, developed in Germany in the late 1980s and is credited with establishing the German language in the dark wave movement. Wikipedia maintains a dedicated article with infobox origins in dark wave, gothic rock and neoclassical dark wave, and MusicBrainz lists it as a subgenre of dark wave.",
+   "id": "neue-deutsche-todeskunst",
+   "keywords": [
+    "Neue Deutsche Todeskunst",
+    "NDT",
+    "Das Ich",
+    "Goethes Erben",
+    "Relatives Menschsein",
+    "Lacrimosa",
+    "Danse Macabre"
+   ],
+   "laws": [
+    "German language poetic and metaphorical lyrics, often drawing on German philosophy and poetry",
+    "Neoclassical, gothic rock and darkwave elements combined in one arrangement",
+    "Highly theatrical stage presentation designed to address all the senses",
+    "Themes of transience, nihilism, existential philosophy, isolation and death",
+    "Some acts use classical Latin for lyrics and album names"
+   ],
+   "legacy": true,
+   "name": "Neue Deutsche Todeskunst",
+   "parentRelations": {
+    "darkwave": "fused",
+    "gothic-rock": "fused",
+    "neoclassical-darkwave": "fused"
+   },
+   "parents": [
+    "darkwave",
+    "gothic-rock",
+    "neoclassical-darkwave"
+   ],
+   "status": "established"
   },
   {
-   "id": "metal",
-   "name": "Metal"
+   "concept": "Deathrock is a rock subgenre that merges punk rock with gothic and glam rock visuals and elements of horror film scores, pioneered in the early 1980s Los Angeles punk scene by Christian Death, Kommunity FK, 45 Grave and the Super Heroines. Wikipedia maintains a dedicated article with its own infobox and characteristics section, distinct from the British gothic rock it later cross pollinated with.",
+   "id": "deathrock",
+   "keywords": [
+    "deathrock",
+    "death rock",
+    "Christian Death",
+    "45 Grave",
+    "Kommunity FK",
+    "Los Angeles punk",
+    "Batcave"
+   ],
+   "laws": [
+    "Driving, repetitive rhythm section in 4/4, bass and drums laying the foundation",
+    "Guitars play simple chords or effects driven leads for atmosphere rather than virtuosity",
+    "Lyrics introspective and surreal, dealing with isolation, gloom, loss, life and death",
+    "Camp horror and science fiction film themes in lyrics and visuals, with occasional rockabilly and surf elements",
+    "Gothic and glam theatrics in presentation"
+   ],
+   "legacy": true,
+   "name": "Deathrock",
+   "parentRelations": {
+    "glam-rock": "fused",
+    "post-punk": "fused",
+    "punk-rock": "fused"
+   },
+   "parents": [
+    "punk-rock",
+    "post-punk",
+    "glam-rock"
+   ],
+   "status": "established"
   },
   {
-   "id": "punk",
-   "name": "Punk"
+   "concept": "Dark cabaret draws on Weimar era cabaret, burlesque, vaudeville and music hall, and was adopted from the 1980s by post-punk and gothic rock acts before solidifying as a named genre around Projekt Records' 2005 compilation Projekt Presents: A Dark Cabaret. Wikipedia maintains a dedicated article with infobox origins in cabaret, burlesque, vaudeville, jazz and swing, and MusicBrainz maintains it as a genre.",
+   "id": "dark-cabaret",
+   "keywords": [
+    "dark cabaret",
+    "Tiger Lillies",
+    "Dresden Dolls",
+    "Brechtian punk cabaret",
+    "Weimar",
+    "Projekt Presents A Dark Cabaret"
+   ],
+   "laws": [
+    "Weimar cabaret, burlesque and vaudeville aesthetics carried by rock era performers",
+    "Piano, accordion and cello alongside guitar, bass and drums",
+    "Passionate theatrical vocals in the manner of Brecht and Weill song or Marlene Dietrich",
+    "Macabre, grotesque and blackly comic subject matter",
+    "Period costume and stage persona as part of the performance"
+   ],
+   "legacy": true,
+   "name": "Dark Cabaret",
+   "parentRelations": {
+    "gothic-rock": "fused",
+    "post-punk": "fused"
+   },
+   "parents": [
+    "post-punk",
+    "gothic-rock"
+   ],
+   "status": "established"
   },
   {
-   "id": "reggae",
-   "name": "Reggae"
+   "concept": "Gothabilly fuses rockabilly with the goth subculture; the name was first used by the Cramps in the late 1970s and the style was popularised by Skully Records' international gothabilly compilations in the mid 1990s. Wikipedia maintains a dedicated article with infobox origins in rockabilly and gothic rock, documenting a sound deliberately slower and more mood driven than psychobilly.",
+   "id": "gothabilly",
+   "keywords": [
+    "gothabilly",
+    "hellbilly",
+    "The Cramps",
+    "Skully Records",
+    "rockabilly",
+    "goth subculture"
+   ],
+   "laws": [
+    "Bluesy rockabilly framework with upright bass and simple rockabilly chord progressions",
+    "Slower tempos than psychobilly, emphasising mood over aggression",
+    "Gothic piano and jangly, reverb heavy guitar colours",
+    "Romantic, occult and horror themes rather than psychobilly's comic violence alone"
+   ],
+   "legacy": true,
+   "name": "Gothabilly",
+   "parentRelations": {
+    "gothic-rock": "fused",
+    "rockabilly": "fused"
+   },
+   "parents": [
+    "rockabilly",
+    "gothic-rock"
+   ],
+   "status": "established"
   },
   {
-   "id": "rnb",
-   "name": "R&B"
+   "concept": "Minimal wave is the retrospective classification, named by Veronica Vasicka's Minimal Wave label from 2005, for obscure stripped down electronic and synthesizer music of the late 1970s and early 1980s drawn from new wave, synth-pop, post-punk and coldwave. Wikipedia maintains a dedicated article with infobox origins in synth-pop, post-punk, coldwave and new wave, documenting shared production rules across a large rediscovered repertoire.",
+   "id": "minimal-wave",
+   "keywords": [
+    "minimal wave",
+    "minimal synth",
+    "Veronica Vasicka",
+    "Minimal Wave Records",
+    "cassette culture",
+    "pre-MIDI"
+   ],
+   "laws": [
+    "Minimal musical structures and relatively unpolished, home recorded production",
+    "Pre-MIDI analogue synthesizers and drum machines of the 1970s and 1980s only",
+    "Mechanical beats, short repetitive patterns and thin, trebly synth melodies",
+    "Synthesized sound presented as artificial rather than imitating acoustic instruments",
+    "Sincere detachment in vocals and themes, with futurist and science fiction influences"
+   ],
+   "legacy": true,
+   "name": "Minimal Wave",
+   "parentRelations": {
+    "coldwave": "fused",
+    "post-punk": "fused",
+    "synth-pop": "fused"
+   },
+   "parents": [
+    "synth-pop",
+    "post-punk",
+    "coldwave"
+   ],
+   "status": "established"
   },
   {
-   "id": "rock",
-   "name": "Rock"
+   "concept": "Power noise, also known as rhythmic noise, rhythm 'n' noise and distorted beat music, is a subgenre of noise and post-industrial music that originated in mid 1990s Germany, Belgium and the United Kingdom, pioneered earlier by Spanish act Esplendor Geometrico and developed by acts such as Noisex, Converter and Winterkalte. Wikipedia maintains a dedicated article with infobox origins in post-industrial music, noise, Japanoise, electro-industrial, hardcore techno and gabber.",
+   "id": "power-noise",
+   "keywords": [
+    "power noise",
+    "rhythmic noise",
+    "rhythm 'n' noise",
+    "distorted beat music",
+    "Esplendor Geometrico",
+    "Noisex",
+    "Ant-Zen"
+   ],
+   "laws": [
+    "Distorted kick drum, typically from a Roland TR-909, as the central sound",
+    "Militaristic 4/4 beats that make noise music structured and danceable",
+    "Usually instrumental, with melody subordinated to rhythm and distortion",
+    "Noise textures organised by beat rather than left as free form abstraction"
+   ],
+   "legacy": true,
+   "name": "Power Noise",
+   "parentRelations": {
+    "electro-industrial": "fused",
+    "gabber": "fused",
+    "japanoise": "fused",
+    "noise": "fused"
+   },
+   "parents": [
+    "noise",
+    "japanoise",
+    "electro-industrial",
+    "gabber"
+   ],
+   "status": "established"
   },
   {
-   "id": "soul",
-   "name": "Soul"
+   "concept": "Dark electro is a subgenre of electro-industrial developed in the early 1990s in central Europe; the term was first used in December 1992 for yelworC's debut album Brainstorming and describes groups such as yelworC and Placebo Effect. Wikipedia documents it in the electro-industrial article as a named derivative, the post-industrial infobox lists it as a subgenre, and MusicBrainz maintains dark electro as a genre.",
+   "id": "dark-electro",
+   "keywords": [
+    "dark electro",
+    "yelworC",
+    "Placebo Effect",
+    "Brainstorming",
+    "Celtic Circle Productions",
+    "horror soundscapes"
+   ],
+   "laws": [
+    "Electro-industrial framework inspired by The Klinik and Skinny Puppy",
+    "Gothic horror soundscapes and occult themes",
+    "Grunts or distorted vocals over sequenced electronics",
+    "Central European club orientation, later displaced by aggrotech and futurepop"
+   ],
+   "legacy": true,
+   "name": "Dark Electro",
+   "parents": [
+    "electro-industrial"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Aggrotech, also known as hellektro, harsh EBM and terror EBM, is a derivative form of dark electro with a strong influence from industrial hardcore that first surfaced in the mid to late 1990s, carried by acts such as Hocico, Suicide Commando, Combichrist and Grendel. Wikipedia documents it as a named derivative in the electro-industrial article and in the post-industrial subgenre list.",
+   "id": "aggrotech",
+   "keywords": [
+    "aggrotech",
+    "hellektro",
+    "harsh EBM",
+    "terror EBM",
+    "Hocico",
+    "Suicide Commando",
+    "Combichrist"
+   ],
+   "laws": [
+    "Aggressive beats built on the straight techno bass drum of the Roland TR-909",
+    "Prominent lead synth lines, especially Roland JP-8000 supersaw sounds",
+    "Harsh, distorted and pitch shifted vocals with static and glitch effects",
+    "Dark, pessimistic or militant lyrics delivered for the dancefloor"
+   ],
+   "legacy": true,
+   "name": "Aggrotech",
+   "parents": [
+    "dark-electro"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Industrial hip hop is a fusion genre of industrial music and hip hop that emerged in the mid 1980s in the work of Mark Stewart, Bill Laswell and Adrian Sherwood, and was carried forward by Tackhead, the Disposable Heroes of Hiphoprisy, Godflesh members' projects, Dalek, Death Grips and clipping. Wikipedia maintains a dedicated article with infobox origins in industrial, hip hop, no wave, post-punk, industrial rock, post-industrial music and noise.",
+   "id": "industrial-hip-hop",
+   "keywords": [
+    "industrial hip hop",
+    "Mark Stewart",
+    "Tackhead",
+    "Adrian Sherwood",
+    "Dalek",
+    "Death Grips",
+    "clipping."
+   ],
+   "laws": [
+    "Industrial production methods, cut up, noise and tape manipulation, applied to hip hop rhythm and rapping",
+    "Samplers, drum machines and electronics carry the beat rather than funk breaks alone",
+    "Abrasive, dense sound design with volume and intensity modelled on Public Enemy and industrial acts",
+    "Politically charged, dystopian or confrontational lyrical stance"
+   ],
+   "legacy": true,
+   "name": "Industrial Hip Hop",
+   "parentRelations": {
+    "hip-hop": "fused",
+    "industrial": "fused"
+   },
+   "parents": [
+    "industrial",
+    "hip-hop"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Neue Deutsche Harte, also known as dance metal, is a crossover style that developed in Germany and Austria in the early to mid 1990s; the term was coined by the music press after Rammstein's 1995 debut Herzeleid, and its rudiments were set by Oomph! on Sperm in 1994. Wikipedia maintains a dedicated article with infobox origins in Neue Deutsche Welle, alternative metal, groove metal, electro-industrial, techno and industrial metal.",
+   "id": "neue-deutsche-harte",
+   "keywords": [
+    "Neue Deutsche Harte",
+    "NDH",
+    "dance metal",
+    "Rammstein",
+    "Oomph!",
+    "Megaherz",
+    "Eisbrecher"
+   ],
+   "laws": [
+    "Metal band setup of guitar, bass, drums and vocals plus keyboards, synthesizers and samples",
+    "Staccato, monotonous low tuned guitar riffs locked to a danceable electronic beat",
+    "Lyrics generally in German, often with a rolled R delivery popularised by Rammstein",
+    "Emphasis on showmanship and a pronounced, repetitive rhythmic base"
+   ],
+   "legacy": true,
+   "name": "Neue Deutsche Harte",
+   "parentRelations": {
+    "alternative-metal": "fused",
+    "electro-industrial": "fused",
+    "groove-metal": "fused",
+    "techno": "fused"
+   },
+   "parents": [
+    "alternative-metal",
+    "groove-metal",
+    "electro-industrial",
+    "techno"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Witch house is a microgenre of electronic music pioneered by Salem from 2006 and named in 2009, characterised by trap style drum loops, heavily layered basslines, high pitched keyboard effects and occult, gothic inspired aesthetics. Wikipedia maintains a dedicated article with infobox origins in trap, chopped and screwed, noise, drone, ambient house, Houston hip hop, shoegaze, industrial and gothic rock.",
+   "id": "witch-house",
+   "keywords": [
+    "witch house",
+    "drag",
+    "screwgaze",
+    "haunted house",
+    "Salem",
+    "oOoOO",
+    "Tri Angle"
+   ],
+   "laws": [
+    "Hip hop drum machines and trap style loops slowed and dragged in the chopped and screwed manner",
+    "Vocals heavily altered, distorted, pitched down or reversed until barely intelligible",
+    "Dense reverb, noise atmospherics and dark synthpop influenced lead melodies",
+    "Occult and gothic imagery, including symbol laden typography in artist and track names"
+   ],
+   "legacy": true,
+   "name": "Witch House",
+   "parentRelations": {
+    "chopped-and-screwed": "fused",
+    "industrial": "fused",
+    "shoegaze": "fused",
+    "trap": "fused"
+   },
+   "parents": [
+    "chopped-and-screwed",
+    "trap",
+    "shoegaze",
+    "industrial"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Darksynth is the dark, horror influenced subgenre of synthwave exemplified by Perturbator and Carpenter Brut, shifting synthwave away from bright French electro house influences toward the horror film terrains of John Carpenter and Goblin, infused with post-punk, industrial and EBM sounds. Wikipedia's synthwave article lists darksynth in its infobox subgenres and documents it in a dedicated section, and MusicBrainz maintains darksynth as a genre.",
+   "id": "darksynth",
+   "keywords": [
+    "darksynth",
+    "Perturbator",
+    "Carpenter Brut",
+    "GosT",
+    "horror synthwave",
+    "John Carpenter"
+   ],
+   "laws": [
+    "Synthwave's 1980s soundtrack framework turned dark, minor key and menacing",
+    "Horror cinema, above all John Carpenter and Goblin scores, as the governing reference",
+    "Distorted, heavy basslines and harder drums than mainstream synthwave",
+    "Post-punk, industrial and EBM sounds admitted into the synthwave palette"
+   ],
+   "legacy": true,
+   "name": "Darksynth",
+   "parents": [
+    "synthwave"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Pornogrind, also known as porngrind or pornogore, is a microgenre offshoot of goregrind that emerged in the early 1990s in Germany and the United States around Gut and Cock and Ball Torture, dealing lyrically with pornographic themes. Wikipedia maintains a dedicated article with infobox origins in grindcore, death 'n' roll, goregrind and porno groove.",
+   "id": "pornogrind",
+   "keywords": [
+    "pornogrind",
+    "porngrind",
+    "pornogore",
+    "Gut",
+    "Cock and Ball Torture",
+    "goregrind offshoot"
+   ],
+   "laws": [
+    "Goregrind's pitch shifted vocals and grind framework retained",
+    "Songs simpler, slower and more rock like than other grind genres, with groove and bounce",
+    "Pornographic themes in lyrics, samples and album artwork replace goregrind's pathology focus",
+    "Adult film samples used as song introductions and interludes"
+   ],
+   "legacy": true,
+   "name": "Pornogrind",
+   "parents": [
+    "goregrind"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Death 'n' roll is a subgenre of death metal that incorporates hard rock inspired elements, first associated with Entombed's Wolverine Blues in 1993 and taken up by Dismember, Gorefest, Carcass and Six Feet Under. Wikipedia maintains a dedicated article with infobox origins in death metal, rock and roll, hard rock and heavy metal.",
+   "id": "death-n-roll",
+   "keywords": [
+    "death 'n' roll",
+    "death n roll",
+    "Entombed",
+    "Wolverine Blues",
+    "Gorefest",
+    "Swansong"
+   ],
+   "laws": [
+    "Death metal's growled vocals and highly distorted, detuned guitar riffing retained",
+    "Midtempo rock backbeat replaces blast beats, with the snare on the rock beat",
+    "Pentatonic, bent note riffs and verse chorus shapes reminiscent of 1970s hard rock",
+    "Shorter, hook led songs rather than extended death metal structures"
+   ],
+   "legacy": true,
+   "name": "Death 'n' Roll",
+   "parentRelations": {
+    "death-metal": "fused",
+    "hard-rock": "fused",
+    "rock-and-roll": "fused"
+   },
+   "parents": [
+    "death-metal",
+    "rock-and-roll",
+    "hard-rock"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Nintendocore fuses chiptune and video game music with hardcore punk and heavy metal; the term was coined by Horse the Band in the early 2000s and the style was pioneered by Horse the Band, Minibosses and The Advantage. Wikipedia maintains a dedicated article with infobox origins in chiptune, hardcore punk, video game music, heavy metal, post-hardcore, metalcore and extreme metal.",
+   "id": "nintendocore",
+   "keywords": [
+    "nintendocore",
+    "Nintendo rock",
+    "video game metal",
+    "Horse the Band",
+    "Minibosses",
+    "8-bit metalcore"
+   ],
+   "laws": [
+    "8-bit chiptune sounds and video game melodies played alongside live rock instrumentation",
+    "Electric guitars, drum kit and screamed vocals from hardcore and metalcore practice",
+    "Video game samples, sound effects and themes as compositional material",
+    "Abrupt shifts between chiptune passages and breakdowns or thrash passages"
+   ],
+   "legacy": true,
+   "name": "Nintendocore",
+   "parentRelations": {
+    "chiptune": "fused",
+    "hardcore-punk": "fused",
+    "metalcore": "fused"
+   },
+   "parents": [
+    "chiptune",
+    "metalcore",
+    "hardcore-punk"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Progressive metalcore is a fusion of progressive metal and metalcore characterised by highly technical lead guitar, djent influenced breakdowns and atmospheric, extended arrangements, practised by acts such as Architects, Periphery and Erra. Wikipedia maintains a dedicated article for it, linked as the main article from the metalcore article's fusion genre list.",
+   "id": "progressive-metalcore",
+   "keywords": [
+    "progressive metalcore",
+    "technical metalcore",
+    "ambient metalcore",
+    "Architects",
+    "Periphery",
+    "Erra"
+   ],
+   "laws": [
+    "Highly technical lead guitar work over metalcore song frameworks",
+    "Djent influenced, syncopated low tuned breakdowns",
+    "Odd time signatures and extended, dynamic arrangements",
+    "Atmospheric and ambient passages set against the heavy sections"
+   ],
+   "legacy": true,
+   "name": "Progressive Metalcore",
+   "parentRelations": {
+    "metalcore": "fused",
+    "progressive-metal": "fused"
+   },
+   "parents": [
+    "progressive-metal",
+    "metalcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Nu metalcore is the fusion genre of nu metal and metalcore that began in the 2000s and gained popularity in the 2010s, carried by acts such as Tetrarch, Tallah and Loathe, with some acts also drawing on R and B, industrial metal, post-hardcore and deathcore. Wikipedia maintains a dedicated article for it, linked as the main article from the metalcore article's fusion genre list.",
+   "id": "nu-metalcore",
+   "keywords": [
+    "nu metalcore",
+    "nu metal revival",
+    "new nu metal",
+    "Tallah",
+    "Tetrarch",
+    "Loathe"
+   ],
+   "laws": [
+    "Nu metal groove, bounce and downtuned riffing inside metalcore structures",
+    "Metalcore breakdowns and screamed vocals retained",
+    "Hip hop rhythmic influence and turntable or electronic textures admitted",
+    "Clean, sometimes R and B influenced singing set against the heavy sections"
+   ],
+   "legacy": true,
+   "name": "Nu Metalcore",
+   "parentRelations": {
+    "metalcore": "fused",
+    "nu-metal": "fused"
+   },
+   "parents": [
+    "nu-metal",
+    "metalcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Easycore merges pop-punk with metalcore and hardcore punk; its roots are in early 2000s records by New Found Glory and Sum 41, its name comes from the 2008 Easycore tour, and Four Year Strong and A Day to Remember carried the style. Wikipedia's pop-punk article gives it a dedicated infobox with stylistic origins in pop-punk and metalcore, and the extreme metal article lists it among metalcore's fusion genres.",
+   "id": "easycore",
+   "keywords": [
+    "easycore",
+    "popcore",
+    "dudecore",
+    "New Found Glory",
+    "Four Year Strong",
+    "A Day to Remember"
+   ],
+   "laws": [
+    "Pop-punk songwriting in major keys with a happy go lucky mood and tone",
+    "Metalcore breakdowns and screamed vocals inserted into pop-punk songs",
+    "Gang vocals, synthesizers and bright riffs alongside the heavy sections",
+    "Friendship and everyday subject matter rather than metalcore's darker themes"
+   ],
+   "legacy": true,
+   "name": "Easycore",
+   "parentRelations": {
+    "metalcore": "fused",
+    "pop-punk": "fused"
+   },
+   "parents": [
+    "pop-punk",
+    "metalcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Dissonant death metal is the branch of death metal, rooted in Gorguts' Obscura from 1998 and developed by Ulcerate, Portal, Pyrrhon and Artificial Brain, that foregrounds atonality and angular riffing over groove or neoclassical lead work. RYM maintains it as a genre with its own page and chart, as reported by Heavy Blog Is Heavy in 2022, and RYM release tags apply it across a large multi label repertoire.",
+   "id": "dissonant-death-metal",
+   "keywords": [
+    "dissonant death metal",
+    "dissodeath",
+    "Gorguts",
+    "Ulcerate",
+    "Pyrrhon",
+    "Artificial Brain",
+    "atonal death metal"
+   ],
+   "laws": [
+    "Atonal, interval clashing guitar work built on clusters, tritones, seconds and chromatic voice leading",
+    "Jagged phrasing, polymeters and sudden tempo shifts instead of steady groove",
+    "Deep growled vocals retained from death metal",
+    "Production balances clarity with claustrophobia, guitars dense and deliberately abrasive",
+    "Existential, surreal or cosmic horror subject matter rather than gore alone"
+   ],
+   "legacy": true,
+   "name": "Dissonant Death Metal",
+   "parents": [
+    "technical-death-metal"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Blackened crust is the fusion of crust punk with second wave black metal that took shape in the 1990s and 2000s, exemplified by Iskra, Gallhammer, Martyrdod and Dodsrit. Wikipedia's crust punk article lists it in the infobox fusion genres and documents it in a dedicated section, the extreme metal article lists it among crust punk's fusions, and RYM maintains it as a genre.",
+   "id": "blackened-crust",
+   "keywords": [
+    "blackened crust",
+    "Iskra",
+    "Gallhammer",
+    "Martyrdod",
+    "black crust",
+    "d-beat"
+   ],
+   "laws": [
+    "Crust punk's d-beat drive and downtuned, dirty guitar roar retained",
+    "Black metal tremolo riffing and harsh shrieked vocals layered over the crust framework",
+    "Anti establishment and apocalyptic lyrical stance inherited from crust",
+    "Raw, minimal production shared by both parent scenes"
+   ],
+   "legacy": true,
+   "name": "Blackened Crust",
+   "parentRelations": {
+    "black-metal": "fused",
+    "crust-punk": "fused"
+   },
+   "parents": [
+    "crust-punk",
+    "black-metal"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Neocrust, also written neo-crust, is the melodic turn in crust punk that began in the late 1990s when Spanish emo crust and the Tragedy and His Hero Is Gone melodic crust style merged, becoming the most prominent crust sound of the mid 2000s through Tragedy, Fall of Efrafa and From Ashes Rise. Wikipedia's crust punk article lists it as the genre's subgenre in the infobox and documents it in a dedicated section, and RYM maintains it as a genre.",
+   "id": "neocrust",
+   "keywords": [
+    "neocrust",
+    "neo-crust",
+    "Tragedy",
+    "Fall of Efrafa",
+    "From Ashes Rise",
+    "His Hero Is Gone",
+    "melodic crust"
+   ],
+   "laws": [
+    "Crust's d-beat and heaviness opened up with melodic, minor key guitar lines",
+    "Post-rock and screamo dynamics, with quiet passages building to heavy climaxes",
+    "Sound shifts between punk and metal rather than settling in either",
+    "Melancholic tone and post civilization aesthetic in lyrics, names and artwork"
+   ],
+   "legacy": true,
+   "name": "Neocrust",
+   "parents": [
+    "crust-punk"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "Downtempo deathcore is the ultra slow offshoot of deathcore built by acts such as Black Tongue, Traitors, Distant, Cabal and Bound in Fear in the 2010s, cutting deathcore's tempo roughly in half and rebuilding songs as chains of breakdowns. MusicBrainz and RYM both file the style under its plain name as a genre, as documented in KaosMetal's deathcore subgenre survey.",
+   "id": "downtempo-deathcore",
+   "keywords": [
+    "downtempo deathcore",
+    "doomcore",
+    "Black Tongue",
+    "Traitors",
+    "Distant",
+    "Bound in Fear",
+    "half time breakdowns"
+   ],
+   "laws": [
+    "Tempo cut to roughly half of standard deathcore, fast sections all but removed",
+    "Extreme low tunings, past seven string range into eight string and F range territory",
+    "Songs structured as strings of half time breakdowns joined by long sub drops",
+    "Open space left between hits, with doom and sludge pacing under guttural vocals"
+   ],
+   "legacy": true,
+   "name": "Downtempo Deathcore",
+   "parents": [
+    "deathcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A New York hardcore punk subgenre of the mid to late 1980s that traded punk speed for groove, palm muted thrash metal riffs and breakdowns. Breakdown, Killing Time, Judge, Sick of It All and Madball defined it, and it is the documented parent style of beatdown hardcore and an influence on metalcore.",
+   "id": "tough-guy-hardcore",
+   "keywords": [
+    "tough guy hardcore",
+    "New York hardcore",
+    "NYHC",
+    "Madball",
+    "Sick of It All",
+    "breakdown"
+   ],
+   "laws": [
+    "Groove driven, palm muted guitar riffs indebted to thrash metal",
+    "Breakdowns and gang vocals as structural peaks",
+    "Vocal delivery shaped by hip hop and oi, barked rather than sung",
+    "Lyrics on unity, betrayal, personal struggle and street loyalty"
+   ],
+   "legacy": true,
+   "name": "Tough Guy Hardcore",
+   "parentRelations": {
+    "hardcore-punk": "fused",
+    "hip-hop": "fused",
+    "oi": "fused",
+    "thrash-metal": "fused"
+   },
+   "parents": [
+    "hardcore-punk",
+    "thrash-metal",
+    "hip-hop",
+    "oi"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A hardcore punk subgenre pioneered in mid 1990s New York by Bulldoze, whose 1996 album The Final Beatdown gave it its name, with Terror Zone and Neglect. It pushes tough guy hardcore toward slower, heavier breakdowns, downtuned palm muted riffs and hip hop influenced vocals, later absorbing slam death metal riffing in acts such as Xibalba and Knocked Loose.",
+   "id": "beatdown-hardcore",
+   "keywords": [
+    "beatdown hardcore",
+    "beatdown",
+    "moshcore",
+    "heavy hardcore",
+    "Bulldoze",
+    "New York hardcore"
+   ],
+   "laws": [
+    "Breakdowns are the centre of the song, not a bridge device",
+    "Downtuned, palm muted riffs at mid tempo rather than hardcore speed",
+    "Low pitched shouted vocals, often with hip hop influenced phrasing and imagery",
+    "Crew culture and gang and loyalty lyrics inherited from New York hardcore"
+   ],
+   "legacy": true,
+   "name": "Beatdown Hardcore",
+   "parentRelations": {
+    "hardcore-punk": "fused",
+    "hip-hop": "fused",
+    "thrash-metal": "fused",
+    "tough-guy-hardcore": "fused"
+   },
+   "parents": [
+    "tough-guy-hardcore",
+    "hardcore-punk",
+    "thrash-metal",
+    "hip-hop"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A punk movement and genre launched in mid 1980s Toronto by the zine J.D.s, created by G.B. Jones and Bruce LaBruce, as a queer offshoot of punk that rejected both mainstream society and the commercial gay mainstream. Its bands, including Pansy Division, Team Dresch and Tribe 8, span hardcore punk, indie rock, power pop and noise under one documented do it yourself network.",
+   "id": "queercore",
+   "keywords": [
+    "queercore",
+    "homocore",
+    "J.D.s",
+    "Pansy Division",
+    "Team Dresch",
+    "queer punk"
+   ],
+   "laws": [
+    "Lyrics centre sexual and gender identity, prejudice and individual rights",
+    "Do it yourself production across zines, independent labels, film and music",
+    "Sound is deliberately plural, from hardcore punk to indie rock and electropunk, unified by stance rather than one riff language",
+    "Critique is aimed at both heteronormative society and assimilationist gay culture"
+   ],
+   "legacy": true,
+   "name": "Queercore",
+   "parentRelations": {
+    "hardcore-punk": "fused",
+    "indie-rock": "fused",
+    "punk-rock": "fused"
+   },
+   "parents": [
+    "punk-rock",
+    "hardcore-punk",
+    "indie-rock"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A fusion of screamo and powerviolence coined half jokingly by the South Carolina band In/Humanity in the late 1990s for their own sound and that of Palatka and the End of the Century Party. Wikipedia lists it as a fusion genre in both the Screamo and Powerviolence infoboxes, with Pg. 99, Orchid, Reversal of Man and Usurp Synapse as its core repertoire.",
+   "id": "emoviolence",
+   "keywords": [
+    "emoviolence",
+    "In/Humanity",
+    "Orchid",
+    "Pg. 99",
+    "screamo",
+    "powerviolence"
+   ],
+   "laws": [
+    "Screamo dissonance and emotional intensity pushed to powerviolence speed",
+    "Blast beats and heavy amplifier feedback as standard devices",
+    "Very short, chaotic songs with screamed and shouted vocals",
+    "A pull toward grindcore brevity and violence beyond standard screamo"
+   ],
+   "legacy": true,
+   "name": "Emoviolence",
+   "parentRelations": {
+    "powerviolence": "fused",
+    "screamo": "fused"
+   },
+   "parents": [
+    "screamo",
+    "powerviolence"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A post-hardcore subgenre, also called sasscore and white belt hardcore, that solidified around 1998 in the San Diego screamo scene around the Blood Brothers, the VSS and the Plot to Blow Up the Eiffel Tower. Wikipedia gives it a dedicated article with stylistic origins in screamo, dance-punk, post-punk and post-hardcore, and documents it as a reaction against the hypermasculinity of tough guy hardcore.",
+   "id": "sass",
+   "keywords": [
+    "sass",
+    "sasscore",
+    "white belt hardcore",
+    "sassy screamo",
+    "Blood Brothers",
+    "Three One G"
+   ],
+   "laws": [
+    "Flamboyant, theatrical performance and mannerisms as a genre marker",
+    "Lisping, sarcastic and high pitched vocals over dissonant riffs",
+    "Synthesizers, handclaps and dance beats inside screamo and post-hardcore structures",
+    "Homoerotic and erotic lyrical content used as deliberate provocation"
+   ],
+   "legacy": true,
+   "name": "Sass",
+   "parentRelations": {
+    "dance-punk": "fused",
+    "post-hardcore": "fused",
+    "post-punk": "fused",
+    "screamo": "fused"
+   },
+   "parents": [
+    "screamo",
+    "dance-punk",
+    "post-punk",
+    "post-hardcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "The mainstream 2000s form of screamo, also called mall screamo and MTV screamo, codified by Thursday's Full Collapse in 2001 and carried by the Used, Hawthorne Heights, Silverstein and Alexisonfire. Wikipedia gives it a dedicated article with stylistic origins in screamo, emo pop and metalcore, and MusicBrainz registers pop screamo as a genre.",
+   "id": "pop-screamo",
+   "keywords": [
+    "pop screamo",
+    "mall screamo",
+    "MTV screamo",
+    "Thursday",
+    "Full Collapse",
+    "the Used"
+   ],
+   "laws": [
+    "Screamed verses set against clean sung, often nasal, choruses",
+    "Metalcore influenced riffs and breakdowns, usually in the bridge",
+    "Cleaner, major label production than the underground screamo parent",
+    "The term was coined in the mid 2000s as a retronym to separate this form from 1990s screamo"
+   ],
+   "legacy": true,
+   "name": "Pop Screamo",
+   "parentRelations": {
+    "emo-pop": "fused",
+    "metalcore": "fused",
+    "screamo": "fused"
+   },
+   "parents": [
+    "screamo",
+    "emo-pop",
+    "metalcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A mid 2000s fusion microgenre, also called crunk punk and scrunk, built by scene subculture acts such as Brokencyde, Hollywood Undead and 3OH!3. Wikipedia gives it a dedicated article with stylistic origins in crunk, post-hardcore, electronic, dance, pop, hip hop, pop screamo and metalcore.",
+   "id": "crunkcore",
+   "keywords": [
+    "crunkcore",
+    "crunk punk",
+    "scrunk",
+    "Brokencyde",
+    "Hollywood Undead",
+    "scene"
+   ],
+   "laws": [
+    "Crunk hip hop beats under screamed post-hardcore vocals",
+    "Electronic and dance production, sequencers and synthesizers in place of a live rhythm section",
+    "Party, hedonistic and sexually provocative lyrics",
+    "Pop hooks and rap verses alternate with screamo passages"
+   ],
+   "legacy": true,
+   "name": "Crunkcore",
+   "parentRelations": {
+    "crunk": "fused",
+    "electronic": "fused",
+    "post-hardcore": "fused"
+   },
+   "parents": [
+    "crunk",
+    "post-hardcore",
+    "electronic"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A London genre of the mid 2010s, also called afrobashment, developed by African and Afro Caribbean communities and pioneered by J Hus with producer Jae5 and by Kojo Funds, who coined the name. Wikipedia gives it a dedicated article with stylistic origins in afrobeats, R and B, dancehall, grime, British hip hop, road rap, trap and UK funky, and Apple Music adopted afroswing as its official name for the sound.",
+   "id": "afroswing",
+   "keywords": [
+    "afroswing",
+    "afrobashment",
+    "J Hus",
+    "Jae5",
+    "Kojo Funds",
+    "London"
+   ],
+   "laws": [
+    "Defined by melody rather than a fixed tempo, built on a recurring three note pattern in 4/4",
+    "Snare placed on the third beat, a placement producer Steel Banglez credits to afrobeats",
+    "Melodic sing rapping that moves between singing and rapping, often with Auto-Tune",
+    "Lyrics and delivery mix Multicultural London English with Jamaican and West African patois and road rap themes"
+   ],
+   "legacy": true,
+   "name": "Afroswing",
+   "parentRelations": {
+    "afrobeats": "fused",
+    "dancehall": "fused",
+    "grime": "fused",
+    "trap": "fused",
+    "uk-funky": "fused"
+   },
+   "parents": [
+    "afrobeats",
+    "dancehall",
+    "grime",
+    "trap",
+    "uk-funky"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A South African subgenre of afro house that emerged in the 2010s by strengthening the techno element, popularised by Black Coffee, Culoe De Song, Shimza and Da Capo. Wikipedia gives it a dedicated article with stylistic origins in afro house and techno.",
+   "id": "afro-tech",
+   "keywords": [
+    "afro tech",
+    "afro-tech",
+    "South Africa",
+    "Black Coffee",
+    "Shimza",
+    "afro house"
+   ],
+   "laws": [
+    "Afro house percussion and African rhythmic layering over a techno framework",
+    "Driving, synth led arrangements harder and more minimal than soulful afro house",
+    "Vocals, where present, predominantly in Zulu and Xhosa",
+    "Long club mixes built for South African dancefloors and international techno circuits"
+   ],
+   "legacy": true,
+   "name": "Afro Tech",
+   "parentRelations": {
+    "afro-house": "fused",
+    "techno": "fused"
+   },
+   "parents": [
+    "afro-house",
+    "techno"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "An internet microgenre of hip hop and electronic music that developed alongside hyperpop in the late 2010s and early 2020s, named in late 2019 by an online community of teenage musicians on Discord to separate their sound from the hyperpop scene. Wikipedia gives it a dedicated article with stylistic origins in hyperpop, trap, emo rap, plugg, cloud rap, nightcore and electronic music, with Glaive, Ericdoa, Jane Remover and Quinn among its documented acts.",
+   "id": "digicore",
+   "keywords": [
+    "digicore",
+    "draincore",
+    "hyperpop",
+    "Glaive",
+    "Ericdoa",
+    "Discord",
+    "SoundCloud"
+   ],
+   "laws": [
+    "Trap first construction, sharp 808s and frequent hi hats, where hyperpop is pop first",
+    "Heavy Auto-Tune used as an instrument, with high pitched, breathy sing rapping",
+    "Layered, plugg influenced melodies and lo fi, home recorded production",
+    "Built and distributed inside Discord and SoundCloud communities rather than labels"
+   ],
+   "legacy": true,
+   "name": "Digicore",
+   "parentRelations": {
+    "cloud-rap": "fused",
+    "emo-rap": "fused",
+    "hyperpop": "fused",
+    "nightcore": "fused",
+    "plugg": "fused",
+    "trap": "fused"
+   },
+   "parents": [
+    "hyperpop",
+    "trap",
+    "emo-rap",
+    "plugg",
+    "cloud-rap",
+    "nightcore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "The late 2010s fusion of plugg production with melodic, dreamy contemporary R and B, documented as a fusion genre in the Wikipedia Plugg infobox and named in the Internet rap infobox subgenre list. XanGang, Surreal Gang, CashCache and Dylvinci built the production style, and the SlayWorld collective, including Summrs, Autumn! and Kankan, carried its repertoire.",
+   "id": "pluggnb",
+   "keywords": [
+    "pluggnb",
+    "pluggnB",
+    "Summrs",
+    "SlayWorld",
+    "XanGang",
+    "R&B chords"
+   ],
+   "laws": [
+    "Plugg drum language kept intact, sparse trap patterns with soft 808s",
+    "1990s R and B chord voicings, electric piano and dreamy synth pads replace dark trap loops",
+    "Half sung, melodic vocal delivery in the space the sparse drums leave",
+    "Resident Advisor documented it as the fastest growing genre on the Splice sample library in 2024"
+   ],
+   "legacy": true,
+   "name": "PluggnB",
+   "parentRelations": {
+    "contemporary-rnb": "fused",
+    "plugg": "fused"
+   },
+   "parents": [
+    "plugg",
+    "contemporary-rnb"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "An experimental electronic dance style sparked by the New York party GHE20G0TH1K, started in 2009 by Venus X and Shayne Oliver, and carried by producers including Arca, Jam City, Lotic and Rabit. Wikipedia gives it a dedicated article with stylistic origins in electronic dance music, industrial, Jersey club, footwork, ballroom, grime, techno, house and avant garde music.",
+   "id": "deconstructed-club",
+   "keywords": [
+    "deconstructed club",
+    "post-club",
+    "GHE20G0TH1K",
+    "Arca",
+    "Jam City",
+    "club music"
+   ],
+   "laws": [
+    "Club conventions are deliberately removed, no stable four on the floor beat, builds or drops",
+    "Aggressive post-industrial sound design, metallic and staccato samples such as glass and gunshots",
+    "Constant rhythmic switch ups and atonality over a wide tempo range",
+    "Ballroom, Jersey club, footwork and grime materials collaged into one track"
+   ],
+   "legacy": true,
+   "name": "Deconstructed Club",
+   "parentRelations": {
+    "chicago-footwork": "fused",
+    "grime": "fused",
+    "industrial": "fused",
+    "jersey-club": "fused"
+   },
+   "parents": [
+    "jersey-club",
+    "chicago-footwork",
+    "grime",
+    "industrial"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "An internet microgenre and mixing style that crystallised in June 2019 with the mix Rare RCB hexD.mp3 by Stacy Minajj of the Hexcastcrew collective. Wikipedia gives it a dedicated article with stylistic origins in hyperpop, trap, breakbeat, emo rap, lo fi, electronic music, trance, cloud rap, nightcore and digicore, and documents the Surge compilations on the Dismiss Yourself netlabel as scene records.",
+   "id": "hexd",
+   "keywords": [
+    "hexD",
+    "hexd",
+    "bitcrushing",
+    "Hexcastcrew",
+    "surge",
+    "internet genre"
+   ],
+   "laws": [
+    "Heavy bitcrushing is the defining treatment, reducing bandwidth until the source distorts",
+    "Source tracks, usually trance and cloud rap, are sped up and pitched up in the mix",
+    "The unit of the style is the DJ mix or edit, in the same way nightcore is defined by its treatment",
+    "Glitched, degraded fidelity is the intended sound, not a production fault"
+   ],
+   "legacy": true,
+   "name": "HexD",
+   "parentRelations": {
+    "cloud-rap": "fused",
+    "digicore": "fused",
+    "hyperpop": "fused",
+    "nightcore": "fused",
+    "trap": "fused"
+   },
+   "parents": [
+    "hyperpop",
+    "trap",
+    "cloud-rap",
+    "nightcore",
+    "digicore"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "An internet microgenre of electronic dance music and plunderphonics coined and pioneered by Jane Remover under the alias Leroy, whose 2021 album Dariacore and its sequels named and defined the style. Wikipedia gives it a dedicated article, also under its later name hyperflip, with stylistic origins in hyperpop, Jersey club, mashup, nightcore, hardstyle, dubstep, complextro, future bass and plunderphonics, and documents a later Japanese scene on the Lost Frog Productions netlabel.",
+   "id": "dariacore",
+   "keywords": [
+    "dariacore",
+    "hyperflip",
+    "Jane Remover",
+    "Leroy",
+    "Jersey club",
+    "mashup"
+   ],
+   "laws": [
+    "Sample first construction, recognisable pop and internet meme samples are the lead material",
+    "Frantic tempos with sped up, pitch shifted vocal chops and heavy distortion",
+    "Jersey club rhythms, bed squeak sounds and breakbeats under the samples",
+    "Humorous, shitpost tone is a documented part of the style, not an accident"
+   ],
+   "legacy": true,
+   "name": "Dariacore",
+   "parentRelations": {
+    "dubstep": "fused",
+    "hyperpop": "fused",
+    "jersey-club": "fused",
+    "nightcore": "fused",
+    "plunderphonics": "fused"
+   },
+   "parents": [
+    "hyperpop",
+    "jersey-club",
+    "nightcore",
+    "plunderphonics",
+    "dubstep"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "A New York internet rap microgenre of the early 2020s spearheaded by Xaviersobased and his collective 1c34, with Californian producer Kashpaint, which reimagined the framework of 2000s jerk rap rather than reproducing it. Wikipedia gives the modern genre a dedicated article with stylistic origins in pluggnb, trap, plugg, Milwaukee lowend, cloud rap, digicore, jerk rap and hyphy.",
+   "id": "jerk",
+   "keywords": [
+    "jerk",
+    "nu-jerk",
+    "Xaviersobased",
+    "1c34",
+    "Kashpaint",
+    "internet rap"
+   ],
+   "laws": [
+    "Fidgety rhythms and staggered, clustered snares placed off the grid",
+    "Vocals mangled with Auto-Tune and effects until they work as texture",
+    "Bright, plugg derived synth chords under the chaotic drums",
+    "Fast tempos and loose, off kilter, often humorous lyricism"
+   ],
+   "legacy": true,
+   "name": "Jerk",
+   "parentRelations": {
+    "cloud-rap": "fused",
+    "digicore": "fused",
+    "plugg": "fused",
+    "pluggnb": "fused",
+    "trap": "fused"
+   },
+   "parents": [
+    "pluggnb",
+    "plugg",
+    "cloud-rap",
+    "digicore",
+    "trap"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "An internet microgenre of hip hop pioneered in 2019 by Luci4 and Islurwhenitalk in the collective Jewelxxet, which broke out in summer 2021 with Luci4's Kurxxed Emeraldz. Wikipedia gives it a dedicated article with stylistic origins in hip hop, digicore, hexD, chopped and screwed, trap, cloud rap, electronic music, hyperpop and nightcore.",
+   "id": "sigilkore",
+   "keywords": [
+    "sigilkore",
+    "Luci4",
+    "Jewelxxet",
+    "occult",
+    "hexD",
+    "SoundCloud"
+   ],
+   "laws": [
+    "Layered DJ mixing applied in post, with bitcrushing and pitch shifting as core treatments",
+    "Trap drums with a more ambient approach and faster tempos than cloud rap",
+    "Dark synth melodies under distorted, bass boosted production",
+    "Lyrics and artwork centre magic, deities, demons and occult rituals"
+   ],
+   "legacy": true,
+   "name": "Sigilkore",
+   "parentRelations": {
+    "chopped-and-screwed": "fused",
+    "cloud-rap": "fused",
+    "digicore": "fused",
+    "hexd": "fused",
+    "trap": "fused"
+   },
+   "parents": [
+    "cloud-rap",
+    "trap",
+    "hexd",
+    "digicore",
+    "chopped-and-screwed"
+   ],
+   "status": "established"
+  },
+  {
+   "concept": "The ragga branch of breakcore, listed as a subgenre in the Wikipedia Breakcore infobox and documented as deriving from ragga jungle, with roots in Remarc, among the first producers to mix ragga and dancehall vocals with chaotically rearranged breaks. Aaron Spectre and Bong-Ra carried its named repertoire.",
+   "id": "raggacore",
+   "keywords": [
+    "raggacore",
+    "ragga jungle",
+    "Bong-Ra",
+    "Aaron Spectre",
+    "Remarc",
+    "breakcore"
+   ],
+   "laws": [
+    "Breakcore level break manipulation, intricate and chaotic rearrangement at high tempo",
+    "Ragga and dancehall rhythms and vocals are structural, not sampled decoration",
+    "Sound system bass weight and MC energy carried into the breakcore frame",
+    "The style predates the breakcore name and enters it from ragga jungle"
+   ],
+   "legacy": true,
+   "name": "Raggacore",
+   "parentRelations": {
+    "breakcore": "fused",
+    "ragga-jungle": "fused"
+   },
+   "parents": [
+    "breakcore",
+    "ragga-jungle"
+   ],
+   "status": "established"
+  },
+  {
+   "id": "digital-hardcore",
+   "name": "Digital Hardcore",
+   "parents": [
+    "hardcore-punk",
+    "gabber",
+    "drum-and-bass",
+    "noise",
+    "industrial-rock"
+   ],
+   "parentRelations": {
+    "hardcore-punk": "fused",
+    "gabber": "fused",
+    "drum-and-bass": "fused",
+    "noise": "fused",
+    "industrial-rock": "fused"
+   },
+   "legacy": true,
+   "status": "established",
+   "concept": "A fusion genre defined in early 1990s Berlin by Alec Empire and Atari Teenage Riot, who coined the term and founded Digital Hardcore Recordings in 1994. Wikipedia carries a dedicated article and genre infobox, and the style set the documented template for breakcore.",
+   "laws": [
+    "Hardcore punk speed, heaviness and attitude executed on samplers and drum machines",
+    "Breakbeats, gabber kicks and drum and bass pressure at extreme tempos",
+    "Distorted guitars, real or sampled, layered over electronic abrasion and noise",
+    "Highly politicised lyrics, typically left wing or anarchist, shouted as slogans"
+   ],
+   "keywords": [
+    "digital hardcore",
+    "atari teenage riot",
+    "alec empire",
+    "digital hardcore recordings",
+    "berlin",
+    "breakcore precursor"
+   ]
+  },
+  {
+   "id": "rapcore",
+   "name": "Rapcore",
+   "parents": [
+    "hip-hop",
+    "punk-rock",
+    "hardcore-punk"
+   ],
+   "parentRelations": {
+    "hip-hop": "fused",
+    "punk-rock": "fused",
+    "hardcore-punk": "fused"
+   },
+   "legacy": true,
+   "status": "established",
+   "concept": "The hardcore punk oriented subgenre of rap rock, documented in Wikipedia's rap rock article with its own infobox (stylistic origins hip hop, punk rock, hardcore punk; late 1980s and early 1990s, United States). Pioneered by Biohazard, downset., Dog Eat Dog and E.Town Concrete, it is maintained as distinct from rap metal, whose orientation is heavy metal rather than hardcore.",
+   "laws": [
+    "Rapped verses delivered with hardcore punk's shouted, percussive attack",
+    "Hardcore punk instrumentation, breakdowns and gang vocals rather than metal riffing",
+    "Turntablism and sampling carried inside a live punk band format",
+    "Direct, chant ready lyrics built for crowd participation"
+   ],
+   "keywords": [
+    "rapcore",
+    "punk rap",
+    "biohazard",
+    "downset",
+    "e.town concrete",
+    "dog eat dog"
+   ]
+  },
+  {
+   "id": "medieval-metal",
+   "name": "Medieval Metal",
+   "parents": [
+    "folk-metal"
+   ],
+   "legacy": true,
+   "status": "established",
+   "concept": "A subgenre of folk metal named in the folk metal article's infobox subgenres and documented in its regional variation sections: the German variation spearheaded by Subway to Sally in the mid 1990s, with Corvus Corax, In Extremo and Schandmaul building the repertoire. In Germany it is also called Mittelalter metal.",
+   "laws": [
+    "Heavy metal instrumentation fused with medieval and early music instruments: bagpipes, hurdy gurdy, shawm, lute, nyckelharpa",
+    "Medieval melodies, modes and dance forms carried by the folk instruments, not sampled colour",
+    "Lyrics commonly in German, treating medieval life, myth and market fair culture",
+    "A live culture centred on medieval markets and festivals as much as metal venues"
+   ],
+   "keywords": [
+    "medieval metal",
+    "mittelalter metal",
+    "subway to sally",
+    "in extremo",
+    "corvus corax",
+    "schandmaul"
+   ]
+  },
+  {
+   "id": "celtic-metal",
+   "name": "Celtic Metal",
+   "parents": [
+    "folk-metal"
+   ],
+   "legacy": true,
+   "status": "established",
+   "concept": "A subgenre of folk metal named in the folk metal article's infobox subgenres and documented in its own section: developed in 1990s Ireland by Cruachan, Primordial and Waylander, fusing heavy metal with Celtic music, and later taken up across continental Europe.",
+   "laws": [
+    "Heavy metal fused with Celtic folk instrumentation: tin whistle, flute, uilleann pipes, fiddle, bodhran, harp",
+    "Celtic melodies and dance rhythms carried inside metal song structures",
+    "Lyrics drawn from Celtic mythology and Irish history",
+    "Regional variation inside folk metal rather than a thematic overlay on unrelated metal"
+   ],
+   "keywords": [
+    "celtic metal",
+    "cruachan",
+    "primordial",
+    "waylander",
+    "irish folk metal",
+    "uilleann pipes"
+   ]
   }
  ]
 }
