@@ -915,3 +915,78 @@ A Primer: How This Archive Works
 
 === archive.eras_label ===
 Eras
+
+=== nav.web ===
+The Web
+
+=== web.eyebrow ===
+The Web
+
+=== web.heading ===
+Walk the lineage, one subgenre at a time.
+
+=== web.intro ===
+Every subgenre in this archive descends from others, and some descend from several at once. The web starts from a single subgenre and draws its ancestry above it and its descendants below it, so a line of descent can be followed in either direction. Select any name to make it the centre and walk the connections from there.
+
+=== web.search_label ===
+Find a subgenre
+
+=== web.search_placeholder ===
+Try ska, post-punk, disco…
+
+=== web.no_match ===
+No subgenre matches that search.
+
+=== web.zoom_in ===
+Zoom in
+
+=== web.zoom_out ===
+Zoom out
+
+=== web.reset ===
+Reset view
+
+=== web.hint ===
+Drag to pan. Scroll or pinch to zoom. Select a node to refocus the web on it.
+
+=== web.legend_derived ===
+Derived link
+
+=== web.legend_fused ===
+Fusion link
+
+=== web.legend_reaction ===
+Reaction link
+
+=== web.legend_legacy ===
+Legacy entry
+
+=== web.legend_project ===
+Project era entry
+
+=== web.parents_label ===
+Parents
+
+=== web.children_label ===
+Children
+
+=== web.no_parents ===
+No parents on record: this is a root genre.
+
+=== web.no_children ===
+No descendants on record yet.
+
+=== web.partial_note ===
+This lineage is large, so the web is showing only part of the descendant tree.
+
+=== web.show_more ===
+Show more of the tree
+
+=== web.view_card ===
+View its full card in the Archive
+
+=== web.canvas_label ===
+Lineage web centred on
+
+=== footer.nav_web ===
+The Web
