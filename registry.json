@@ -1246,11 +1246,15 @@
             "parentRelations": {
                 "folk-rock": "fused",
                 "progressive-rock": "fused",
-                "psychedelic-rock": "fused"
+                "psychedelic-folk": "fused",
+                "psychedelic-rock": "fused",
+                "traditional-folk": "fused"
             },
             "parents": [
                 "psychedelic-rock",
                 "progressive-rock",
+                "traditional-folk",
+                "psychedelic-folk",
                 "folk-rock"
             ],
             "status": "established"
@@ -1446,12 +1450,14 @@
             "name": "Avant-Garde Metal",
             "parentRelations": {
                 "experimental": "fused",
+                "jazz-fusion": "fused",
                 "metal": "fused",
                 "progressive-rock": "fused"
             },
             "parents": [
                 "metal",
                 "experimental",
+                "jazz-fusion",
                 "progressive-rock"
             ],
             "status": "established"
@@ -7126,10 +7132,12 @@
             "name": "Krautrock",
             "parentRelations": {
                 "electronic": "fused",
-                "rock": "fused"
+                "experimental-rock": "fused",
+                "psychedelic-rock": "fused"
             },
             "parents": [
-                "rock",
+                "experimental-rock",
+                "psychedelic-rock",
                 "electronic"
             ],
             "status": "established"
@@ -7588,13 +7596,17 @@
             "name": "Math Rock",
             "parentRelations": {
                 "indie-rock": "fused",
+                "minimalism": "fused",
+                "noise-rock": "fused",
                 "post-hardcore": "fused",
                 "progressive-rock": "fused"
             },
             "parents": [
                 "progressive-rock",
                 "indie-rock",
-                "post-hardcore"
+                "post-hardcore",
+                "minimalism",
+                "noise-rock"
             ],
             "status": "established"
         },
@@ -9838,7 +9850,8 @@
             "legacy": true,
             "name": "Progressive Rock",
             "parents": [
-                "rock"
+                "rock",
+                "psychedelic-rock"
             ],
             "status": "established"
         },
@@ -9861,6 +9874,7 @@
             "name": "Progressive Soul",
             "parentRelations": {
                 "funk": "fused",
+                "jazz-fusion": "fused",
                 "progressive-rock": "fused",
                 "psychedelic-soul": "fused",
                 "soul": "fused"
@@ -9869,7 +9883,8 @@
                 "soul",
                 "funk",
                 "psychedelic-soul",
-                "progressive-rock"
+                "progressive-rock",
+                "jazz-fusion"
             ],
             "status": "established"
         },
@@ -15505,6 +15520,427 @@
             "name": "Kapa Haka",
             "parents": [
                 "folk"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The classically inclined core school of progressive rock, built from the late 1960s by bands such as the Moody Blues, Procol Harum, the Nice, Yes, Genesis and Emerson, Lake and Palmer. It separates the classical and orchestral strain of prog from its psychedelic and experimental strains.",
+            "id": "symphonic-prog",
+            "keywords": [
+                "symphonic prog",
+                "symphonic rock",
+                "Yes",
+                "Genesis",
+                "Emerson Lake and Palmer",
+                "Mellotron",
+                "Moody Blues",
+                "classical rock"
+            ],
+            "laws": [
+                "Classical form inside rock instrumentation: suites, movements, sonata like development and recurring themes replace verse and chorus as the organising shape",
+                "Orchestral colour from the band itself: Mellotron, Hammond organ, piano and synthesizers supply strings, choir and brass weight, with real orchestra used sparingly",
+                "Rock arrangements of classical themes and classical harmonic language are admitted as core material, not decoration",
+                "Long compositions with virtuoso keyboard led passages, shifting meters and wide dynamic range",
+                "Literary, mythological and fantasy subjects carried at symphonic scale"
+            ],
+            "legacy": true,
+            "name": "Symphonic Prog",
+            "parentRelations": {
+                "art-rock": "fused",
+                "baroque-pop": "fused",
+                "classical": "fused",
+                "progressive-rock": "fused"
+            },
+            "parents": [
+                "progressive-rock",
+                "art-rock",
+                "baroque-pop",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The early 1980s British revival of progressive rock, led by Marillion, IQ, Pendragon, Pallas and Twelfth Night. It restated the long form symphonic style of the 1970s in the sounds, production and song structures of its own decade.",
+            "id": "neo-prog",
+            "keywords": [
+                "neo-prog",
+                "neo-progressive rock",
+                "Marillion",
+                "IQ",
+                "Pendragon",
+                "Pallas",
+                "Twelfth Night",
+                "1980s revival"
+            ],
+            "laws": [
+                "First wave models govern: early Genesis and Camel, with Van der Graaf Generator and Pink Floyd behind them, supply the compositional template",
+                "Careful composition over improvisation: extended pieces are written and arranged, with solo spots assigned rather than jammed",
+                "Clean melodic electric guitar solos and layered keyboards carry the drama, with digital synthesizers replacing Mellotron and organ bulk",
+                "Shorter, more song focused structures than 1970s prog, with personal and psychological lyrics replacing mythological fantasy",
+                "Theatrical presentation and dramatic, emotional delivery on stage and on record"
+            ],
+            "legacy": true,
+            "name": "Neo-Prog",
+            "parentRelations": {
+                "funk": "fused",
+                "hard-rock": "fused",
+                "progressive-rock": "fused",
+                "punk-rock": "fused"
+            },
+            "parents": [
+                "progressive-rock",
+                "hard-rock",
+                "funk",
+                "punk-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A loosely connected Canterbury rooted network of progressive bands from the late 1960s, growing out of the Wilde Flowers into Soft Machine, Caravan, Gong, Hatfield and the North and National Health. Its sound holds complex harmony and jazz improvisation in tension with catchy, whimsical pop songwriting.",
+            "id": "canterbury-scene",
+            "keywords": [
+                "Canterbury scene",
+                "Canterbury sound",
+                "Soft Machine",
+                "Caravan",
+                "Wilde Flowers",
+                "Hatfield and the North",
+                "National Health",
+                "Robert Wyatt"
+            ],
+            "laws": [
+                "Personnel is lineage: the scene is defined by intertwined members rotating between bands descending from the Wilde Flowers",
+                "Jazz derived improvisation and complex chord changes inside rock forms, with wind instruments and fuzz organ prominent",
+                "Whimsy as a governing tone: abstruse and playful lyrics, humour and psychedelic touches against serious composition",
+                "Extended improvisations and long instrumental passages that stay light in touch rather than monumental",
+                "Catchy pop songwriting is a goal, not a compromise: complicated harmony serves memorable songs"
+            ],
+            "legacy": true,
+            "name": "Canterbury Scene",
+            "parentRelations": {
+                "experimental-rock": "fused",
+                "jazz-fusion": "fused",
+                "progressive-rock": "fused",
+                "psychedelic-rock": "fused"
+            },
+            "parents": [
+                "progressive-rock",
+                "psychedelic-rock",
+                "jazz-fusion",
+                "experimental-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A collective of progressive rock bands launched by Henry Cow with a London festival on 12 March 1978, uniting European groups the record industry would not release. The organisation ended in 1979, but RIO survived as the genre name for its avant-garde, industry independent strain of prog.",
+            "id": "rock-in-opposition",
+            "keywords": [
+                "Rock in Opposition",
+                "RIO",
+                "Henry Cow",
+                "Recommended Records",
+                "Stormy Six",
+                "Univers Zero",
+                "Art Zoyd",
+                "1978"
+            ],
+            "laws": [
+                "Opposition is organisational, not only musical: work outside the music industry, with independent labels and distribution such as Recommended Records",
+                "Musical excellence as judged by the collective is a condition of membership, alongside commitment to social causes",
+                "No single house sound is imposed: member bands from five countries ranged across folk, jazz, chamber music and the avant-garde",
+                "Complex, composed and improvisational music that refuses commercial rock formulas is the shared practice",
+                "International mutual support: touring, festivals and promotion organised collectively across national scenes"
+            ],
+            "legacy": true,
+            "name": "Rock in Opposition",
+            "parents": [
+                "progressive-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Avant-garde progressive rock that appeared in the late 1970s as the extension of two prog sub-styles, Rock in Opposition and the Canterbury scene. It favours short, complex instrumental writing and stripped down instrumentation over the pomposity and stage spectacle of the big prog acts.",
+            "id": "avant-prog",
+            "keywords": [
+                "avant-prog",
+                "avant-garde progressive rock",
+                "experimental prog",
+                "Henry Cow",
+                "Univers Zero",
+                "Rock in Opposition",
+                "Canterbury"
+            ],
+            "laws": [
+                "Two documented strands fused: RIO opposition and compositional rigour meet Canterbury improvisation and whimsy, pushed further toward the avant-garde",
+                "Complexity in small forms: mostly short instrumental pieces, densely written, rather than side long symphonic suites",
+                "Stripped down instrumentation and chamber like interplay, drawing on modern classical, avant-garde jazz and free improvisation",
+                "Dissonance, angular rhythm and unpredictable arrangement are structural, not ornamental",
+                "Anti spectacle stance: the music avoids the pomposity, stage props and virtuoso display of mainstream progressive rock"
+            ],
+            "legacy": true,
+            "name": "Avant-Prog",
+            "parentRelations": {
+                "canterbury-scene": "fused",
+                "rock-in-opposition": "fused"
+            },
+            "parents": [
+                "rock-in-opposition",
+                "canterbury-scene"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A retrospective label for the earliest work associated with the first wave of progressive rock in the mid 1960s, by acts including the Beatles, the Beach Boys, the Moody Blues, Procol Harum, the Nice and early Pink Floyd. It is the psychedelic era music from which prog proper crystallised in 1969.",
+            "id": "proto-prog",
+            "keywords": [
+                "proto-prog",
+                "proto-progressive",
+                "Moody Blues",
+                "Procol Harum",
+                "the Nice",
+                "Pet Sounds",
+                "Sgt. Pepper",
+                "1960s"
+            ],
+            "laws": [
+                "Retrospective and transitional by definition: the work predates or overlaps the naming of progressive rock and is judged by the prog traits it already shows",
+                "Longer and more complicated compositions than contemporary pop, with interconnected songs run together as medleys and suites in embryo",
+                "Studio composition as a method: the recording studio, orchestral arrangement and tape technique are part of the writing",
+                "Modern classical and other non rock influences enter psychedelic rock material openly",
+                "The album displaces the single as the unit of ambition, with conceptual unity across tracks"
+            ],
+            "legacy": true,
+            "name": "Proto-Prog",
+            "parents": [
+                "psychedelic-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Long form instrumental electronic music of the early 1970s onward, built on synthesizers, sequencers and tape, taking shape in West Germany, France and Greece around Tangerine Dream, Klaus Schulze, Jean-Michel Jarre and Vangelis. It applies progressive ambitions to electronic instruments instead of a rock band.",
+            "id": "progressive-electronic",
+            "keywords": [
+                "progressive electronic",
+                "Tangerine Dream",
+                "Klaus Schulze",
+                "Jean-Michel Jarre",
+                "Vangelis",
+                "kosmische Musik",
+                "sequencer"
+            ],
+            "laws": [
+                "Album side scale: pieces commonly run fifteen minutes or more and develop slowly, without verse and chorus form",
+                "Sequencer patterns and programmed pulses replace the drum kit as the rhythmic engine",
+                "Sound is designed, not imitated: synthesizer timbres are transformed and layered rather than made to copy acoustic instruments",
+                "Cosmic and spacious presentation: space, mysticism and science fiction imagery, with concerts staged as seated listening events",
+                "Technology shapes the composition: modular synthesizers, Mellotron and tape processes generate the material they then organise"
+            ],
+            "legacy": true,
+            "name": "Progressive Electronic",
+            "parentRelations": {
+                "electronic": "fused",
+                "krautrock": "fused"
+            },
+            "parents": [
+                "electronic",
+                "krautrock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The West Berlin strand of progressive electronic from the mid 1970s, led by Tangerine Dream, Klaus Schulze and Manuel G\u00f6ttsching. Sequencer driven pieces that fill an LP side grew directly out of the Berlin krautrock underground and set the template later revived worldwide.",
+            "id": "berlin-school",
+            "keywords": [
+                "Berlin School",
+                "Berlin school of electronic music",
+                "Tangerine Dream",
+                "Klaus Schulze",
+                "Phaedra",
+                "Timewind",
+                "sequencer",
+                "West Berlin"
+            ],
+            "laws": [
+                "The sequencer pulse governs: a short programmed pattern repeats while players reshape it live by retuning and filtering as it runs",
+                "One piece, one LP side: long forms, often twenty minutes or more, with slow layering over the pulse",
+                "Lead lines float above the pattern in Minimoog, guitar or electric piano voices, with Mellotron washes as harmonic bedding",
+                "Hypnotic repetition with gradual change, in the German reference summary: long pieces, repeating patterns that keep changing slightly, broad washes of sound",
+                "Place is lineage: the style is the West Berlin branch, set against the shorter, motorik and pop shaped D\u00fcsseldorf school of Kraftwerk and Neu!"
+            ],
+            "legacy": true,
+            "name": "Berlin School",
+            "parentRelations": {
+                "krautrock": "fused",
+                "progressive-electronic": "fused"
+            },
+            "parents": [
+                "progressive-electronic",
+                "krautrock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Italy's distinctive school of progressive rock, flourishing roughly 1971 to 1976, in which British symphonic prog was rebuilt around Italian classical training, opera and the canzone tradition, sung mostly in Italian. Premiata Forneria Marconi, Banco del Mutuo Soccorso, Le Orme and Area are its defining acts, and Prog Archives maintains Rock Progressivo Italiano as one of its prog subgenre categories.",
+            "id": "rock-progressivo-italiano",
+            "keywords": [
+                "rock progressivo italiano",
+                "RPI",
+                "italian progressive rock",
+                "PFM",
+                "premiata forneria marconi",
+                "banco del mutuo soccorso",
+                "le orme",
+                "area",
+                "symphonic prog",
+                "italy"
+            ],
+            "laws": [
+                "Inherits the laws of Progressive Rock: long suites, shifting meters, virtuoso keyboards and concept album ambition all apply, or it is not Rock Progressivo Italiano.",
+                "Italian classical and operatic weight: conservatory harmony, piano and Hammond led arrangements, and dramatic, expressive vocals that lean toward melodrama rather than British restraint.",
+                "Italian language and local tradition are structural: lyrics draw on Italian literature, philosophy, history and politics, and Mediterranean folk colour enters the writing, not just the artwork.",
+                "Melody resolves the complexity: however intricate the suite, a strong singable tune anchors it, in the Italian canzone tradition.",
+                "A large independent repertoire beyond the flagship bands: dozens of acts, many with a single album, from Museo Rosenbach and Il Balletto di Bronzo to Osanna and Goblin, documented as a school in its own right."
+            ],
+            "legacy": true,
+            "name": "Rock Progressivo Italiano",
+            "parents": [
+                "progressive-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "The genre created by the French band Magma, formed in Paris in 1969 by Christian Vander. Its name is a word in Kobaian, the language Vander invented for Magma, meaning roughly celestial. Wikipedia lists its stylistic origins as jazz fusion, symphonic rock and neoclassical music, and Prog Archives maintains Zeuhl as its own prog subgenre category, covering French descendants such as Zao and Japanese acts such as Ruins, Koenjihyakkei and Happy Family within the one genre.",
+            "id": "zeuhl",
+            "keywords": [
+                "zeuhl",
+                "magma",
+                "christian vander",
+                "kobaian",
+                "celestial",
+                "zao",
+                "ruins",
+                "koenjihyakkei",
+                "happy family",
+                "france",
+                "japan"
+            ],
+            "laws": [
+                "The pumping bass ostinato leads: a dominant, repetitive bass figure drives the piece while drums play martial, rolling patterns beneath it.",
+                "Slow, hypnotic repetition builds to ecstasy: long through composed movements accumulate intensity rather than following verse and chorus form.",
+                "Massed choral vocals in the manner of Carl Orff: polyphonic chanting, often in Kobaian or another invented language modelled on it, with shrill solo passages against the choir.",
+                "Jazz fusion virtuosity inside neoclassical architecture: bursts of high technique improvisation and composition modelled on modern classical writing, with John Coltrane a documented root influence on Vander.",
+                "One genre across its countries: French and Japanese acts are zeuhl itself when they meet these laws. No separate Japanese zeuhl or later French subgenre is recognised by the maintained references."
+            ],
+            "legacy": true,
+            "name": "Zeuhl",
+            "parentRelations": {
+                "classical": "fused",
+                "jazz-fusion": "fused",
+                "progressive-rock": "fused"
+            },
+            "parents": [
+                "progressive-rock",
+                "jazz-fusion",
+                "classical"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Andalusian rock, documented on Wikipedia as flamenco rock, a fusion genre that emerged in Andalusia in the late 1960s and early 1970s. Its stylistic origins are listed as rock, flamenco and progressive rock. Seville band Smash opened the way and Triana, formed in Seville in 1974, made the definitive homogeneous fusion of progressive rock and flamenco on El Patio in 1975, followed by Iman Califato Independiente, Cai, Guadalquivir, Alameda, Mezquita and Medina Azahara.",
+            "id": "rock-andaluz",
+            "keywords": [
+                "rock andaluz",
+                "andalusian rock",
+                "flamenco rock",
+                "flamenco prog",
+                "triana",
+                "smash",
+                "medina azahara",
+                "alameda",
+                "andalusia",
+                "seville"
+            ],
+            "laws": [
+                "Flamenco is fused, not quoted: palos rhythms and compas, Phrygian harmony and falseta guitar figures are built into the rock writing, following the documented Triana template.",
+                "Progressive rock form carries it: long compositions built as movements, with extended instrumental passages, Hammond organ, Mellotron and synthesizers as lead voices, and no simple verse chorus pop structure.",
+                "Cante shaped singing: ornamented, melismatic vocals in Spanish, modelled on flamenco cante rather than on British prog singing.",
+                "Andalusian identity is the subject as well as the sound: Arabic melodic colour and Andalusian folklore and imagery run through the repertoire of the Seville, Cadiz and Cordoba bands."
+            ],
+            "legacy": true,
+            "name": "Rock Andaluz",
+            "parentRelations": {
+                "flamenco": "fused",
+                "progressive-rock": "fused"
+            },
+            "parents": [
+                "progressive-rock",
+                "flamenco"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "Pop music from the mid 1960s onward that breaks with the standard pop formula while keeping hooks and radio scale forms, first used as a name for early progressive rock and later for the leaner, song sized prog heard on AM radio in the 1970s and 1980s. The Beach Boys, the Beatles, 10cc, Electric Light Orchestra and Alan Parsons are central reference points.",
+            "id": "progressive-pop",
+            "keywords": [
+                "progressive pop",
+                "prog pop",
+                "Pet Sounds",
+                "Sgt. Pepper",
+                "10cc",
+                "Electric Light Orchestra",
+                "art pop adjacent"
+            ],
+            "laws": [
+                "Hooks and earworms stay, but the standard pop formula does not: changes of key and rhythm, larger forms and disruptive treatments of past conventions are expected",
+                "Colourful or unorthodox instrumentation and studio technique, including echo, feedback and stereo space, used inside a pop song frame",
+                "Music made for listening rather than dancing, with performers keeping control of their own content instead of following manager or label formulas",
+                "Prog ambition at pop scale: suites, concepts and classical or jazz borrowings compressed into single and album track lengths"
+            ],
+            "legacy": true,
+            "name": "Progressive Pop",
+            "parentRelations": {
+                "pop": "fused",
+                "progressive-rock": "fused"
+            },
+            "parents": [
+                "pop",
+                "progressive-rock"
+            ],
+            "status": "established"
+        },
+        {
+            "concept": "A distinctive British guitar fingerstyle of the 1960s, also called baroque guitar, listed by Wikipedia as a derivative form of progressive folk. Davy Graham, Martin Carthy, Bert Jansch and John Renbourn combined American folk, blues, jazz and ragtime with British traditional music and medieval and Renaissance influences into an elaborate new form of accompaniment.",
+            "id": "folk-baroque",
+            "keywords": [
+                "folk baroque",
+                "baroque guitar",
+                "DADGAD",
+                "Davy Graham",
+                "Bert Jansch",
+                "John Renbourn",
+                "Martin Carthy"
+            ],
+            "laws": [
+                "Fingerstyle guitar as a complete accompaniment: melody, bass and rhythm carried by one player, based on Travis picking",
+                "Open and modal tunings, above all DADGAD, whose suspended fourth chord suits modal folk songs",
+                "British traditional material reworked with jazz harmony, ragtime basslines and blues phrasing rather than reproduced faithfully",
+                "Early music colour: medieval and Renaissance repertoire and counterpoint enter the playing, most fully in Renbourn"
+            ],
+            "legacy": true,
+            "name": "Folk Baroque",
+            "parentRelations": {
+                "blues": "fused",
+                "folk": "fused",
+                "jazz": "fused",
+                "progressive-folk": "fused",
+                "ragtime": "fused"
+            },
+            "parents": [
+                "folk",
+                "progressive-folk",
+                "jazz",
+                "blues",
+                "ragtime"
             ],
             "status": "established"
         }
